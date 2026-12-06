@@ -9,6 +9,7 @@
       color-scheme: light dark;
       --bg: #f6f8fb;
       --card: #ffffff;
+      --sub: #f1f5f9;
       --text: #0f172a;
       --muted: #475569;
       --accent: #11a16f;
@@ -18,6 +19,7 @@
       :root {
         --bg: #0b1220;
         --card: #121c2e;
+        --sub: #18253c;
         --text: #e2e8f0;
         --muted: #94a3b8;
         --accent: #34d399;
@@ -68,10 +70,16 @@
       background: var(--accent);
       color: #ffffff;
     }
+    a.btn-secondary {
+      background: var(--sub);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
     a.sub {
       color: var(--muted);
       font-size: 13px;
       text-decoration: none;
+      margin-top: 6px;
     }
   </style>
 </head>
@@ -85,7 +93,8 @@
       사진과 GPS 정보는 외부 서버로 절대 전송되지 않습니다.
     </p>
     <div class="links">
-      <a class="btn" href="./privacy.html">개인정보처리방침 / Privacy Policy</a>
+      <a class="btn" href="./test.html">비공개 테스트 참여하기 (Android)</a>
+      <a class="btn btn-secondary" href="./privacy.html">개인정보처리방침 / Privacy Policy</a>
       <a class="sub" href="mailto:heung.dev@gmail.com">문의: heung.dev@gmail.com</a>
     </div>
   </main>

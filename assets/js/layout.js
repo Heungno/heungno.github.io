@@ -117,18 +117,68 @@ function bindPrivacyModal() {
   });
 }
 
+// 테스터 등록 신청은 서버 없이 개발자 메일함으로 바로 보낸다(mailto 초안).
+const TESTER_CONTACT_EMAIL = 'heung.dev@gmail.com';
+
+function buildTesterMailto(appName, email) {
+  const subject = `[${appName}] 비공개 테스터 등록 신청 (${email})`;
+  const body = [
+    `안녕하세요, ${appName} Google Play 비공개 테스트 테스터 등록을 신청합니다.`,
+    '',
+    `앱 이름: ${appName}`,
+    `Google Play 계정 이메일: ${email}`,
+    `신청 일시: ${new Date().toLocaleString('ko-KR', { timeZone: 'Asia/Seoul' })}`,
+    '',
+    '위 이메일 주소를 테스터 목록에 등록해 주시면 감사하겠습니다.',
+  ].join('\r\n');
+  return `mailto:${TESTER_CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
+// 사용자 제스처(제출 클릭) 안에서 메일 앱을 연다.
+function openMailDraft(mailtoUrl) {
+  const link = document.createElement('a');
+  link.href = mailtoUrl;
+  link.style.display = 'none';
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+}
+
+function showTesterFeedback(feedback, appName, mailtoUrl) {
+  if (!feedback) return;
+  feedback.className = 'form-feedback is-visible form-feedback--ok';
+  feedback.textContent = '';
+
+  const note = document.createElement('p');
+  note.style.margin = '0';
+  note.textContent = `메일 앱에 ${appName} 테스터 등록 신청 메일 초안을 열었습니다. 메일 앱에서 초안을 전송하셔야 신청이 개발자에게 도착합니다.`;
+
+  const hint = document.createElement('p');
+  hint.style.margin = '6px 0 0';
+  hint.style.fontSize = '13px';
+  hint.append('메일 앱이 열리지 않았다면 ');
+  const retry = document.createElement('a');
+  retry.href = mailtoUrl;
+  retry.textContent = '여기를 눌러 메일 초안 열기';
+  retry.style.fontWeight = '600';
+  retry.style.textDecoration = 'underline';
+  hint.append(retry, ` 또는 ${TESTER_CONTACT_EMAIL}으로 직접 보내 주세요.`);
+
+  feedback.append(note, hint);
+}
+
 function bindTesterForm() {
   const form = document.getElementById('tester-email-form');
   if (!form) return;
   const input = form.querySelector('input[type="email"]');
   const feedback = document.getElementById('tester-form-feedback');
 
-  form.addEventListener('submit', async (e) => {
-    const action = (form.getAttribute('action') || '').trim();
-    const email = (input?.value || '').trim();
+  form.addEventListener('submit', (e) => {
+    // mailto 초안을 직접 만들기 위해 기본 제출은 항상 막는다.
+    e.preventDefault();
 
+    const email = (input?.value || '').trim();
     if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      e.preventDefault();
       if (feedback) {
         feedback.textContent = '올바른 Google 계정 이메일 주소를 입력해 주세요.';
         feedback.className = 'form-feedback is-visible form-feedback--err';
@@ -136,15 +186,11 @@ function bindTesterForm() {
       return;
     }
 
-    // action이 비어있거나 예시(#)인 경우 프론트엔드에서 바로 신청 완료 안내 표시
-    if (!action || action === '#') {
-      e.preventDefault();
-      if (feedback) {
-        feedback.textContent = `${email} 주소로 비공개 테스트 참여 신청이 접수되었습니다. 승인 후 안내 메일을 보내드리겠습니다.`;
-        feedback.className = 'form-feedback is-visible form-feedback--ok';
-      }
-      form.reset();
-    }
+    const appName = (form.dataset.appName || document.body.dataset.appName || 'HeungDev').trim();
+    const mailtoUrl = buildTesterMailto(appName, email);
+
+    showTesterFeedback(feedback, appName, mailtoUrl);
+    openMailDraft(mailtoUrl);
   });
 }
 

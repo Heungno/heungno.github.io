@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MetaFix — 사진 EXIF·날짜·GPS 복구</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --sub: #f1f5f9;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #18181b;
+      --accent-text: #ffffff;
+      --badge-bg: rgba(245, 158, 11, 0.14);
+      --badge-text: #b45309;
+      --border: rgba(15, 23, 42, 0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #09090b;
+        --card: #18181b;
+        --sub: #27272a;
+        --text: #fafafa;
+        --muted: #a1a1aa;
+        --accent: #fafafa;
+        --accent-text: #09090b;
+        --badge-bg: rgba(245, 158, 11, 0.18);
+        --badge-text: #fbbf24;
+        --border: rgba(255, 255, 255, 0.10);
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      min-height: 100vh;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 540px;
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px 28px;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.5px; }
+    p { margin: 0 0 18px; color: var(--muted); line-height: 1.65; font-size: 15px; }
+    .badge {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .features {
+      text-align: left;
+      background: var(--sub);
+      border-radius: 16px;
+      padding: 16px 20px;
+      margin: 18px 0 24px;
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+    .features ul { margin: 0; padding-left: 18px; }
+    .links { display: flex; flex-direction: column; gap: 10px; }
+    a.btn {
+      display: block;
+      padding: 13px 18px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14.5px;
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+    a.btn-secondary {
+      background: var(--sub);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    a.sub {
+      color: var(--muted);
+      font-size: 13px;
+      text-decoration: none;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="badge">100% On-Device EXIF · Date · GPS Utility</div>
+    <h1>MetaFix</h1>
+    <p>
+      Google Takeout JSON, 파일명 날짜 패턴, OpenStreetMap 지도를 이용해
+      사진과 동영상의 촬영일·GPS·EXIF 메타데이터를 100% 기기 내부에서 복구·편집하는 앱입니다.
+    </p>
+    <div class="features">
+      <ul>
+        <li><strong>Google Takeout 복원</strong>: JSON 자동 매칭으로 촬영일·GPS 복구</li>
+        <li><strong>날짜 패턴 추출</strong>: 6가지 파일명 날짜 형식 지원 및 일괄 복원</li>
+        <li><strong>지도 GPS 지정</strong>: OpenStreetMap 장소 검색 및 풀스크린 핀 선택</li>
+        <li><strong>EXIF 편집·시차·삭제</strong>: 시차 일괄 이동, 기기 태그 수정, 개인정보 EXIF 삭제</li>
+      </ul>
+    </div>
+    <div class="links">
+      <a class="btn" href="./privacy.html">개인정보처리방침 / Privacy Policy</a>
+      <a class="btn btn-secondary" href="../">HeungDev 앱 목록으로 돌아가기</a>
+      <a class="sub" href="mailto:heung.dev@gmail.com">문의: heung.dev@gmail.com</a>
+    </div>
+  </main>
+</body>
+</html>

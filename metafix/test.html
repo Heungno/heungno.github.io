@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MetaFix 비공개 테스트 참여 안내</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --sub: #f1f5f9;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #18181b;
+      --accent-text: #ffffff;
+      --badge-bg: rgba(245, 158, 11, 0.14);
+      --badge-text: #b45309;
+      --border: rgba(15, 23, 42, 0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #09090b;
+        --card: #18181b;
+        --sub: #27272a;
+        --text: #fafafa;
+        --muted: #a1a1aa;
+        --accent: #fafafa;
+        --accent-text: #09090b;
+        --badge-bg: rgba(245, 158, 11, 0.18);
+        --badge-text: #fbbf24;
+        --border: rgba(255, 255, 255, 0.10);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 28px 16px 56px;
+    }
+    .wrap { max-width: 520px; margin: 0 auto; }
+    .hero {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-weight: 800;
+      font-size: 12px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 8px; font-size: 26px; letter-spacing: -0.5px; }
+    .lead { margin: 0; color: var(--muted); font-size: 14.5px; line-height: 1.6; }
+    .steps { display: flex; flex-direction: column; gap: 14px; }
+    .step {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+    }
+    .step-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .num {
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--accent-text);
+      font-weight: 800;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .step h2 { margin: 0; font-size: 17px; letter-spacing: -0.3px; }
+    .step p { margin: 0 0 14px; color: var(--muted); font-size: 13.5px; line-height: 1.55; }
+    a.btn {
+      display: block;
+      text-align: center;
+      padding: 13px 16px;
+      border-radius: 13px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 14.5px;
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+    a.btn-outline {
+      background: var(--sub);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .note {
+      margin-top: 18px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 20px;
+    }
+    .note h3 { margin: 0 0 8px; font-size: 14.5px; }
+    .note ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 13.5px; line-height: 1.65; }
+    .note a { color: var(--badge-text); text-decoration: none; font-weight: 600; }
+    .privacy-pill {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--badge-bg);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 12.5px;
+      line-height: 1.7;
+    }
+    footer a { color: var(--badge-text); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="badge">Android Closed Beta · 1분 참여</div>
+      <h1>MetaFix 테스터 안내</h1>
+      <p class="lead">
+        사진·동영상의 EXIF·촬영일·GPS를 기기 내부에서 복구·편집하는 <strong>MetaFix</strong>의<br />
+        Google Play 비공개 테스트에 참여해 주셔서 감사합니다!
+      </p>
+    </header>
+
+    <section class="steps">
+      <article class="step">
+        <div class="step-head">
+          <div class="num">1</div>
+          <h2>테스터 그룹 가입하기</h2>
+        </div>
+        <p>
+          먼저 아래 버튼을 눌러 Google 그룹스에 <strong>[그룹 가입]</strong>을 해주세요.<br />
+          (Play 스토어에 로그인된 구글 계정으로 가입해야 합니다.)
+        </p>
+        <a class="btn" href="https://groups.google.com/g/heungdev" target="_blank" rel="noopener">
+          1단계: HeungDev 테스터 그룹 가입 →
+        </a>
+      </article>
+
+      <article class="step">
+        <div class="step-head">
+          <div class="num">2</div>
+          <h2>비공개 테스터로 참여하기</h2>
+        </div>
+        <p>
+          그룹 가입 후 아래 링크에서 <strong>[테스터 되기]</strong> 버튼을 눌러 주세요.<br />
+          초록색 <em>"You are a tester."</em> 문구가 보이면 성공입니다!
+        </p>
+        <a class="btn" href="https://play.google.com/apps/testing/com.metafix.app" target="_blank" rel="noopener">
+          2단계: Google Play 테스터 참여 →
+        </a>
+      </article>
+
+      <article class="step">
+        <div class="step-head">
+          <div class="num">3</div>
+          <h2>Google Play에서 앱 설치하기</h2>
+        </div>
+        <p>
+          참여가 완료되면 Google Play 스토어에서 <strong>MetaFix</strong>를 설치하고 실행해 보세요.
+        </p>
+        <a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.metafix.app" target="_blank" rel="noopener">
+          3단계: Google Play에서 설치하기 →
+        </a>
+      </article>
+    </section>
+
+    <section class="note">
+      <h3>📌 테스트 참여 안내</h3>
+      <ul>
+        <li>Google Play 정식 출시 심사를 위해 <strong>설치 후 14일 동안 앱을 삭제하지 않고 유지</strong>해 주시면 큰 도움이 됩니다.</li>
+        <li>원본 화질은 그대로 유지되지만, 테스트 시에는 소중한 사진은 미리 백업하거나 복사본 폴더로 체험해 보시는 것을 권장합니다.</li>
+        <li>테스트 중 불편한 점이나 버그는 언제든 <a href="mailto:heung.dev@gmail.com">heung.dev@gmail.com</a>으로 보내주세요.</li>
+      </ul>
+      <div class="privacy-pill">
+        🔒 MetaFix는 사진·동영상과 메타데이터를 외부 서버로 절대 전송하지 않으며, 100% 기기 내부에서만 처리합니다.
+      </div>
+    </section>
+
+    <footer>
+      <a href="./index.html">MetaFix 소개</a> &nbsp;·&nbsp;
+      <a href="./privacy.html">개인정보처리방침</a> &nbsp;·&nbsp;
+      <a href="../index.html">HeungDev 홈</a><br />
+      © 2026 HeungDev · heung.dev@gmail.com
+    </footer>
+  </main>
+</body>
+</html>

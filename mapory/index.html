@@ -4,99 +4,63 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>맵포리 (Mapory) — 온디바이스 여행 지도</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f6f8fb;
-      --card: #ffffff;
-      --sub: #f1f5f9;
-      --text: #0f172a;
-      --muted: #475569;
-      --accent: #11a16f;
-      --border: rgba(15, 23, 42, 0.10);
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0b1220;
-        --card: #121c2e;
-        --sub: #18253c;
-        --text: #e2e8f0;
-        --muted: #94a3b8;
-        --accent: #34d399;
-        --border: rgba(255, 255, 255, 0.10);
-      }
-    }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      display: flex;
-      min-height: 100vh;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-    }
-    .card {
-      max-width: 520px;
-      width: 100%;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      padding: 36px 28px;
-      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.08);
-      text-align: center;
-    }
-    h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.5px; }
-    p { margin: 0 0 20px; color: var(--muted); line-height: 1.6; font-size: 15px; }
-    .badge {
-      display: inline-block;
-      background: rgba(17, 161, 111, 0.14);
-      color: var(--accent);
-      font-weight: 700;
-      font-size: 12px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      margin-bottom: 16px;
-    }
-    .links { display: flex; flex-direction: column; gap: 10px; margin-top: 24px; }
-    a.btn {
-      display: block;
-      padding: 13px 18px;
-      border-radius: 14px;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 14.5px;
-      background: var(--accent);
-      color: #ffffff;
-    }
-    a.btn-secondary {
-      background: var(--sub);
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
-    a.sub {
-      color: var(--muted);
-      font-size: 13px;
-      text-decoration: none;
-      margin-top: 6px;
-    }
-  </style>
+  <meta name="description" content="갤러리 사진의 GPS·촬영일 정보를 100% 기기 내부에서만 스캔해 나만의 2D·3D 여행 지도와 여행 스토리를 완성하는 온디바이스 Android 앱 맵포리(Mapory)." />
+  <link rel="stylesheet" href="../assets/css/common.css" />
 </head>
-<body>
-  <main class="card">
-    <div class="badge">100% On-Device Travel Atlas</div>
-    <h1>맵포리 (Mapory)</h1>
-    <p>
-      스마트폰 갤러리 사진의 위치·촬영일 메타데이터를 기기 내부에서만 스캔해
-      나만의 2D·3D 여행 지도와 여행 스토리를 완성하는 앱입니다.<br />
-      사진과 GPS 정보는 외부 서버로 절대 전송되지 않습니다.
-    </p>
-    <div class="links">
-      <a class="btn" href="./test.html">비공개 테스트 참여하기 (Android)</a>
-      <a class="btn btn-secondary" href="./privacy.html">개인정보처리방침 / Privacy Policy</a>
-      <a class="sub" href="mailto:heung.dev@gmail.com">문의: heung.dev@gmail.com</a>
-    </div>
-  </main>
+<body data-base=".." data-nav="apps" data-theme="mapory">
+  <canvas id="space-canvas" aria-hidden="true"></canvas>
+  <div class="space-vignette" aria-hidden="true"></div>
+
+  <div class="site-shell">
+    <div id="site-header-mount"></div>
+
+    <main class="page-main page-main--card">
+      <div class="breadcrumb">
+        <a href="../index.html">HeungDev 홈</a>
+        <span>/</span>
+        <span>맵포리 (Mapory)</span>
+      </div>
+
+      <article class="glass-card detail-card">
+        <div class="featured-head" style="margin-bottom:18px;">
+          <div class="app-icon-slot">
+            <img src="./icon.png" alt="맵포리 앱 아이콘" width="60" height="60" />
+          </div>
+          <div class="featured-meta">
+            <span class="status-badge status-badge--beta">비공개 테스트 중 · Travel Atlas</span>
+            <h1 style="margin:6px 0 2px;font-size:28px;">맵포리 (Mapory)</h1>
+            <p>Android · 온디바이스 2D·3D 여행 지도</p>
+          </div>
+        </div>
+
+        <p>
+          스마트폰 갤러리 사진의 위치·촬영일 메타데이터를 기기 내부에서만 스캔해
+          나만의 2D·3D 여행 지도와 여행 스토리를 완성하는 앱입니다.
+        </p>
+
+        <div class="callout-box">
+          🔒 사진과 GPS 정보는 외부 서버로 절대 전송되지 않으며, 모든 분석과 지도 생성이 100% 기기 내부에서만 처리됩니다.
+        </div>
+
+        <ul class="feature-summary" style="margin:20px 0 24px;">
+          <li><strong>자동 여행 스캔</strong>: 갤러리 사진의 EXIF GPS·촬영일을 기기 내부에서 빠르게 정리</li>
+          <li><strong>2D·3D 여행 지도</strong>: 방문한 국가·도시가 채색되는 나만의 인터랙티브 여행 지도</li>
+          <li><strong>여행 일지 &amp; 스토리</strong>: 날짜별·장소별 여행 기록과 통계 카드를 한눈에 확인</li>
+        </ul>
+
+        <div class="btn-row">
+          <a class="btn btn-primary btn-full" href="./test.html">비공개 테스트 참여하기 (Android)</a>
+          <a class="btn btn-ghost btn-full" href="https://play.google.com/store/apps/details?id=com.mapory.app" target="_blank" rel="noopener">Google Play 스토어 보기</a>
+          <a class="btn btn-ghost btn-full" href="./privacy.html">개인정보처리방침 / Privacy Policy</a>
+          <a class="btn btn-ghost btn-full" href="../index.html">← HeungDev 앱 목록으로 돌아가기</a>
+        </div>
+      </article>
+    </main>
+
+    <div id="site-footer-mount"></div>
+  </div>
+
+  <script type="module" src="../assets/js/layout.js"></script>
+  <script type="module" src="../assets/js/space-scene.js"></script>
 </body>
 </html>

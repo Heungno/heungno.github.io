@@ -1,0 +1,38 @@
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <strong>© 2026 HeungDev</strong> · 온디바이스 중심 Android 개발자
+    </div>
+    <div class="footer-links">
+      <a href="{{BASE}}/mapory/">맵포리</a>
+      <a href="{{BASE}}/metafix/">MetaFix</a>
+      <button type="button" data-open-privacy-modal>개인정보처리방침</button>
+      <a href="{{BASE}}/privacy.html">심사용 정책 URL</a>
+      <a href="mailto:heung.dev@gmail.com">heung.dev@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+  <div class="modal-panel">
+    <div class="modal-head">
+      <h2 id="privacy-modal-title">HeungDev 개인정보처리방침 요약</h2>
+      <button class="modal-close" type="button" aria-label="닫기" data-close-privacy-modal>✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="callout-box">
+        HeungDev의 Android 앱(맵포리, MetaFix 등)은 사용자의 사진·동영상 원본과 GPS 위치 메타데이터를 외부 서버로 전송하지 않으며, 모든 핵심 기능을 100% 기기 내부(온디바이스)에서 처리합니다.
+      </div>
+      <h3>1. 개인정보 수집 및 처리</h3>
+      <p>개발자는 별도의 회원 가입 서버를 운영하지 않으며, 앱 이용 과정에서 생성되는 여행 지도 데이터, EXIF/GPS 편집 기록, 앱 설정은 모두 사용자 기기 내부에만 저장됩니다.</p>
+      <h3>2. 제3자 SDK 및 광고</h3>
+      <p>무료 기능 제공을 위해 Google AdMob 및 Google Play 결제 서비스가 포함될 수 있으며, 이 경우 Google 개인정보처리방침에 따라 광고 ID 등이 처리될 수 있습니다.</p>
+      <h3>3. 데이터 삭제 및 문의</h3>
+      <p>앱 내 초기화 기능 또는 앱 삭제 시 기기 내 모든 로컬 데이터가 즉시 삭제됩니다. 문의: <a href="mailto:heung.dev@gmail.com">heung.dev@gmail.com</a></p>
+    </div>
+    <div class="modal-foot">
+      <a class="btn btn-ghost" href="{{BASE}}/privacy.html">전체 개인정보처리방침 보기 →</a>
+      <button class="btn btn-primary" type="button" data-close-privacy-modal>확인</button>
+    </div>
+  </div>
+</div>

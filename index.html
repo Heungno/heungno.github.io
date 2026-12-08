@@ -3,145 +3,67 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HeungDev — Mobile Apps</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f6f8fb;
-      --card: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --accent: #11a16f;
-      --border: rgba(15, 23, 42, 0.10);
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0b1220;
-        --card: #121c2e;
-        --text: #e2e8f0;
-        --muted: #94a3b8;
-        --accent: #34d399;
-        --border: rgba(255, 255, 255, 0.10);
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      min-height: 100vh;
-      padding: 48px 20px 64px;
-    }
-    .wrap { max-width: 760px; margin: 0 auto; }
-    header { margin-bottom: 32px; }
-    .brand {
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 8px;
-    }
-    h1 { margin: 0 0 8px; font-size: 32px; letter-spacing: -0.6px; }
-    .lead { margin: 0; color: var(--muted); font-size: 15.5px; line-height: 1.6; }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-      gap: 16px;
-      margin-top: 28px;
-    }
-    .app-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.05);
-    }
-    .app-tag {
-      align-self: flex-start;
-      font-size: 11.5px;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: rgba(17, 161, 111, 0.14);
-      color: var(--accent);
-    }
-    .app-card h2 { margin: 4px 0 0; font-size: 20px; letter-spacing: -0.3px; }
-    .app-card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.6; flex: 1; }
-    .actions { display: flex; gap: 10px; margin-top: 10px; flex-wrap: wrap; }
-    .btn {
-      display: inline-block;
-      padding: 9px 14px;
-      border-radius: 12px;
-      text-decoration: none;
-      font-size: 13px;
-      font-weight: 700;
-      background: var(--accent);
-      color: #ffffff;
-    }
-    .btn-ghost {
-      background: transparent;
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
-    footer {
-      margin-top: 48px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 13px;
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-    footer a { color: var(--accent); text-decoration: none; }
-  </style>
+  <title>HeungDev — Android Apps</title>
+  <meta name="description" content="일상의 기록을 100% 온디바이스로 안전하게 담아내는 Android 개발자 HeungDev의 앱 목록입니다." />
+  <link rel="stylesheet" href="./assets/css/common.css" />
 </head>
-<body>
-  <div class="wrap">
-    <header>
-      <div class="brand">HeungDev</div>
-      <h1>만들고 기록하는 모바일 앱</h1>
-      <p class="lead">일상의 기록을 깔끔하고 안전하게 담아내는 안드로이드 앱을 만듭니다.</p>
-    </header>
+<body data-base="." data-nav="apps">
+  <canvas id="space-canvas" aria-hidden="true"></canvas>
+  <div class="space-vignette" aria-hidden="true"></div>
 
-    <section class="grid">
-      <article class="app-card">
-        <span class="app-tag">Android · Travel</span>
-        <h2>맵포리 (Mapory)</h2>
+  <div class="site-shell">
+    <div id="site-header-mount"></div>
+
+    <main class="page-main">
+      <section class="hub-intro" aria-labelledby="hero-title">
+        <span class="hero-badge">On-Device Android Studio</span>
+        <h1 id="hero-title">지구 위의 기록을,<br />내 기기 안에 안전하게.</h1>
         <p>
-          갤러리 사진의 GPS·촬영일 정보를 100% 기기 내부에서만 스캔해
-          나만의 2D·3D 여행 지도와 여행 스토리를 완성하는 온디바이스 여행 기록 앱입니다.
+          사진과 위치 데이터를 외부 서버로 보내지 않는 100% 온디바이스 Android 앱을 만듭니다.
+          아래 앱을 선택해 상세 소개와 테스트 참여 안내를 확인해 보세요.
         </p>
-        <div class="actions">
-          <a class="btn" href="./mapory/">앱 소개</a>
-          <a class="btn btn-ghost" href="./mapory/privacy.html">개인정보처리방침</a>
-        </div>
-      </article>
+      </section>
 
-      <article class="app-card">
-        <span class="app-tag">Android · Utility</span>
-        <h2>MetaFix</h2>
-        <p>
-          Google Takeout JSON, 파일명 날짜 패턴, OpenStreetMap 지도를 이용해
-          사진·동영상의 EXIF·날짜·GPS를 100% 기기 내부에서 복구·편집하는 메타데이터 도구입니다.
-        </p>
-        <div class="actions">
-          <a class="btn" href="./metafix/">앱 소개</a>
-          <a class="btn btn-ghost" href="./metafix/privacy.html">개인정보처리방침</a>
-        </div>
-      </article>
-    </section>
+      <section class="app-hub-grid" aria-label="Android 앱 목록">
+        <a class="glass-card app-hub-card" href="./mapory/">
+          <div class="app-icon-slot">
+            <img src="./mapory/icon.png" alt="맵포리 앱 아이콘" width="60" height="60" />
+          </div>
+          <div class="app-hub-body">
+            <div class="app-hub-top">
+              <h2>맵포리 (Mapory)</h2>
+              <span class="status-badge status-badge--beta">비공개 테스트 중</span>
+            </div>
+            <p>갤러리 사진의 GPS·촬영일로 완성하는 100% 온디바이스 2D·3D 여행 지도</p>
+          </div>
+          <span class="app-hub-arrow" aria-hidden="true">→</span>
+        </a>
 
-    <footer>
-      <span>© 2026 HeungDev</span>
-      <span>Contact: <a href="mailto:heung.dev@gmail.com">heung.dev@gmail.com</a></span>
-    </footer>
+        <a class="glass-card app-hub-card" href="./metafix/">
+          <div class="app-icon-slot app-icon-slot--amber">
+            <img src="./metafix/icon.svg" alt="MetaFix 앱 아이콘" width="60" height="60" />
+          </div>
+          <div class="app-hub-body">
+            <div class="app-hub-top">
+              <h2>MetaFix</h2>
+              <span class="status-badge status-badge--beta">비공개 테스트 중</span>
+            </div>
+            <p>Takeout JSON·파일명·지도로 사진·동영상의 EXIF·날짜·GPS를 복구·편집</p>
+          </div>
+          <span class="app-hub-arrow" aria-hidden="true">→</span>
+        </a>
+      </section>
+
+      <div class="hero-hint" style="margin-top:22px;">
+        <span class="hero-hint-dot" aria-hidden="true"></span>
+        <span>배경을 탭(클릭)하면 우주인이 제트팩으로 날아가고, 우주인을 탭하면 공중제비를 돕니다.</span>
+      </div>
+    </main>
+
+    <div id="site-footer-mount"></div>
   </div>
+
+  <script type="module" src="./assets/js/layout.js"></script>
+  <script type="module" src="./assets/js/space-scene.js"></script>
 </body>
 </html>

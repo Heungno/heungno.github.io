@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MetaFix 비공개 테스트 참여 안내</title>
+  <meta name="description" content="MetaFix Android Google Play 비공개 테스트 3단계 참여 안내 페이지입니다." />
+  <link rel="stylesheet" href="../assets/css/common.css" />
+</head>
+<body data-base=".." data-nav="apps" data-theme="metafix">
+  <canvas id="space-canvas" aria-hidden="true"></canvas>
+  <div class="space-vignette" aria-hidden="true"></div>
+
+  <div class="site-shell">
+    <div id="site-header-mount"></div>
+
+    <main class="page-main page-main--narrow">
+      <div class="breadcrumb">
+        <a href="../index.html">HeungDev 홈</a>
+        <span>/</span>
+        <a href="./index.html">MetaFix</a>
+        <span>/</span>
+        <span>비공개 테스트</span>
+      </div>
+
+      <section class="glass-card detail-card" style="margin-bottom:22px;">
+        <span class="status-badge status-badge--beta">Android Closed Beta · 1분 참여</span>
+        <h1 style="margin-top:12px;">MetaFix 테스터 안내</h1>
+        <p style="margin-bottom:0;">
+          사진·동영상의 EXIF·날짜·GPS를 100% 기기 내부에서 복구·편집하는 <strong>MetaFix</strong>의
+          Google Play 비공개 테스트에 참여해 주셔서 감사합니다! 아래 3단계를 순서대로 진행해 주세요.
+        </p>
+      </section>
+
+      <section class="steps-grid">
+        <article class="glass-card step-card">
+          <div class="step-num">
+            <span class="step-circle">1</span>
+            <span>STEP 1</span>
+          </div>
+          <h3>테스터 그룹 가입하기</h3>
+          <p>
+            먼저 아래 버튼을 눌러 Google 그룹스에 <strong>[그룹 가입]</strong>을 해주세요.
+            (Play 스토어에 로그인된 구글 계정으로 가입해야 합니다.)
+          </p>
+          <a class="btn btn-primary btn-full" href="https://groups.google.com/g/heungdev" target="_blank" rel="noopener">
+            HeungDev 테스터 그룹 가입 →
+          </a>
+        </article>
+
+        <article class="glass-card step-card">
+          <div class="step-num">
+            <span class="step-circle">2</span>
+            <span>STEP 2</span>
+          </div>
+          <h3>비공개 테스터로 참여하기</h3>
+          <p>
+            그룹 가입 후 아래 링크에서 <strong>[테스터 되기]</strong> 버튼을 눌러 주세요.
+            초록색 <em>"You are a tester."</em> 문구가 보이면 성공입니다!
+          </p>
+          <a class="btn btn-primary btn-full" href="https://play.google.com/apps/testing/com.metafix.app" target="_blank" rel="noopener">
+            Google Play 테스터 참여 →
+          </a>
+        </article>
+
+        <article class="glass-card step-card">
+          <div class="step-num">
+            <span class="step-circle">3</span>
+            <span>STEP 3</span>
+          </div>
+          <h3>Google Play에서 앱 설치하기</h3>
+          <p>
+            참여가 완료되면 Google Play 스토어에서 <strong>MetaFix</strong>를 설치하고 실행해 보세요.
+          </p>
+          <a class="btn btn-ghost btn-full" href="https://play.google.com/store/apps/details?id=com.metafix.app" target="_blank" rel="noopener">
+            Google Play에서 설치하기 →
+          </a>
+        </article>
+      </section>
+
+      <!-- 그룹스 가입이 어려운 분들을 위한 이메일 직접 등록 폼 -->
+      <section class="glass-card tester-form-card" style="margin-bottom:22px;">
+        <div class="tester-form-head">
+          <h3>구글 그룹스 가입이 어려우신가요? 이메일로 직접 등록해 드립니다</h3>
+          <p>
+            Google Play 스토어에 로그인된 Gmail 주소를 남겨 주시면 개발자가 MetaFix 테스터 목록에 직접 등록한 뒤 안내 메일을 보내드립니다.
+          </p>
+        </div>
+
+        <!--
+          추후 외부 폼 백엔드 연동 시 아래 action 속성에 Formspree 또는 Google Forms URL을 입력하세요.
+          예시(Formspree): action="https://formspree.io/f/YOUR_FORM_ID" method="POST"
+          예시(Google Forms): action="https://docs.google.com/forms/d/e/YOUR_FORM_ID/formResponse" method="POST"
+        -->
+        <form id="tester-email-form" class="tester-form" action="#" method="POST" novalidate>
+          <label for="tester-email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Google 계정 이메일</label>
+          <input
+            id="tester-email"
+            name="email"
+            type="email"
+            class="tester-input"
+            placeholder="Google Play 계정 이메일 (예: example@gmail.com)"
+            autocomplete="email"
+            required
+          />
+          <button type="submit" class="btn btn-primary">테스터 등록 신청</button>
+        </form>
+
+        <div id="tester-form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+      </section>
+
+      <section class="glass-card detail-card">
+        <h2 style="margin-top:0;">📌 테스트 참여 안내</h2>
+        <ul>
+          <li>Google Play 정식 출시 심사를 위해 <strong>설치 후 14일 동안 앱을 삭제하지 않고 유지</strong>해 주시면 큰 도움이 됩니다.</li>
+          <li>테스트 중 불편한 점이나 버그는 언제든 <a href="mailto:heung.dev@gmail.com">heung.dev@gmail.com</a>으로 보내주세요.</li>
+        </ul>
+        <div class="callout-box">
+          🔒 MetaFix는 사진 원본과 EXIF·GPS 메타데이터를 외부 서버로 절대 전송하지 않으며, 100% 기기 내부에서만 처리합니다.
+        </div>
+        <div class="btn-row" style="margin-top:20px;">
+          <a class="btn btn-ghost" href="./index.html">MetaFix 소개</a>
+          <a class="btn btn-ghost" href="./privacy.html">개인정보처리방침</a>
+          <a class="btn btn-primary" href="../index.html">HeungDev 홈으로</a>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+  </div>
+
+  <script type="module" src="../assets/js/layout.js"></script>
+  <script type="module" src="../assets/js/space-scene.js"></script>
+</body>
+</html>

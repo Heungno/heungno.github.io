@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Globingo (글로빙고) — 3D 지구본 지리 퀴즈 게임</title>
+  <meta name="description" content="3D 토이 지구본을 돌려 전 세계 나라를 찾아내는 오프라인 캐주얼 지리 퀴즈 게임 Globingo(글로빙고)." />
+  <link rel="stylesheet" href="../assets/css/common.css" />
+</head>
+<body data-base=".." data-nav="apps" data-theme="mapory">
+  <canvas id="space-canvas" aria-hidden="true"></canvas>
+  <div class="space-vignette" aria-hidden="true"></div>
+
+  <div class="site-shell">
+    <div id="site-header-mount"></div>
+
+    <main class="page-main page-main--card">
+      <div class="breadcrumb">
+        <a href="../index.html">HeungDev 홈</a>
+        <span>/</span>
+        <span>Globingo (글로빙고)</span>
+      </div>
+
+      <article class="glass-card detail-card">
+        <div class="featured-head" style="margin-bottom:18px;">
+          <div class="app-icon-slot">
+            <img src="./icon.png" alt="Globingo 앱 아이콘" width="60" height="60" />
+          </div>
+          <div class="featured-meta">
+            <span class="status-badge status-badge--beta">비공개 테스트 중 · 3D Globe Quiz</span>
+            <h1 style="margin:6px 0 2px;font-size:28px;">Globingo (글로빙고)</h1>
+            <p>Android · 3D 토이 지구본 지리 퀴즈 게임</p>
+          </div>
+        </div>
+
+        <p>
+          손끝으로 3D 토이 지구본을 빙글빙글 돌려 나라 찾기·국기·수도·음식·랜드마크·위인 퀴즈의
+          정답 국가를 탭해 맞히는 밝고 경쾌한 캐주얼 지리 퀴즈 게임입니다.
+        </p>
+
+        <div class="callout-box">
+          🌏 총 885개 퀴즈와 전 세계 국가 경계 데이터가 앱 내부에 포함되어 오프라인에서도 바로 즐길 수 있으며, 개인정보를 외부 서버로 수집하지 않습니다.
+        </div>
+
+        <ul class="feature-summary" style="margin:20px 0 24px;">
+          <li><strong>885+ 오프라인 퀴즈</strong>: 나라 찾기·국기·수도·음식·랜드마크·위인 6개 카테고리와 3단계 난이도</li>
+          <li><strong>오늘의 5문제 &amp; 서바이벌</strong>: 매일 전 세계가 같은 5문제로 겨루는 데일리 챌린지와 무한 연승 서바이벌</li>
+          <li><strong>3D 점프 궤적 &amp; 하드코어</strong>: 3번의 기회 동안 방향·거리 힌트, 라운드 종료 시 점프 총 이동 거리 표시, 나라 이름 숨김 하드코어 모드(+30% 점수)</li>
+          <li><strong>3종 테마 &amp; 6개 언어</strong>: 닌텐도 토이·별빛 아케이드·보물지도 테마와 6개 언어 국가명 지원</li>
+        </ul>
+
+        <div class="btn-row">
+          <a class="btn btn-primary btn-full" href="./test.html">비공개 테스트 참여하기 (Android)</a>
+          <a class="btn btn-ghost btn-full" href="https://play.google.com/store/apps/details?id=com.heungno.globingo" target="_blank" rel="noopener">Google Play 스토어 보기</a>
+          <a class="btn btn-ghost btn-full" href="./privacy.html">개인정보처리방침 / Privacy Policy</a>
+          <a class="btn btn-ghost btn-full" href="../index.html">← HeungDev 앱 목록으로 돌아가기</a>
+        </div>
+      </article>
+    </main>
+
+    <div id="site-footer-mount"></div>
+  </div>
+
+  <script type="module" src="../assets/js/layout.js"></script>
+  <script type="module" src="../assets/js/space-scene.js"></script>
+</body>
+</html>

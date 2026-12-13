@@ -1,0 +1,62 @@
+name: Globingo patch manifest
+
+# globingo/patch/ 아래 문제·이미지·문제팩 파일이 main에 올라올 때만 실행됩니다.
+# 홈페이지(index.html, privacy.html 등)나 다른 앱 폴더를 고칠 때는 실행되지 않습니다.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'globingo/patch/quizzes/**'
+      - 'globingo/patch/images/**'
+      - 'globingo/patch/packs/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: globingo-patch-manifest
+  cancel-in-progress: false
+
+jobs:
+  update-manifest:
+    # 봇이 만든 커밋으로 다시 돌아 무한 반복하지 않도록 막습니다.
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Recompute manifest
+        id: update
+        run: python .github/scripts/update_globingo_manifest.py
+
+      - name: Commit and push manifest
+        if: steps.update.outputs.changed == 'true'
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add globingo/patch/manifest.json
+          if git diff --cached --quiet; then
+            echo "manifest.json에 커밋할 변경이 없습니다."
+            exit 0
+          fi
+          git commit -m "chore(globingo): 패치 manifest 자동 갱신 (v${{ steps.update.outputs.version }})"
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push origin HEAD:main; then
+              echo "manifest.json 푸시 완료 (v${{ steps.update.outputs.version }})"
+              exit 0
+            fi
+            echo "푸시 재시도 ${attempt}/3"
+            sleep 5
+          done
+          echo "manifest.json 푸시에 실패했습니다." >&2
+          exit 1

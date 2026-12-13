@@ -1,0 +1,4102 @@
+[
+  {
+    "id": "ppl_kor",
+    "category": "people",
+    "emoji": "👑",
+    "prompt": "세종대왕 (한글 창제)",
+    "promptEn": "King Sejong the Great",
+    "countryId": "KOR",
+    "lat": 37.5796,
+    "lng": 126.977,
+    "continent": "아시아",
+    "hint": "백성을 위해 과학적이고 배우기 쉬운 문자를 만들었어요.",
+    "fact": "1443년 훈민정음을 창제하고 측우기·해시계 등 과학 발전도 이끌었습니다.",
+    "imageAsset": "assets/images/people/ppl_kor.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "He created a scientific, easy-to-learn writing system for the common people.",
+        "fact": "In 1443, he created Hangul and also led scientific advances such as the rain gauge and sundial."
+      },
+      "ja": {
+        "prompt": "世宗大王（ハングル創製）",
+        "hint": "民のために科学的で学びやすい文字を作りました。",
+        "fact": "1443年にハングルを創製し、雨量計や日時計など科学の発展も導きました。"
+      },
+      "zh": {
+        "prompt": "世宗大王（创制韩文）",
+        "hint": "为百姓创造了科学易学的文字。",
+        "fact": "1443年创制训民正音，还引领了测雨器、日晷等科学发展。"
+      },
+      "es": {
+        "prompt": "Sejong el Grande",
+        "hint": "Creó una escritura científica y fácil de aprender para el pueblo.",
+        "fact": "En 1443 creó el hangeul y también impulsó la ciencia, con el pluviómetro y el reloj de sol."
+      },
+      "fr": {
+        "prompt": "Roi Sejong le Grand",
+        "hint": "Il a créé une écriture scientifique et facile à apprendre, pour le peuple.",
+        "fact": "En 1443, il a créé le hangeul et a aussi fait progresser la science, avec le pluviomètre et le cadran solaire."
+      }
+    }
+  },
+  {
+    "id": "ppl_ita",
+    "category": "people",
+    "emoji": "🎨",
+    "prompt": "레오나르도 다빈치",
+    "promptEn": "Leonardo da Vinci",
+    "countryId": "ITA",
+    "lat": 43.7874,
+    "lng": 10.9277,
+    "continent": "유럽",
+    "hint": "모나리자와 최후의 만찬을 그린 르네상스 천재예요.",
+    "fact": "화가이자 해부학자·발명가로 헬리콥터 스케치도 남겼습니다.",
+    "imageAsset": "assets/images/people/ppl_ita.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A Renaissance genius who painted the Mona Lisa and The Last Supper.",
+        "fact": "He was a painter, anatomist, and inventor who also left sketches of a helicopter."
+      },
+      "ja": {
+        "prompt": "レオナルド・ダ・ヴィンチ",
+        "hint": "『モナ・リザ』と『最後の晩餐』を描いたルネサンスの天才です。",
+        "fact": "画家であり解剖学者・発明家で、ヘリコプターのスケッチも残しました。"
+      },
+      "zh": {
+        "prompt": "列奥纳多·达·芬奇",
+        "hint": "画了《蒙娜丽莎》和《最后的晚餐》的文艺复兴天才。",
+        "fact": "既是画家，也是解剖学家、发明家，还留下了直升机草图。"
+      },
+      "es": {
+        "prompt": "Leonardo da Vinci",
+        "hint": "Es el genio renacentista que pintó la Mona Lisa y La última cena.",
+        "fact": "Pintor, anatomista e inventor, también dejó bocetos de un helicóptero."
+      },
+      "fr": {
+        "prompt": "Léonard de Vinci",
+        "hint": "C'est un génie de la Renaissance, auteur de La Joconde et de La Cène.",
+        "fact": "Peintre, anatomiste et inventeur, il a aussi laissé des croquis d'hélicoptère."
+      }
+    }
+  },
+  {
+    "id": "ppl_aut",
+    "category": "people",
+    "emoji": "🎼",
+    "prompt": "볼프강 아마데우스 모차르트",
+    "promptEn": "Wolfgang Amadeus Mozart",
+    "countryId": "AUT",
+    "lat": 47.8095,
+    "lng": 13.055,
+    "continent": "유럽",
+    "hint": "잘츠부르크에서 태어난 천재 고전파 작곡가예요.",
+    "fact": "5살에 첫 작곡을 시작해 평생 600곡 이상을 남겼습니다.",
+    "imageAsset": "assets/images/people/ppl_aut.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A child prodigy composer born in Salzburg.",
+        "fact": "He began composing at age five and left more than 600 works in his lifetime."
+      },
+      "ja": {
+        "prompt": "ヴォルフガング・アマデウス・モーツァルト",
+        "hint": "ザルツブルクで生まれた天才古典派作曲家です。",
+        "fact": "5歳で初めて作曲を始め、生涯で600曲以上を残しました。"
+      },
+      "zh": {
+        "prompt": "沃尔夫冈·阿马多伊斯·莫扎特",
+        "hint": "出生于萨尔茨堡的天才古典派作曲家。",
+        "fact": "5岁开始作曲，一生留下600多首作品。"
+      },
+      "es": {
+        "prompt": "Wolfgang Amadeus Mozart",
+        "hint": "Es un compositor genial del clasicismo, nacido en Salzburgo.",
+        "fact": "Empezó a componer a los 5 años y dejó más de 600 obras en su vida."
+      },
+      "fr": {
+        "prompt": "Wolfgang Amadeus Mozart",
+        "hint": "C'est un génie de la musique classique, né à Salzbourg.",
+        "fact": "Il a commencé à composer à 5 ans et a laissé plus de 600 œuvres au cours de sa vie."
+      }
+    }
+  },
+  {
+    "id": "ppl_deu",
+    "category": "people",
+    "emoji": "⚛️",
+    "prompt": "알베르트 아인슈타인",
+    "promptEn": "Albert Einstein",
+    "countryId": "DEU",
+    "lat": 48.4011,
+    "lng": 9.9876,
+    "continent": "유럽",
+    "hint": "상대성 이론(E=mc²)을 발표한 물리학자예요.",
+    "fact": "어린 시절 나침반 바늘이 움직이는 걸 보고 과학에 매료됐습니다.",
+    "imageAsset": "assets/images/people/ppl_deu.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A physicist who published the theory of relativity (E=mc²).",
+        "fact": "As a child, he was fascinated by science after seeing a compass needle move."
+      },
+      "ja": {
+        "prompt": "アルベルト・アインシュタイン",
+        "hint": "相対性理論（E=mc²）を発表した物理学者です。",
+        "fact": "幼い頃、コンパスの針が動くのを見て科学に魅了されました。"
+      },
+      "zh": {
+        "prompt": "阿尔伯特·爱因斯坦",
+        "hint": "发表相对论（E=mc²）的物理学家。",
+        "fact": "小时候看到指南针指针转动，从此迷上了科学。"
+      },
+      "es": {
+        "prompt": "Albert Einstein",
+        "hint": "Es el físico que presentó la teoría de la relatividad (E=mc²).",
+        "fact": "De niño, al ver moverse la aguja de una brújula, se apasionó por la ciencia."
+      },
+      "fr": {
+        "prompt": "Albert Einstein",
+        "hint": "C'est le physicien qui a publié la théorie de la relativité (E=mc²).",
+        "fact": "Enfant, il a été fasciné par la science en voyant bouger l'aiguille d'une boussole."
+      }
+    }
+  },
+  {
+    "id": "ppl_gbr",
+    "category": "people",
+    "emoji": "🍎",
+    "prompt": "아이작 뉴턴",
+    "promptEn": "Isaac Newton",
+    "countryId": "GBR",
+    "lat": 52.8087,
+    "lng": -0.629,
+    "continent": "유럽",
+    "hint": "만유인력의 법칙과 미적분학을 정립했어요.",
+    "fact": "프리즘 실험으로 흰 빛이 무지개색으로 나뉜다는 것도 증명했습니다.",
+    "imageAsset": "assets/images/people/ppl_gbr.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "He established the law of universal gravitation and calculus.",
+        "fact": "His prism experiment also proved that white light splits into rainbow colors."
+      },
+      "ja": {
+        "prompt": "アイザック・ニュートン",
+        "hint": "万有引力の法則と微積分学を確立しました。",
+        "fact": "プリズムの実験で、白い光が虹色に分かれることも証明しました。"
+      },
+      "zh": {
+        "prompt": "艾萨克·牛顿",
+        "hint": "确立了万有引力定律和微积分学。",
+        "fact": "通过棱镜实验证明白光会分成彩虹色。"
+      },
+      "es": {
+        "prompt": "Isaac Newton",
+        "hint": "Estableció la ley de la gravitación universal y el cálculo.",
+        "fact": "Con un prisma demostró también que la luz blanca se descompone en los colores del arcoíris."
+      },
+      "fr": {
+        "prompt": "Isaac Newton",
+        "hint": "Il a établi la loi de la gravitation universelle et le calcul infinitésimal.",
+        "fact": "Son expérience du prisme a aussi prouvé que la lumière blanche se décompose en couleurs d'arc-en-ciel."
+      }
+    }
+  },
+  {
+    "id": "ppl_pol",
+    "category": "people",
+    "emoji": "🧪",
+    "prompt": "마리 퀴리 (Marie Curie)",
+    "promptEn": "Marie Curie",
+    "countryId": "POL",
+    "lat": 52.2297,
+    "lng": 21.0122,
+    "continent": "유럽",
+    "hint": "방사능 연구로 노벨상을 두 번 받은 과학자예요.",
+    "fact": "고국을 기려 자신이 발견한 원소 이름을 '폴로늄(Polonium)'이라 지었습니다.",
+    "imageAsset": "assets/images/people/ppl_pol.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A scientist who won the Nobel Prize twice for research on radioactivity.",
+        "fact": "To honor her homeland, she named an element she discovered 'Polonium'."
+      },
+      "ja": {
+        "prompt": "マリ・キュリー",
+        "hint": "放射能の研究でノーベル賞を2回受賞した科学者です。",
+        "fact": "祖国を記念して、自分が発見した元素を「ポロニウム（Polonium）」と名づけました。"
+      },
+      "zh": {
+        "prompt": "玛丽·居里",
+        "hint": "因放射性研究两次获得诺贝尔奖的科学家。",
+        "fact": "为纪念祖国，把自己发现的元素命名为“钋”。"
+      },
+      "es": {
+        "prompt": "Marie Curie",
+        "hint": "Es una científica que ganó dos premios Nobel por sus investigaciones sobre la radiactividad.",
+        "fact": "En honor a su patria, llamó 'polonio' al elemento que descubrió."
+      },
+      "fr": {
+        "prompt": "Marie Curie",
+        "hint": "C'est une scientifique qui a reçu deux prix Nobel pour ses recherches sur la radioactivité.",
+        "fact": "Pour honorer son pays natal, elle a nommé « polonium » l'élément qu'elle avait découvert."
+      }
+    }
+  },
+  {
+    "id": "ppl_zaf",
+    "category": "people",
+    "emoji": "🕊️",
+    "prompt": "넬슨 만델라",
+    "promptEn": "Nelson Mandela",
+    "countryId": "ZAF",
+    "lat": -31.7977,
+    "lng": 28.6003,
+    "continent": "아프리카",
+    "hint": "인종차별(아파르트헤이트)을 철폐하고 첫 흑인 대통령이 됐어요.",
+    "fact": "27년 수감 후 용서와 화해의 리더십으로 노벨 평화상을 받았습니다.",
+    "imageAsset": "assets/images/people/ppl_zaf.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "He ended racial segregation (apartheid) and became the first Black president.",
+        "fact": "After 27 years in prison, he won the Nobel Peace Prize for leadership based on forgiveness and reconciliation."
+      },
+      "ja": {
+        "prompt": "ネルソン・マンデラ",
+        "hint": "人種差別（アパルトヘイト）を撤廃し、初の黒人大統領になりました。",
+        "fact": "27年の投獄の後、許しと和解のリーダーシップでノーベル平和賞を受賞しました。"
+      },
+      "zh": {
+        "prompt": "纳尔逊·曼德拉",
+        "hint": "废除种族隔离，成为首位黑人总统。",
+        "fact": "入狱27年后，以宽恕与和解的领导力获得诺贝尔和平奖。"
+      },
+      "es": {
+        "prompt": "Nelson Mandela",
+        "hint": "Acabó con el apartheid y se convirtió en el primer presidente negro.",
+        "fact": "Tras 27 años preso, recibió el Nobel de la Paz por su liderazgo de perdón y reconciliación."
+      },
+      "fr": {
+        "prompt": "Nelson Mandela",
+        "hint": "Il a aboli l'apartheid et est devenu le premier président noir.",
+        "fact": "Après 27 ans de prison, il a reçu le prix Nobel de la paix pour son leadership fondé sur le pardon et la réconciliation."
+      }
+    }
+  },
+  {
+    "id": "ppl_ind",
+    "category": "people",
+    "emoji": "☮️",
+    "prompt": "마하트마 간디",
+    "promptEn": "Mahatma Gandhi",
+    "countryId": "IND",
+    "lat": 21.6417,
+    "lng": 69.6293,
+    "continent": "아시아",
+    "hint": "비폭력·불복종 독립 운동을 이끌었어요.",
+    "fact": "'마하트마'는 산스크리트어로 '위대한 영혼'이라는 뜻입니다.",
+    "imageAsset": "assets/images/people/ppl_ind.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "He led the independence movement through nonviolence and civil disobedience.",
+        "fact": "'Mahatma' means 'great soul' in Sanskrit."
+      },
+      "ja": {
+        "prompt": "マハトマ・ガンジー",
+        "hint": "非暴力・不服従の独立運動を率いました。",
+        "fact": "「マハトマ」はサンスクリット語で「偉大な魂」という意味です。"
+      },
+      "zh": {
+        "prompt": "圣雄甘地",
+        "hint": "领导了非暴力、不合作独立运动。",
+        "fact": "“圣雄”在梵语中意为“伟大的灵魂”。"
+      },
+      "es": {
+        "prompt": "Mahatma Gandhi",
+        "hint": "Lideró el movimiento de independencia con la no violencia y la desobediencia civil.",
+        "fact": "'Mahatma' significa 'gran alma' en sánscrito."
+      },
+      "fr": {
+        "prompt": "Mahatma Gandhi",
+        "hint": "Il a mené le mouvement d'indépendance par la non-violence et la désobéissance civile.",
+        "fact": "« Mahatma » signifie « grande âme » en sanskrit."
+      }
+    }
+  },
+  {
+    "id": "ppl_bra",
+    "category": "people",
+    "emoji": "⚽",
+    "prompt": "펠레 (Pelé)",
+    "promptEn": "Pelé",
+    "countryId": "BRA",
+    "lat": -21.6961,
+    "lng": -45.2553,
+    "continent": "남아메리카",
+    "hint": "월드컵 3회 우승을 달성한 '축구 황제'예요.",
+    "fact": "17세의 나이로 1958년 월드컵 결승전에서 멀티골을 넣었습니다.",
+    "imageAsset": "assets/images/people/ppl_bra.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A 'football emperor' who won the World Cup three times.",
+        "fact": "At age 17, he scored multiple goals in the 1958 World Cup final."
+      },
+      "ja": {
+        "prompt": "ペレ",
+        "hint": "ワールドカップ3回優勝を達成した「サッカーの皇帝」です。",
+        "fact": "17歳で1958年のワールドカップ決勝で複数得点を挙げました。"
+      },
+      "zh": {
+        "prompt": "贝利",
+        "hint": "三次夺得世界杯冠军的“球王”。",
+        "fact": "17岁时在1958年世界杯决赛中梅开二度。"
+      },
+      "es": {
+        "prompt": "Pelé",
+        "hint": "Es el 'rey del fútbol', con tres Copas del Mundo.",
+        "fact": "Con 17 años marcó dos goles en la final del Mundial de 1958."
+      },
+      "fr": {
+        "prompt": "Pelé",
+        "hint": "C'est le « roi du football », vainqueur de trois Coupes du monde.",
+        "fact": "À 17 ans, il a marqué plusieurs buts en finale de la Coupe du monde 1958."
+      }
+    }
+  },
+  {
+    "id": "ppl_nld",
+    "category": "people",
+    "emoji": "🌻",
+    "prompt": "빈센트 반 고흐",
+    "promptEn": "Vincent van Gogh",
+    "countryId": "NLD",
+    "lat": 51.4713,
+    "lng": 4.6612,
+    "continent": "유럽",
+    "hint": "'별이 빛나는 밤'과 '해바라기'를 그린 화가예요.",
+    "fact": "생전에는 거의 인정받지 못했지만 10년간 2,000점 넘는 작품을 남겼습니다.",
+    "imageAsset": "assets/images/people/ppl_nld.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A painter of 'The Starry Night' and 'Sunflowers'.",
+        "fact": "Though barely recognized during his lifetime, he left more than 2,000 works in 10 years."
+      },
+      "ja": {
+        "prompt": "フィンセント・ファン・ゴッホ",
+        "hint": "『星月夜』と『ひまわり』を描いた画家です。",
+        "fact": "生前はほとんど認められませんでしたが、10年間で2,000点を超える作品を残しました。"
+      },
+      "zh": {
+        "prompt": "文森特·梵高",
+        "hint": "画了《星夜》和《向日葵》的画家。",
+        "fact": "生前几乎未获认可，但在10年间留下了2000多幅作品。"
+      },
+      "es": {
+        "prompt": "Vincent van Gogh",
+        "hint": "Es el pintor de 'La noche estrellada' y 'Los girasoles'.",
+        "fact": "En vida apenas fue reconocido, pero en 10 años dejó más de 2 000 obras."
+      },
+      "fr": {
+        "prompt": "Vincent van Gogh",
+        "hint": "C'est le peintre de « La Nuit étoilée » et des « Tournesols ».",
+        "fact": "Presque ignoré de son vivant, il a laissé plus de 2 000 œuvres en 10 ans."
+      }
+    }
+  },
+  {
+    "id": "ppl_usa",
+    "category": "people",
+    "emoji": "💡",
+    "prompt": "토머스 에디슨",
+    "promptEn": "Thomas Edison",
+    "countryId": "USA",
+    "lat": 41.2981,
+    "lng": -82.6054,
+    "continent": "북아메리카",
+    "hint": "백열전구와 축음기를 발명한 발명왕이에요.",
+    "fact": "평생 취득한 특허만 무려 1,093개에 달합니다.",
+    "imageAsset": "assets/images/people/ppl_usa.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "The 'Wizard of Menlo Park' who invented the light bulb and the phonograph.",
+        "fact": "He acquired as many as 1,093 patents in his lifetime."
+      },
+      "ja": {
+        "prompt": "トーマス・エジソン",
+        "hint": "白熱電球と蓄音機を発明した発明王です。",
+        "fact": "生涯で取得した特許は実に1,093件にのぼります。"
+      },
+      "zh": {
+        "prompt": "托马斯·爱迪生",
+        "hint": "发明白炽灯和留声机的发明大王。",
+        "fact": "一生获得的专利多达1093项。"
+      },
+      "es": {
+        "prompt": "Thomas Edison",
+        "hint": "Es el rey de los inventos, creador de la bombilla y el fonógrafo.",
+        "fact": "A lo largo de su vida obtuvo nada menos que 1 093 patentes."
+      },
+      "fr": {
+        "prompt": "Thomas Edison",
+        "hint": "C'est le roi des inventeurs, créateur de l'ampoule électrique et du phonographe.",
+        "fact": "Il a déposé pas moins de 1 093 brevets au cours de sa vie."
+      }
+    }
+  },
+  {
+    "id": "ppl_fra",
+    "category": "people",
+    "emoji": "⚔️",
+    "prompt": "잔 다르크 (Jeanne d'Arc)",
+    "promptEn": "Joan of Arc",
+    "countryId": "FRA",
+    "lat": 48.4422,
+    "lng": 5.6753,
+    "continent": "유럽",
+    "hint": "백년전쟁에서 오를레앙을 구한 소녀 영웅이에요.",
+    "fact": "17세에 갑옷을 입고 전장에 나서 나라의 운명을 바꿨습니다.",
+    "imageAsset": "assets/images/people/ppl_fra.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A girl hero who saved Orléans during the Hundred Years' War.",
+        "fact": "At 17, she went to battle in armor and changed the fate of her country."
+      },
+      "ja": {
+        "prompt": "ジャンヌ・ダルク",
+        "hint": "百年戦争でオルレアンを救った少女の英雄です。",
+        "fact": "17歳で鎧を身にまとい戦場に出て、国の運命を変えました。"
+      },
+      "zh": {
+        "prompt": "圣女贞德",
+        "hint": "在百年战争中解救奥尔良的少女英雄。",
+        "fact": "17岁披甲上阵，改变了国家的命运。"
+      },
+      "es": {
+        "prompt": "Juana de Arco",
+        "hint": "Es la joven heroína que salvó Orleans en la Guerra de los Cien Años.",
+        "fact": "Con 17 años, vestida con armadura, salió al campo de batalla y cambió el destino de su país."
+      },
+      "fr": {
+        "prompt": "Jeanne d'Arc",
+        "hint": "C'est la jeune héroïne qui a sauvé Orléans pendant la guerre de Cent Ans.",
+        "fact": "À 17 ans, elle est partie au combat en armure et a changé le destin du pays."
+      }
+    }
+  },
+  {
+    "id": "ppl_mng",
+    "category": "people",
+    "emoji": "🐎",
+    "prompt": "칭기즈 칸 (Genghis Khan)",
+    "promptEn": "Genghis Khan",
+    "countryId": "MNG",
+    "lat": 47.9212,
+    "lng": 106.9186,
+    "continent": "아시아",
+    "hint": "역사상 가장 넓은 대륙 제국을 건설한 정복자예요.",
+    "fact": "유라시아를 잇는 초고속 우편망 '역참제'를 구축했습니다.",
+    "imageAsset": "assets/images/people/ppl_mng.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A conqueror who built the largest continental empire in history.",
+        "fact": "He built a high-speed postal network, the Yam system, linking Eurasia."
+      },
+      "ja": {
+        "prompt": "チンギス・ハン",
+        "hint": "歴史上最も広大な大陸帝国を築いた征服者です。",
+        "fact": "ユーラシアを結ぶ高速郵便網「駅伝制」を構築しました。"
+      },
+      "zh": {
+        "prompt": "成吉思汗",
+        "hint": "建立历史上最辽阔的大陆帝国的征服者。",
+        "fact": "建立了连接欧亚的高速邮政网“驿站制”。"
+      },
+      "es": {
+        "prompt": "Gengis Kan",
+        "hint": "Es el conquistador que construyó el imperio continental más extenso de la historia.",
+        "fact": "Creó la red postal exprés yam, que unía Eurasia."
+      },
+      "fr": {
+        "prompt": "Gengis Khan",
+        "hint": "C'est le conquérant qui a bâti le plus vaste empire continental de l'histoire.",
+        "fact": "Il a mis en place le réseau postal ultrarapide, le yam, qui reliait l'Eurasie."
+      }
+    }
+  },
+  {
+    "id": "ppl_arg",
+    "category": "people",
+    "emoji": "🏆",
+    "prompt": "리오넬 메시",
+    "promptEn": "Lionel Messi",
+    "countryId": "ARG",
+    "lat": -32.9442,
+    "lng": -60.6505,
+    "continent": "남아메리카",
+    "hint": "발롱도르 역대 최다 수상과 월드컵 우승을 이룬 축구 전설이에요.",
+    "fact": "로사리오에서 태어나 2022년 카타르 월드컵 트로피를 들어 올렸습니다.",
+    "imageAsset": "assets/images/people/ppl_arg.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A football legend with the most Ballon d'Or awards and a World Cup title.",
+        "fact": "Born in Rosario, he lifted the World Cup trophy at the 2022 Qatar World Cup."
+      },
+      "ja": {
+        "prompt": "リオネル・メッシ",
+        "hint": "バロンドール歴代最多受賞とワールドカップ優勝を果たしたサッカーの伝説です。",
+        "fact": "ロサリオで生まれ、2022年のカタール・ワールドカップでトロフィーを掲げました。"
+      },
+      "zh": {
+        "prompt": "里奥·梅西",
+        "hint": "金球奖获奖次数历史最多、夺得世界杯冠军的足球传奇。",
+        "fact": "出生于罗萨里奥，2022年在卡塔尔世界杯捧起奖杯。"
+      },
+      "es": {
+        "prompt": "Lionel Messi",
+        "hint": "Es una leyenda del fútbol, con más Balones de Oro que nadie y un Mundial.",
+        "fact": "Nacido en Rosario, levantó la Copa del Mundo en Catar 2022."
+      },
+      "fr": {
+        "prompt": "Lionel Messi",
+        "hint": "C'est une légende du football, recordman du Ballon d'or et champion du monde.",
+        "fact": "Né à Rosario, il a soulevé le trophée de la Coupe du monde 2022 au Qatar."
+      }
+    }
+  },
+  {
+    "id": "ppl_swe",
+    "category": "people",
+    "emoji": "🏅",
+    "prompt": "알프레드 노벨",
+    "promptEn": "Alfred Nobel",
+    "countryId": "SWE",
+    "lat": 59.3293,
+    "lng": 18.0686,
+    "continent": "유럽",
+    "hint": "다이너마이트를 발명하고 세계 최고 권위의 상을 제정했어요.",
+    "fact": "유언으로 전 재산을 기부해 매년 노벨상이 수여되고 있습니다.",
+    "imageAsset": "assets/images/people/ppl_swe.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "He invented dynamite and founded the world's most prestigious prize.",
+        "fact": "He donated his entire fortune in his will, and the Nobel Prizes are awarded every year from it."
+      },
+      "ja": {
+        "prompt": "アルフレッド・ノーベル",
+        "hint": "ダイナマイトを発明し、世界で最も権威ある賞を創設しました。",
+        "fact": "遺言で全財産を寄付し、毎年ノーベル賞が授与されています。"
+      },
+      "zh": {
+        "prompt": "阿尔弗雷德·诺贝尔",
+        "hint": "发明炸药并创立世界最高权威奖项。",
+        "fact": "遗嘱把全部财产捐出，每年颁发诺贝尔奖。"
+      },
+      "es": {
+        "prompt": "Alfred Nobel",
+        "hint": "Inventó la dinamita y creó el premio más prestigioso del mundo.",
+        "fact": "Por testamento donó toda su fortuna, y con ella se entrega cada año el Premio Nobel."
+      },
+      "fr": {
+        "prompt": "Alfred Nobel",
+        "hint": "Il a inventé la dynamite et fondé le prix le plus prestigieux du monde.",
+        "fact": "Par testament, il a légué toute sa fortune pour que le prix Nobel soit décerné chaque année."
+      }
+    }
+  },
+  {
+    "id": "ppl_chn",
+    "category": "people",
+    "emoji": "📜",
+    "prompt": "공자 (Confucius)",
+    "promptEn": "Confucius",
+    "countryId": "CHN",
+    "lat": 36.2153,
+    "lng": 106.1484,
+    "continent": "아시아",
+    "hint": "인과 예를 강조한 유교 사상의 창시자예요.",
+    "fact": "제자들과의 대화를 모은 '논어'는 동아시아 전역에 큰 영향을 미쳤습니다.",
+    "imageAsset": "assets/images/people/ppl_chn.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "The founder of Confucianism, emphasizing humanity and courtesy.",
+        "fact": "The 'Analects', a collection of his conversations with disciples, greatly influenced all of East Asia."
+      },
+      "ja": {
+        "prompt": "孔子",
+        "hint": "仁と礼を重んじた儒教の創始者です。",
+        "fact": "弟子たちとの対話を集めた『論語』は東アジア全域に大きな影響を与えました。"
+      },
+      "zh": {
+        "prompt": "孔子",
+        "hint": "强调仁与礼的儒家思想创始人。",
+        "fact": "收录与弟子对话的《论语》对整个东亚影响深远。"
+      },
+      "es": {
+        "prompt": "Confucio",
+        "hint": "Es el fundador del confucianismo, que pone el acento en la humanidad y el respeto.",
+        "fact": "Las 'Analectas', que recogen sus conversaciones con sus discípulos, influyeron en toda Asia Oriental."
+      },
+      "fr": {
+        "prompt": "Confucius",
+        "hint": "C'est le fondateur du confucianisme, qui met l'accent sur l'humanité et les rites.",
+        "fact": "Les Entretiens, recueil de ses dialogues avec ses disciples, ont profondément influencé toute l'Asie de l'Est."
+      }
+    }
+  },
+  {
+    "id": "ppl_jpn",
+    "category": "people",
+    "emoji": "🎬",
+    "prompt": "미야자키 하야오",
+    "promptEn": "Hayao Miyazaki",
+    "countryId": "JPN",
+    "lat": 36.7208,
+    "lng": 137.8266,
+    "continent": "아시아",
+    "hint": "이웃집 토토로와 센과 치히로의 행방불명을 만든 애니메이션 거장이에요.",
+    "fact": "스튜디오 지브리의 공동 창립자로 아카데미 장편 애니메이션상을 두 번 받았습니다.",
+    "imageAsset": "assets/images/people/ppl_jpn.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "The animation master behind My Neighbor Totoro and Spirited Away.",
+        "fact": "A co-founder of Studio Ghibli, he has won the Academy Award for Best Animated Feature twice."
+      },
+      "ja": {
+        "prompt": "宮崎駿",
+        "hint": "『となりのトトロ』と『千と千尋の神隠し』を作ったアニメーションの巨匠です。",
+        "fact": "スタジオジブリの共同創業者で、アカデミー賞長編アニメーション賞を2回受賞しました。"
+      },
+      "zh": {
+        "prompt": "宫崎骏",
+        "hint": "创作《龙猫》和《千与千寻》的动画大师。",
+        "fact": "作为吉卜力工作室联合创始人，两次获得奥斯卡最佳动画长片奖。"
+      },
+      "es": {
+        "prompt": "Hayao Miyazaki",
+        "hint": "Es el maestro de la animación que creó Mi vecino Totoro y El viaje de Chihiro.",
+        "fact": "Cofundador del Studio Ghibli, ganó dos veces el Óscar a la mejor película de animación."
+      },
+      "fr": {
+        "prompt": "Hayao Miyazaki",
+        "hint": "C'est le maître de l'animation, auteur de Mon voisin Totoro et du Voyage de Chihiro.",
+        "fact": "Cofondateur du studio Ghibli, il a remporté deux fois l'Oscar du meilleur film d'animation."
+      }
+    }
+  },
+  {
+    "id": "ppl_esp",
+    "category": "people",
+    "emoji": "🎨",
+    "prompt": "파블로 피카소",
+    "promptEn": "Pablo Picasso",
+    "countryId": "ESP",
+    "lat": 40.9107,
+    "lng": -3.9786,
+    "continent": "유럽",
+    "hint": "입체주의(큐비즘)를 창시하고 '게르니카'를 그린 20세기 대표 화가예요.",
+    "fact": "평생 회화·조각·도자기 등 5만 점이 넘는 작품을 남겼습니다.",
+    "imageAsset": "assets/images/people/ppl_esp.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A leading 20th-century painter who founded Cubism and painted 'Guernica'.",
+        "fact": "He left more than 50,000 works in his lifetime, including paintings, sculptures, and ceramics."
+      },
+      "ja": {
+        "prompt": "パブロ・ピカソ",
+        "hint": "キュビスムを創始し、『ゲルニカ』を描いた20世紀を代表する画家です。",
+        "fact": "生涯で絵画・彫刻・陶器など5万点を超える作品を残しました。"
+      },
+      "zh": {
+        "prompt": "巴勃罗·毕加索",
+        "hint": "创立立体主义、画了《格尔尼卡》的20世纪代表画家。",
+        "fact": "一生留下绘画、雕塑、陶瓷等5万多件作品。"
+      },
+      "es": {
+        "prompt": "Pablo Picasso",
+        "hint": "Es el pintor más representativo del siglo XX, creador del cubismo y autor del Guernica.",
+        "fact": "A lo largo de su vida dejó más de 50 000 obras entre pintura, escultura y cerámica."
+      },
+      "fr": {
+        "prompt": "Pablo Picasso",
+        "hint": "C'est le peintre majeur du XXe siècle, créateur du cubisme et auteur de Guernica.",
+        "fact": "Il a laissé plus de 50 000 œuvres au cours de sa vie : peintures, sculptures, céramiques et bien plus."
+      }
+    }
+  },
+  {
+    "id": "ppl_prt",
+    "category": "people",
+    "emoji": "⚽",
+    "prompt": "크리스티아누 호날두",
+    "promptEn": "Cristiano Ronaldo",
+    "countryId": "PRT",
+    "lat": 39.9566,
+    "lng": -7.8954,
+    "continent": "유럽",
+    "hint": "A매치 역대 최다 득점 기록을 세운 세계적 축구 슈퍼스타예요.",
+    "fact": "마데이라 섬에서 태어나 발롱도르를 5회 수상했습니다.",
+    "imageAsset": "assets/images/people/ppl_prt.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A world football superstar with the all-time record for international goals.",
+        "fact": "Born on Madeira Island, he has won the Ballon d'Or five times."
+      },
+      "ja": {
+        "prompt": "クリスティアーノ・ロナウド",
+        "hint": "Aマッチ歴代最多得点記録を樹立した世界的なサッカーのスーパースターです。",
+        "fact": "マデイラ島で生まれ、バロンドールを5回受賞しました。"
+      },
+      "zh": {
+        "prompt": "克里斯蒂亚诺·罗纳尔多",
+        "hint": "创下国家队历史最多进球纪录的世界足球巨星。",
+        "fact": "出生于马德拉岛，5次获得金球奖。"
+      },
+      "es": {
+        "prompt": "Cristiano Ronaldo",
+        "hint": "Es una superestrella mundial del fútbol, con el récord de goles en partidos internacionales.",
+        "fact": "Nacido en la isla de Madeira, ganó el Balón de Oro 5 veces."
+      },
+      "fr": {
+        "prompt": "Cristiano Ronaldo",
+        "hint": "C'est une superstar mondiale du football, recordman des buts en sélection nationale.",
+        "fact": "Né sur l'île de Madère, il a remporté le Ballon d'or à 5 reprises."
+      }
+    }
+  },
+  {
+    "id": "ppl_nor",
+    "category": "people",
+    "emoji": "🧭",
+    "prompt": "로알 아문센",
+    "promptEn": "Roald Amundsen",
+    "countryId": "NOR",
+    "lat": 65.2495,
+    "lng": 15.107,
+    "continent": "유럽",
+    "hint": "인류 최초로 남극점에 도달한 극지 탐험가예요.",
+    "fact": "1911년 12월 14일 개썰매를 타고 남극점에 깃발을 꽂았습니다.",
+    "imageAsset": "assets/images/people/ppl_nor.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "The polar explorer who was the first person to reach the South Pole.",
+        "fact": "On December 14, 1911, he planted a flag at the South Pole after traveling by dog sled."
+      },
+      "ja": {
+        "prompt": "ロアール・アムンセン",
+        "hint": "人類で初めて南極点に到達した極地探検家です。",
+        "fact": "1911年12月14日に犬ぞりで南極点に旗を立てました。"
+      },
+      "zh": {
+        "prompt": "罗尔德·阿蒙森",
+        "hint": "人类首位抵达南极点的极地探险家。",
+        "fact": "1911年12月14日乘狗拉雪橇抵达南极点并插上旗帜。"
+      },
+      "es": {
+        "prompt": "Roald Amundsen",
+        "hint": "Es el explorador polar que llegó primero al Polo Sur.",
+        "fact": "El 14 de diciembre de 1911 plantó su bandera en el Polo Sur tras llegar en trineo de perros."
+      },
+      "fr": {
+        "prompt": "Roald Amundsen",
+        "hint": "C'est le premier explorateur polaire à atteindre le pôle Sud.",
+        "fact": "Le 14 décembre 1911, il a planté son drapeau au pôle Sud, en traîneau à chiens."
+      }
+    }
+  },
+  {
+    "id": "ppl_dnk",
+    "category": "people",
+    "emoji": "📖",
+    "prompt": "한스 크리스티안 안데르센",
+    "promptEn": "Hans Christian Andersen",
+    "countryId": "DNK",
+    "lat": 56.2012,
+    "lng": 9.4784,
+    "continent": "유럽",
+    "hint": "인어공주·미운 오리 새끼·성냥팔이 소녀를 쓴 동화 작가예요.",
+    "fact": "코펜하겐 항구에는 그의 동화를 기리는 인어공주 동상이 서 있습니다.",
+    "imageAsset": "assets/images/people/ppl_dnk.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "The fairy-tale writer of The Little Mermaid, The Ugly Duckling, and The Little Match Girl.",
+        "fact": "A statue of the Little Mermaid honoring his fairy tales stands in Copenhagen Harbor."
+      },
+      "ja": {
+        "prompt": "ハンス・クリスチャン・アンデルセン",
+        "hint": "『人魚姫』『みにくいアヒルの子』『マッチ売りの少女』を書いた童話作家です。",
+        "fact": "コペンハーゲンの港には彼の童話を記念した人魚姫の像が立っています。"
+      },
+      "zh": {
+        "prompt": "汉斯·克里斯蒂安·安徒生",
+        "hint": "写了《海的女儿》《丑小鸭》《卖火柴的小女孩》的童话作家。",
+        "fact": "哥本哈根港口立着纪念他童话的小美人鱼像。"
+      },
+      "es": {
+        "prompt": "Hans Christian Andersen",
+        "hint": "Es el autor de cuentos como La Sirenita, El patito feo y La niña de los fósforos.",
+        "fact": "En el puerto de Copenhague hay una estatua de la Sirenita en honor a sus cuentos."
+      },
+      "fr": {
+        "prompt": "Hans Christian Andersen",
+        "hint": "C'est l'auteur de contes comme La Petite Sirène, Le Vilain Petit Canard et La Petite Fille aux allumettes.",
+        "fact": "Dans le port de Copenhague, une statue de la Petite Sirène rend hommage à ses contes."
+      }
+    }
+  },
+  {
+    "id": "ppl_grc",
+    "category": "people",
+    "emoji": "🦉",
+    "prompt": "소크라테스 & 아리스토텔레스",
+    "promptEn": "Socrates & Aristotle",
+    "countryId": "GRC",
+    "lat": 39.4318,
+    "lng": 22.9946,
+    "continent": "유럽",
+    "hint": "'너 자신을 알라'로 유명한 서양 철학의 기틀을 세운 철학자들이에요.",
+    "fact": "아테네의 아고라 광장에서 시민들과 문답법으로 철학을 논했습니다.",
+    "imageAsset": "assets/images/people/ppl_grc.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "Philosophers who laid the foundations of Western philosophy, famous for 'Know thyself'.",
+        "fact": "He discussed philosophy with citizens in the Agora of Athens using the Socratic method."
+      },
+      "ja": {
+        "prompt": "ソクラテス＆アリストテレス",
+        "hint": "「汝自身を知れ」で有名な西洋哲学の基礎を築いた哲学者たちです。",
+        "fact": "アテネのアゴラ広場で市民たちと問答法で哲学を論じました。"
+      },
+      "zh": {
+        "prompt": "苏格拉底与亚里士多德",
+        "hint": "以“认识你自己”闻名、奠定西方哲学基础的哲学家。",
+        "fact": "在雅典的阿哥拉广场与市民用问答法探讨哲学。"
+      },
+      "es": {
+        "prompt": "Sócrates y Aristóteles",
+        "hint": "Son los filósofos que sentaron las bases de la filosofía occidental, famosos por el 'conócete a ti mismo'.",
+        "fact": "Debatían filosofía con los ciudadanos en el ágora de Atenas, con el método de preguntas y respuestas."
+      },
+      "fr": {
+        "prompt": "Socrate et Aristote",
+        "hint": "Ce sont les philosophes qui ont posé les bases de la philosophie occidentale, célèbres pour le « connais-toi toi-même ».",
+        "fact": "Ils débattaient de philosophie avec les citoyens sur l'agora d'Athènes, par la méthode du dialogue."
+      }
+    }
+  },
+  {
+    "id": "ppl_egy",
+    "category": "people",
+    "emoji": "👑",
+    "prompt": "클레오파트라 7세",
+    "promptEn": "Cleopatra VII",
+    "countryId": "EGY",
+    "lat": 27.6401,
+    "lng": 30.8034,
+    "continent": "아프리카",
+    "hint": "프톨레마이오스 왕조의 마지막 여왕으로 뛰어난 외교가였어요.",
+    "fact": "당시 9개 국어를 구사할 만큼 해박한 지식을 갖춘 통치자였습니다.",
+    "imageAsset": "assets/images/people/ppl_egy.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "The last queen of the Ptolemaic dynasty and a brilliant diplomat.",
+        "fact": "She was a ruler with such broad knowledge that she spoke nine languages at the time."
+      },
+      "ja": {
+        "prompt": "クレオパトラ7世",
+        "hint": "プトレマイオス朝の最後の女王で、優れた外交家でした。",
+        "fact": "当時9か国語を操るほど博識な統治者でした。"
+      },
+      "zh": {
+        "prompt": "克利奥帕特拉七世",
+        "hint": "托勒密王朝最后一位女王、杰出的外交家。",
+        "fact": "当时能说9种语言，是学识渊博的统治者。"
+      },
+      "es": {
+        "prompt": "Cleopatra VII",
+        "hint": "Fue la última reina de la dinastía ptolemaica y una gran diplomática.",
+        "fact": "Era una gobernante de vastos conocimientos que hablaba 9 idiomas."
+      },
+      "fr": {
+        "prompt": "Cléopâtre VII",
+        "hint": "C'est la dernière reine de la dynastie des Ptolémées, une diplomate hors pair.",
+        "fact": "C'était une souveraine d'un immense savoir, qui parlait 9 langues à l'époque."
+      }
+    }
+  },
+  {
+    "id": "ppl_rus",
+    "category": "people",
+    "emoji": "🚀",
+    "prompt": "유리 가가린",
+    "promptEn": "Yuri Gagarin",
+    "countryId": "RUS",
+    "lat": 59.6423,
+    "lng": 94.1291,
+    "continent": "유럽/아시아",
+    "hint": "1961년 인류 최초로 우주 비행에 성공한 우주비행사예요.",
+    "fact": "우주에서 지구를 내려다보며 '지구는 푸른빛이었다'라는 명언을 남겼습니다.",
+    "imageAsset": "assets/images/people/ppl_rus.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "The astronaut who made humanity's first spaceflight in 1961.",
+        "fact": "Looking down at Earth from space, he left the famous quote, 'The Earth is blue'."
+      },
+      "ja": {
+        "prompt": "ユーリ・ガガーリン",
+        "hint": "1961年に人類で初めて宇宙飛行に成功した宇宙飛行士です。",
+        "fact": "宇宙から地球を見下ろし、「地球は青かった」という名言を残しました。"
+      },
+      "zh": {
+        "prompt": "尤里·加加林",
+        "hint": "1961年人类首次成功太空飞行的宇航员。",
+        "fact": "从太空俯瞰地球时留下了“地球是蓝色的”名言。"
+      },
+      "es": {
+        "prompt": "Yuri Gagarin",
+        "hint": "Es el cosmonauta que realizó el primer vuelo espacial de la humanidad, en 1961.",
+        "fact": "Al mirar la Tierra desde el espacio dejó la célebre frase: 'La Tierra es azul'."
+      },
+      "fr": {
+        "prompt": "Youri Gagarine",
+        "hint": "C'est le premier astronaute à réussir un vol spatial habité, en 1961.",
+        "fact": "En regardant la Terre depuis l'espace, il a laissé cette phrase célèbre : « La Terre est bleue »."
+      }
+    }
+  },
+  {
+    "id": "ppl_mex",
+    "category": "people",
+    "emoji": "🎨",
+    "prompt": "프리다 칼로",
+    "promptEn": "Frida Kahlo",
+    "countryId": "MEX",
+    "lat": 24.0426,
+    "lng": -102.9225,
+    "continent": "북아메리카",
+    "hint": "강렬한 색채의 자화상으로 유명한 초현실주의 화가예요.",
+    "fact": "멕시코시티의 '푸른 집(카사 아술)'은 지금도 많은 이들이 찾는 박물관입니다.",
+    "imageAsset": "assets/images/people/ppl_mex.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A surrealist painter famous for her vividly colored self-portraits.",
+        "fact": "Her 'Blue House' (Casa Azul) in Mexico City is still a museum visited by many."
+      },
+      "ja": {
+        "prompt": "フリーダ・カーロ",
+        "hint": "鮮やかな色彩の自画像で有名なシュルレアリスムの画家です。",
+        "fact": "メキシコシティの「青い家（カーサ・アスール）」は今も多くの人が訪れる博物館です。"
+      },
+      "zh": {
+        "prompt": "弗里达·卡罗",
+        "hint": "以色彩强烈的自画像闻名的超现实主义画家。",
+        "fact": "墨西哥城的“蓝屋”至今仍是众多人参观的博物馆。"
+      },
+      "es": {
+        "prompt": "Frida Kahlo",
+        "hint": "Es una pintora surrealista famosa por sus autorretratos de colores intensos.",
+        "fact": "Su 'Casa Azul' de Ciudad de México sigue siendo un museo muy visitado."
+      },
+      "fr": {
+        "prompt": "Frida Kahlo",
+        "hint": "C'est une peintre surréaliste célèbre pour ses autoportraits aux couleurs intenses.",
+        "fact": "Sa « Maison bleue » de Mexico est aujourd'hui un musée très visité."
+      }
+    }
+  },
+  {
+    "id": "ppl_jam",
+    "category": "people",
+    "emoji": "⚡",
+    "prompt": "우사인 볼트",
+    "promptEn": "Usain Bolt",
+    "countryId": "JAM",
+    "lat": 18.1158,
+    "lng": -77.2804,
+    "continent": "북아메리카",
+    "hint": "100m 9초 58 세계 기록을 보유한 '번개' 육상 황제예요.",
+    "fact": "올림픽 3회 연속 단거리 금메달을 휩쓸며 번개 세리머니로 사랑받았습니다.",
+    "imageAsset": "assets/images/people/ppl_jam.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "The 'Lightning' sprinting champion who holds the 100m world record of 9.58 seconds.",
+        "fact": "He swept the sprint gold medals at three consecutive Olympics and was loved for his lightning celebration."
+      },
+      "ja": {
+        "prompt": "ウサイン・ボルト",
+        "hint": "100m9秒58の世界記録を持つ「稲妻」の陸上皇帝です。",
+        "fact": "オリンピック3大会連続で短距離金メダルを独占し、稲妻ポーズで愛されました。"
+      },
+      "zh": {
+        "prompt": "尤塞恩·博尔特",
+        "hint": "保持100米9秒58世界纪录的“闪电”田径之王。",
+        "fact": "连续三届奥运会包揽短跑金牌，以闪电庆祝动作受到喜爱。"
+      },
+      "es": {
+        "prompt": "Usain Bolt",
+        "hint": "Es el 'rey relámpago' del atletismo, con el récord mundial de 100 m en 9,58 segundos.",
+        "fact": "Ganó el oro en velocidad en tres Juegos Olímpicos seguidos y enamoró con su gesto del rayo."
+      },
+      "fr": {
+        "prompt": "Usain Bolt",
+        "hint": "C'est le « roi de l'athlétisme », l'homme de l'éclair, détenteur du record du monde du 100 m en 9 s 58.",
+        "fact": "Il a raflé l'or du sprint à trois Jeux olympiques d'affilée, célébré par sa pose de l'éclair."
+      }
+    }
+  },
+  {
+    "id": "ppl_srb",
+    "category": "people",
+    "emoji": "⚡",
+    "prompt": "니콜라 테슬라",
+    "promptEn": "Nikola Tesla",
+    "countryId": "SRB",
+    "lat": 44.2458,
+    "lng": 20.7556,
+    "continent": "유럽",
+    "hint": "오늘날 전 세계 전력망의 기반인 교류(AC) 전기를 발명한 천재예요.",
+    "fact": "무선 전력 전송과 유도 전동기를 설계해 현대 전기 문명을 열었습니다.",
+    "imageAsset": "assets/images/people/ppl_srb.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A genius who invented alternating current (AC) electricity, the basis of today's power grid.",
+        "fact": "He designed wireless power transmission and the induction motor, opening the modern age of electricity."
+      },
+      "ja": {
+        "prompt": "ニコラ・テスラ",
+        "hint": "今日の世界の電力網の基礎である交流（AC）電気を発明した天才です。",
+        "fact": "無線電力伝送と誘導電動機を設計し、現代の電気文明を切り開きました。"
+      },
+      "zh": {
+        "prompt": "尼古拉·特斯拉",
+        "hint": "发明当今全球电网基础的交流电的天才。",
+        "fact": "设计无线电力传输和感应电动机，开启了现代电气文明。"
+      },
+      "es": {
+        "prompt": "Nikola Tesla",
+        "hint": "Es el genio que inventó la corriente alterna (CA), la base de la red eléctrica actual.",
+        "fact": "Diseñó la transmisión inalámbrica de energía y el motor de inducción, y abrió la era eléctrica moderna."
+      },
+      "fr": {
+        "prompt": "Nikola Tesla",
+        "hint": "C'est le génie qui a inventé le courant alternatif (CA), base des réseaux électriques actuels.",
+        "fact": "Il a conçu la transmission d'énergie sans fil et le moteur à induction, ouvrant l'ère de l'électricité moderne."
+      }
+    }
+  },
+  {
+    "id": "ppl_che",
+    "category": "people",
+    "emoji": "🎾",
+    "prompt": "로저 페더러",
+    "promptEn": "Roger Federer",
+    "countryId": "CHE",
+    "lat": 46.7318,
+    "lng": 8.3082,
+    "continent": "유럽",
+    "hint": "우아한 플레이로 그랜드슬램 20회 우승을 이룬 테니스 전설이에요.",
+    "fact": "윔블던 남자 단식 역대 최다(8회) 우승 기록을 보유하고 있습니다.",
+    "imageAsset": "assets/images/people/ppl_che.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A tennis legend who won 20 Grand Slams with an elegant style of play.",
+        "fact": "He holds the record for the most Wimbledon men's singles titles (8)."
+      },
+      "ja": {
+        "prompt": "ロジャー・フェデラー",
+        "hint": "優雅なプレーでグランドスラム20回優勝を果たしたテニスの伝説です。",
+        "fact": "ウィンブルドン男子シングルス歴代最多（8回）の優勝記録を持っています。"
+      },
+      "zh": {
+        "prompt": "罗杰·费德勒",
+        "hint": "以优雅打法20次夺得大满贯冠军的网球传奇。",
+        "fact": "保持温网男单历史最多（8次）冠军纪录。"
+      },
+      "es": {
+        "prompt": "Roger Federer",
+        "hint": "Es una leyenda del tenis que ganó 20 Grand Slams con un juego elegante.",
+        "fact": "Tiene el récord de títulos individuales masculinos en Wimbledon, con 8 victorias."
+      },
+      "fr": {
+        "prompt": "Roger Federer",
+        "hint": "C'est une légende du tennis, 20 titres du Grand Chelem remportés avec élégance.",
+        "fact": "Il détient le record de victoires en simple messieurs à Wimbledon (8 titres)."
+      }
+    }
+  },
+  {
+    "id": "ppl_can",
+    "category": "people",
+    "emoji": "🏀",
+    "prompt": "제임스 네이스미스 (농구 창시)",
+    "promptEn": "James Naismith",
+    "countryId": "CAN",
+    "lat": 60.3131,
+    "lng": -94.4703,
+    "continent": "북아메리카",
+    "hint": "복숭아 바구니를 걸어 오늘날의 농구 경기를 처음 고안했어요.",
+    "fact": "1891년 겨울 실내 체육 수업을 위해 13개의 농구 규칙을 만들었습니다.",
+    "imageAsset": "assets/images/people/ppl_can.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "He first devised today's game of basketball by hanging peach baskets.",
+        "fact": "In the winter of 1891, he created 13 rules of basketball for an indoor gym class."
+      },
+      "ja": {
+        "prompt": "ジェームズ・ネイスミス（バスケットボール創始）",
+        "hint": "桃のカゴを掲げて今日のバスケットボール競技を初めて考案しました。",
+        "fact": "1891年の冬、室内の体育授業のために13のバスケットボール・ルールを作りました。"
+      },
+      "zh": {
+        "prompt": "詹姆斯·奈史密斯（篮球创始人）",
+        "hint": "挂上桃子篮子，最先设计出今天的篮球比赛。",
+        "fact": "1891年冬天为室内体育课制定了13条篮球规则。"
+      },
+      "es": {
+        "prompt": "James Naismith",
+        "hint": "Colgó una cesta de melocotones e ideó el baloncesto actual.",
+        "fact": "En 1891, para una clase de gimnasia en invierno, redactó las 13 reglas del baloncesto."
+      },
+      "fr": {
+        "prompt": "James Naismith",
+        "hint": "Il a inventé le basketball d'aujourd'hui en accrochant un panier de pêches.",
+        "fact": "En hiver 1891, il a créé les 13 règles du basketball pour un cours de sport en salle."
+      }
+    }
+  },
+  {
+    "id": "ppl_aus",
+    "category": "people",
+    "emoji": "🐊",
+    "prompt": "스티브 어윈",
+    "promptEn": "Steve Irwin",
+    "countryId": "AUS",
+    "lat": -23.2308,
+    "lng": 134.161,
+    "continent": "오세아니아",
+    "hint": "'크로커다일 헌터'로 불리며 야생동물 보호에 헌신한 환경운동가예요.",
+    "fact": "전 세계 사람들에게 야생동물과 자연 보전의 소중함을 알렸습니다.",
+    "imageAsset": "assets/images/people/ppl_aus.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "An environmental activist known as the 'Crocodile Hunter', devoted to wildlife protection.",
+        "fact": "He taught people around the world the importance of wildlife and nature conservation."
+      },
+      "ja": {
+        "prompt": "スティーブ・アーウィン",
+        "hint": "「クロコダイル・ハンター」と呼ばれ、野生動物の保護に尽くした環境活動家です。",
+        "fact": "世界中の人々に野生動物と自然保護の大切さを伝えました。"
+      },
+      "zh": {
+        "prompt": "史蒂夫·欧文",
+        "hint": "被称为“鳄鱼猎人”、献身野生动物保护的环保人士。",
+        "fact": "向全世界宣传了野生动物与自然保护的可贵。"
+      },
+      "es": {
+        "prompt": "Steve Irwin",
+        "hint": "Conocido como el 'cazador de cocodrilos', dedicó su vida a proteger la fauna salvaje.",
+        "fact": "Enseñó a personas de todo el mundo el valor de la fauna y la conservación de la naturaleza."
+      },
+      "fr": {
+        "prompt": "Steve Irwin",
+        "hint": "Surnommé le « chasseur de crocodiles », il a consacré sa vie à la protection des animaux sauvages.",
+        "fact": "Il a fait découvrir au monde entier l'importance de la faune et de la conservation de la nature."
+      }
+    }
+  },
+  {
+    "id": "ppl_nzl",
+    "category": "people",
+    "emoji": "🏔️",
+    "prompt": "에드먼드 힐러리",
+    "promptEn": "Edmund Hillary",
+    "countryId": "NZL",
+    "lat": -43.6514,
+    "lng": 170.7786,
+    "continent": "오세아니아",
+    "hint": "1953년 셰르파 텐징 노르가이와 함께 세계 최초로 에베레스트 정상에 섰어요.",
+    "fact": "뉴질랜드 5달러 지폐에 그의 초상화가 그려져 있습니다.",
+    "imageAsset": "assets/images/people/ppl_nzl.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "He stood on the summit of Everest for the first time in the world, together with Sherpa Tenzing Norgay in 1953.",
+        "fact": "His portrait appears on New Zealand's five-dollar note."
+      },
+      "ja": {
+        "prompt": "エドモンド・ヒラリー",
+        "hint": "1953年にシェルパのテンジン・ノルゲイとともに世界で初めてエベレスト登頂に成功しました。",
+        "fact": "ニュージーランドの5ドル紙幣に彼の肖像が描かれています。"
+      },
+      "zh": {
+        "prompt": "埃德蒙·希拉里",
+        "hint": "1953年与夏尔巴人丹增·诺尔盖一起首登珠穆朗玛峰。",
+        "fact": "新西兰5元纸币上印有他的肖像。"
+      },
+      "es": {
+        "prompt": "Edmund Hillary",
+        "hint": "En 1953, junto al sherpa Tenzing Norgay, fue el primero en pisar la cima del Everest.",
+        "fact": "Su retrato aparece en el billete de 5 dólares de Nueva Zelanda."
+      },
+      "fr": {
+        "prompt": "Edmund Hillary",
+        "hint": "Avec le sherpa Tensing Norgay, il a été le premier à atteindre le sommet de l'Everest en 1953.",
+        "fact": "Son portrait figure sur le billet néo-zélandais de 5 dollars."
+      }
+    }
+  },
+  {
+    "id": "ppl_tur",
+    "category": "people",
+    "emoji": "🏛️",
+    "prompt": "무스타파 케말 아타튀르크",
+    "promptEn": "Mustafa Kemal Atatürk",
+    "countryId": "TUR",
+    "lat": 38.6374,
+    "lng": 35.7617,
+    "continent": "아시아/유럽",
+    "hint": "현대 공화국을 세우고 문자·교육 개혁을 이끈 '국부'예요.",
+    "fact": "아타튀르크는 '튀르키예인의 아버지'라는 뜻의 존칭입니다.",
+    "imageAsset": "assets/images/people/ppl_tur.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "The 'founding father' who built a modern republic and led reforms in writing and education.",
+        "fact": "Atatürk is an honorific meaning 'father of the Turks'."
+      },
+      "ja": {
+        "prompt": "ムスタファ・ケマル・アタテュルク",
+        "hint": "現代共和国を建て、文字・教育改革を率いた「国父」です。",
+        "fact": "アタテュルクは「トルコ人の父」という意味の尊称です。"
+      },
+      "zh": {
+        "prompt": "穆斯塔法·凯末尔·阿塔图尔克",
+        "hint": "建立现代共和国、引领文字与教育改革的“国父”。",
+        "fact": "阿塔图尔克是意为“土耳其人之父”的尊称。"
+      },
+      "es": {
+        "prompt": "Mustafa Kemal Atatürk",
+        "hint": "Es el 'padre de la nación' que fundó la república moderna e impulsó la reforma de la escritura y la educación.",
+        "fact": "Atatürk es un título honorífico que significa 'padre de los turcos'."
+      },
+      "fr": {
+        "prompt": "Mustafa Kemal Atatürk",
+        "hint": "C'est le « père de la nation », qui a fondé la république moderne et mené les réformes de l'écriture et de l'éducation.",
+        "fact": "Atatürk signifie « père des Turcs »."
+      }
+    }
+  },
+  {
+    "id": "ppl_cze",
+    "category": "people",
+    "emoji": "🧬",
+    "prompt": "그레고어 멘델",
+    "promptEn": "Gregor Mendel",
+    "countryId": "CZE",
+    "lat": 49.8761,
+    "lng": 15.4362,
+    "continent": "유럽",
+    "hint": "완두콩 교배 실험으로 유전 법칙을 발견한 '유전학의 아버지'예요.",
+    "fact": "브르노 수도원 뜰에서 약 2만 8천 그루의 완두콩을 키워 법칙을 증명했습니다.",
+    "imageAsset": "assets/images/people/ppl_cze.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "The 'father of genetics' who discovered the laws of heredity through pea crossbreeding experiments.",
+        "fact": "He proved his laws by growing about 28,000 pea plants in the garden of the Brno monastery."
+      },
+      "ja": {
+        "prompt": "グレゴール・メンデル",
+        "hint": "エンドウ豆の交配実験で遺伝の法則を発見した「遺伝学の父」です。",
+        "fact": "ブルノの修道院の庭で約2万8千株のエンドウ豆を育て、法則を証明しました。"
+      },
+      "zh": {
+        "prompt": "格雷戈尔·孟德尔",
+        "hint": "通过豌豆杂交实验发现遗传法则的“遗传学之父”。",
+        "fact": "在布尔诺修道院庭院种了约2.8万株豌豆来验证法则。"
+      },
+      "es": {
+        "prompt": "Gregor Mendel",
+        "hint": "Es el 'padre de la genética', que descubrió las leyes de la herencia con experimentos de guisantes.",
+        "fact": "En el jardín del monasterio de Brno cultivó unas 28 000 plantas de guisante para demostrar sus leyes."
+      },
+      "fr": {
+        "prompt": "Gregor Mendel",
+        "hint": "C'est le « père de la génétique », qui a découvert les lois de l'hérédité en croisant des pois.",
+        "fact": "Dans le jardin du monastère de Brno, il a cultivé environ 28 000 plants de pois pour prouver ses lois."
+      }
+    }
+  },
+  {
+    "id": "ppl_hun",
+    "category": "people",
+    "emoji": "🧊",
+    "prompt": "에르뇌 루빅 (루빅스 큐브)",
+    "promptEn": "Ernő Rubik",
+    "countryId": "HUN",
+    "lat": 47.2339,
+    "lng": 19.4114,
+    "continent": "유럽",
+    "hint": "전 세계에서 가장 많이 팔린 3D 퍼즐 '루빅스 큐브'를 발명했어요.",
+    "fact": "1974년 건축학 학생들에게 3차원 기하학을 설명하기 위해 처음 만들었습니다.",
+    "imageAsset": "assets/images/people/ppl_hun.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "He invented the 'Rubik's Cube', the best-selling 3D puzzle in the world.",
+        "fact": "He first made it in 1974 to explain three-dimensional geometry to his architecture students."
+      },
+      "ja": {
+        "prompt": "エルノー・ルービック（ルービックキューブ）",
+        "hint": "世界で最も売れた3Dパズル「ルービックキューブ」を発明しました。",
+        "fact": "1974年に建築学の学生たちに3次元幾何学を説明するため、初めて作りました。"
+      },
+      "zh": {
+        "prompt": "厄尔诺·鲁比克（魔方）",
+        "hint": "发明全球最畅销3D拼图“魔方”。",
+        "fact": "1974年为向建筑系学生讲解三维几何而首次制作。"
+      },
+      "es": {
+        "prompt": "Ernő Rubik",
+        "hint": "Inventó el cubo de Rubik, el puzle 3D más vendido del mundo.",
+        "fact": "Lo creó en 1974 para explicar la geometría tridimensional a sus alumnos de arquitectura."
+      },
+      "fr": {
+        "prompt": "Ernő Rubik",
+        "hint": "Il a inventé le Rubik's Cube, le puzzle 3D le plus vendu au monde.",
+        "fact": "Il l'a créé en 1974 pour expliquer la géométrie en trois dimensions à ses étudiants en architecture."
+      }
+    }
+  },
+  {
+    "id": "ppl_fin",
+    "category": "people",
+    "emoji": "🐧",
+    "prompt": "리누스 토르발스",
+    "promptEn": "Linus Torvalds",
+    "countryId": "FIN",
+    "lat": 64.8286,
+    "lng": 25.3526,
+    "continent": "유럽",
+    "hint": "리눅스(Linux) 운영체제와 깃(Git)을 만든 전설적인 개발자예요.",
+    "fact": "1991년 헬싱키 대학교 학생 시절 취미 프로젝트로 리눅스를 시작했습니다.",
+    "imageAsset": "assets/images/people/ppl_fin.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A legendary developer who created the Linux operating system and Git.",
+        "fact": "He started Linux in 1991 as a hobby project while a student at the University of Helsinki."
+      },
+      "ja": {
+        "prompt": "リーナス・トーバルズ",
+        "hint": "LinuxオペレーティングシステムとGitを作った伝説的な開発者です。",
+        "fact": "1991年にヘルシンキ大学の学生時代、趣味のプロジェクトとしてLinuxを始めました。"
+      },
+      "zh": {
+        "prompt": "李纳斯·托瓦兹",
+        "hint": "创造Linux操作系统和Git的传奇开发者。",
+        "fact": "1991年在赫尔辛基大学读书时作为兴趣项目开始了Linux。"
+      },
+      "es": {
+        "prompt": "Linus Torvalds",
+        "hint": "Es el legendario programador que creó el sistema operativo Linux y Git.",
+        "fact": "Empezó Linux en 1991 como un proyecto de afición, cuando era estudiante en la Universidad de Helsinki."
+      },
+      "fr": {
+        "prompt": "Linus Torvalds",
+        "hint": "C'est le développeur légendaire, créateur de Linux et de Git.",
+        "fact": "Il a commencé Linux en 1991, comme projet de loisir, alors qu'il était étudiant à l'université d'Helsinki."
+      }
+    }
+  },
+  {
+    "id": "ppl_irl",
+    "category": "people",
+    "emoji": "📚",
+    "prompt": "오스카 와일드 & 제임스 조이스",
+    "promptEn": "Oscar Wilde & James Joyce",
+    "countryId": "IRL",
+    "lat": 53.4824,
+    "lng": -8.3901,
+    "continent": "유럽",
+    "hint": "'행복한 왕자'와 '율리시스'를 남긴 세계 문학의 거장들이에요.",
+    "fact": "아일랜드는 인구 대비 노벨 문학상 수상자가 매우 많은 문학 강국입니다.",
+    "imageAsset": "assets/images/people/ppl_irl.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "World literary giants who left behind 'The Happy Prince' and 'Ulysses'.",
+        "fact": "Ireland is a literary powerhouse with a very high number of Nobel laureates in Literature relative to its population."
+      },
+      "ja": {
+        "prompt": "オスカー・ワイルド＆ジェイムズ・ジョイス",
+        "hint": "『幸福の王子』と『ユリシーズ』を残した世界文学の巨匠たちです。",
+        "fact": "アイルランドは人口比でノーベル文学賞受賞者が非常に多い文学大国です。"
+      },
+      "zh": {
+        "prompt": "奥斯卡·王尔德与詹姆斯·乔伊斯",
+        "hint": "留下《快乐王子》和《尤利西斯》的世界文学大师。",
+        "fact": "爱尔兰是按人口计算诺贝尔文学奖得主非常多的文学强国。"
+      },
+      "es": {
+        "prompt": "Oscar Wilde y James Joyce",
+        "hint": "Son los grandes de la literatura mundial que dejaron 'El príncipe feliz' y 'Ulises'.",
+        "fact": "Irlanda es una potencia literaria, con muchísimos premios Nobel de Literatura en proporción a su población."
+      },
+      "fr": {
+        "prompt": "Oscar Wilde et James Joyce",
+        "hint": "Ce sont des géants de la littérature mondiale, auteurs du « Prince heureux » et d'« Ulysse ».",
+        "fact": "L'Irlande est une grande puissance littéraire, avec un nombre de prix Nobel de littérature très élevé par rapport à sa population."
+      }
+    }
+  },
+  {
+    "id": "ppl_bel",
+    "category": "people",
+    "emoji": "🎨",
+    "prompt": "르네 마그리트",
+    "promptEn": "René Magritte",
+    "countryId": "BEL",
+    "lat": 50.6015,
+    "lng": 4.7161,
+    "continent": "유럽",
+    "hint": "중절모 신사와 하늘의 구름을 그린 초현실주의 화가예요.",
+    "fact": "익숙한 사물을 낯선 조합으로 배치해 상식을 뒤집는 작품으로 유명합니다.",
+    "imageAsset": "assets/images/people/ppl_bel.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A surrealist painter of bowler-hat gentlemen and clouds in the sky.",
+        "fact": "He is famous for works that turn common sense upside down by placing familiar objects in unfamiliar combinations."
+      },
+      "ja": {
+        "prompt": "ルネ・マグリット",
+        "hint": "山高帽の紳士と空に浮かぶ雲を描いたシュルレアリスムの画家です。",
+        "fact": "見慣れた物を意外な組み合わせで配置し、常識を覆す作品で有名です。"
+      },
+      "zh": {
+        "prompt": "雷内·马格利特",
+        "hint": "画了礼帽绅士和天空云朵的超现实主义画家。",
+        "fact": "以把熟悉事物以陌生组合排列、颠覆常识的作品闻名。"
+      },
+      "es": {
+        "prompt": "René Magritte",
+        "hint": "Es el pintor surrealista del señor del bombín y las nubes del cielo.",
+        "fact": "Es famoso por colocar objetos familiares en combinaciones extrañas que rompen con el sentido común."
+      },
+      "fr": {
+        "prompt": "René Magritte",
+        "hint": "C'est le peintre surréaliste de l'homme au chapeau melon et des nuages dans le ciel.",
+        "fact": "Il est célèbre pour ses œuvres qui renversent le bon sens en associant des objets familiers de façon étrange."
+      }
+    }
+  },
+  {
+    "id": "ppl_col",
+    "category": "people",
+    "emoji": "📖",
+    "prompt": "가브리엘 가르시아 마르케스",
+    "promptEn": "Gabriel García Márquez",
+    "countryId": "COL",
+    "lat": 3.4756,
+    "lng": -72.6848,
+    "continent": "남아메리카",
+    "hint": "'백 년의 고독'으로 노벨 문학상을 받은 마술적 사실주의 거장이에요.",
+    "fact": "라틴아메리카 문학을 세계 문학의 중심으로 끌어올렸습니다.",
+    "imageAsset": "assets/images/people/ppl_col.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A master of magical realism who won the Nobel Prize in Literature for 'One Hundred Years of Solitude'.",
+        "fact": "He brought Latin American literature to the center of world literature."
+      },
+      "ja": {
+        "prompt": "ガブリエル・ガルシア＝マルケス",
+        "hint": "『百年の孤独』でノーベル文学賞を受賞した魔術的リアリズムの巨匠です。",
+        "fact": "ラテンアメリカ文学を世界文学の中心へと引き上げました。"
+      },
+      "zh": {
+        "prompt": "加夫列尔·加西亚·马尔克斯",
+        "hint": "凭《百年孤独》获得诺贝尔文学奖的魔幻现实主义大师。",
+        "fact": "把拉丁美洲文学推向世界文学中心。"
+      },
+      "es": {
+        "prompt": "Gabriel García Márquez",
+        "hint": "Es el maestro del realismo mágico que ganó el Nobel de Literatura con 'Cien años de soledad'.",
+        "fact": "Puso la literatura latinoamericana en el centro de la literatura mundial."
+      },
+      "fr": {
+        "prompt": "Gabriel García Márquez",
+        "hint": "C'est un géant du réalisme magique, prix Nobel de littérature pour « Cent ans de solitude ».",
+        "fact": "Il a fait de la littérature latino-américaine le centre de la littérature mondiale."
+      }
+    }
+  },
+  {
+    "id": "ppl_chl",
+    "category": "people",
+    "emoji": "✒️",
+    "prompt": "파블로 네루다",
+    "promptEn": "Pablo Neruda",
+    "countryId": "CHL",
+    "lat": -40.6351,
+    "lng": -71.9284,
+    "continent": "남아메리카",
+    "hint": "아름다운 사랑 시로 1971년 노벨 문학상을 받은 국민 시인이에요.",
+    "fact": "영화 '일 포스티노'의 실제 모델이 된 인물이기도 합니다.",
+    "imageAsset": "assets/images/people/ppl_chl.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A national poet who won the 1971 Nobel Prize in Literature for his beautiful love poems.",
+        "fact": "He was also the real-life model for the protagonist of the film 'Il Postino'."
+      },
+      "ja": {
+        "prompt": "パブロ・ネルーダ",
+        "hint": "美しい恋愛詩で1971年にノーベル文学賞を受賞した国民詩人です。",
+        "fact": "映画『イル・ポスティーノ』の実際のモデルとなった人物でもあります。"
+      },
+      "zh": {
+        "prompt": "巴勃罗·聂鲁达",
+        "hint": "以美丽的爱情诗于1971年获得诺贝尔文学奖的国民诗人。",
+        "fact": "也是电影《邮差》的真实原型人物。"
+      },
+      "es": {
+        "prompt": "Pablo Neruda",
+        "hint": "Es el poeta nacional que ganó el Nobel de Literatura en 1971 por sus hermosos poemas de amor.",
+        "fact": "También fue el modelo real de la película 'El cartero de Neruda'."
+      },
+      "fr": {
+        "prompt": "Pablo Neruda",
+        "hint": "C'est le poète national, prix Nobel de littérature en 1971 pour ses beaux poèmes d'amour.",
+        "fact": "C'est aussi le personnage réel qui a inspiré le film « Le Facteur »."
+      }
+    }
+  },
+  {
+    "id": "ppl_ken",
+    "category": "people",
+    "emoji": "🌳",
+    "prompt": "왕가리 마타이",
+    "promptEn": "Wangari Maathai",
+    "countryId": "KEN",
+    "lat": 0.6669,
+    "lng": 37.5323,
+    "continent": "아프리카",
+    "hint": "아프리카 전역에 5천만 그루 이상의 나무를 심어 노벨 평화상을 받았어요.",
+    "fact": "아프리카 여성 최초의 노벨 평화상 수상자입니다.",
+    "imageAsset": "assets/images/people/ppl_ken.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "She planted more than 50 million trees across Africa and won the Nobel Peace Prize.",
+        "fact": "She was the first African woman to win the Nobel Peace Prize."
+      },
+      "ja": {
+        "prompt": "ワンガリ・マータイ",
+        "hint": "アフリカ全域に5千万本以上の木を植えてノーベル平和賞を受賞しました。",
+        "fact": "アフリカ女性初のノーベル平和賞受賞者です。"
+      },
+      "zh": {
+        "prompt": "万加里·马塔伊",
+        "hint": "在非洲各地种下5000多万棵树，获得诺贝尔和平奖。",
+        "fact": "是非洲女性首位诺贝尔和平奖得主。"
+      },
+      "es": {
+        "prompt": "Wangari Maathai",
+        "hint": "Plantó más de 50 millones de árboles en toda África y recibió el Nobel de la Paz.",
+        "fact": "Fue la primera mujer africana en ganar el Premio Nobel de la Paz."
+      },
+      "fr": {
+        "prompt": "Wangari Maathai",
+        "hint": "Elle a planté plus de 50 millions d'arbres à travers l'Afrique et reçu le prix Nobel de la paix.",
+        "fact": "C'est la première femme africaine lauréate du prix Nobel de la paix."
+      }
+    }
+  },
+  {
+    "id": "ppl_eth",
+    "category": "people",
+    "emoji": "🏃",
+    "prompt": "아베베 비킬라",
+    "promptEn": "Abebe Bikila",
+    "countryId": "ETH",
+    "lat": 9.1647,
+    "lng": 38.9352,
+    "continent": "아프리카",
+    "hint": "1960년 로마 올림픽 마라톤에서 맨발로 달려 금메달을 땄어요.",
+    "fact": "동아프리카 최초의 올림픽 금메달리스트로 전설이 되었습니다.",
+    "imageAsset": "assets/images/people/ppl_eth.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "He won the gold medal running barefoot in the 1960 Rome Olympic marathon.",
+        "fact": "He became a legend as the first Olympic gold medalist from East Africa."
+      },
+      "ja": {
+        "prompt": "アベベ・ビキラ",
+        "hint": "1960年のローマ・オリンピックのマラソンで裸足で走って金メダルを獲得しました。",
+        "fact": "東アフリカ初のオリンピック金メダリストとして伝説になりました。"
+      },
+      "zh": {
+        "prompt": "阿贝贝·比基拉",
+        "hint": "1960年罗马奥运会马拉松赤脚跑步夺得金牌。",
+        "fact": "是东非首位奥运金牌得主，成为传奇。"
+      },
+      "es": {
+        "prompt": "Abebe Bikila",
+        "hint": "Ganó el oro en el maratón de los Juegos Olímpicos de Roma 1960 corriendo descalzo.",
+        "fact": "Se convirtió en una leyenda como el primer medallista olímpico de oro de África Oriental."
+      },
+      "fr": {
+        "prompt": "Abebe Bikila",
+        "hint": "Il a remporté l'or du marathon aux Jeux olympiques de Rome en 1960, en courant pieds nus.",
+        "fact": "Il est devenu une légende en tant que premier médaillé d'or olympique d'Afrique de l'Est."
+      }
+    }
+  },
+  {
+    "id": "ppl_egy_2",
+    "category": "people",
+    "emoji": "🔬",
+    "prompt": "아흐메드 즈웨일",
+    "promptEn": "Ahmed Zewail",
+    "countryId": "EGY",
+    "lat": 27.6401,
+    "lng": 30.8034,
+    "continent": "아프리카",
+    "hint": "펨토초 레이저로 화학 반응을 촬영해 노벨 화학상을 받았어요.",
+    "fact": "아랍권 출신 최초의 노벨 과학상 수상자입니다.",
+    "imageAsset": "assets/images/people/ppl_egy_2.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "He won the Nobel Prize in Chemistry for filming chemical reactions with a femtosecond laser.",
+        "fact": "He was the first Nobel science laureate from the Arab world."
+      },
+      "ja": {
+        "prompt": "アフメド・ズウェイル",
+        "hint": "フェムト秒レーザーで化学反応を撮影し、ノーベル化学賞を受賞しました。",
+        "fact": "アラブ圏出身初のノーベル科学賞受賞者です。"
+      },
+      "zh": {
+        "prompt": "艾哈迈德·泽维尔",
+        "hint": "用飞秒激光拍摄化学反应，获得诺贝尔化学奖。",
+        "fact": "是阿拉伯世界首位诺贝尔科学奖得主。"
+      },
+      "es": {
+        "prompt": "Ahmed Zewail",
+        "hint": "Recibió el Nobel de Química por fotografiar reacciones químicas con un láser de femtosegundos.",
+        "fact": "Es el primer ganador árabe de un Premio Nobel de ciencias."
+      },
+      "fr": {
+        "prompt": "Ahmed Zewail",
+        "hint": "Il a photographié les réactions chimiques avec un laser femtoseconde et reçu le prix Nobel de chimie.",
+        "fact": "C'est le premier lauréat arabe d'un prix Nobel scientifique."
+      }
+    }
+  },
+  {
+    "id": "ppl_vnm",
+    "category": "people",
+    "emoji": "⭐",
+    "prompt": "호찌민 (Ho Chi Minh)",
+    "promptEn": "Ho Chi Minh",
+    "countryId": "VNM",
+    "lat": 16.6007,
+    "lng": 106.0806,
+    "continent": "아시아",
+    "hint": "식민지 독립 운동을 이끌고 현대 국가의 기틀을 세운 지도자예요.",
+    "fact": "남부의 최대 경제 도시 이름이 그를 기려 호찌민시로 명명됐습니다.",
+    "imageAsset": "assets/images/people/ppl_vnm.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A leader who led the independence movement and laid the foundations of a modern state.",
+        "fact": "The largest economic city in the south was named Ho Chi Minh City in his honor."
+      },
+      "ja": {
+        "prompt": "ホー・チ・ミン",
+        "hint": "植民地独立運動を率い、現代国家の礎を築いた指導者です。",
+        "fact": "南部の最大の経済都市が彼を記念してホーチミン市と名づけられました。"
+      },
+      "zh": {
+        "prompt": "胡志明",
+        "hint": "领导殖民地独立运动、奠定现代国家基础的领袖。",
+        "fact": "南部最大经济城市以他命名为胡志明市。"
+      },
+      "es": {
+        "prompt": "Ho Chi Minh",
+        "hint": "Lideró el movimiento por la independencia colonial y sentó las bases del Estado moderno.",
+        "fact": "La mayor ciudad económica del sur lleva su nombre: Ciudad Ho Chi Minh."
+      },
+      "fr": {
+        "prompt": "Hô Chi Minh",
+        "hint": "C'est le dirigeant qui a mené le mouvement d'indépendance coloniale et posé les bases de l'État moderne.",
+        "fact": "La plus grande ville économique du Sud, nommée Hô Chi Minh-Ville en son honneur, porte son nom."
+      }
+    }
+  },
+  {
+    "id": "ppl_pak",
+    "category": "people",
+    "emoji": "📚",
+    "prompt": "말랄라 유사프자이",
+    "promptEn": "Malala Yousafzai",
+    "countryId": "PAK",
+    "lat": 30.1948,
+    "lng": 69.8436,
+    "continent": "아시아",
+    "hint": "여학생의 교육권을 외치며 역대 최연소(17세)로 노벨 평화상을 받았어요.",
+    "fact": "유엔 연설에서 '한 권의 책과 한 자루의 펜이 세상을 바꾼다'고 전했습니다.",
+    "imageAsset": "assets/images/people/ppl_pak.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "She spoke up for girls' right to education and won the Nobel Peace Prize at 17, the youngest ever.",
+        "fact": "In her UN speech, she said, 'One book and one pen can change the world'."
+      },
+      "ja": {
+        "prompt": "マララ・ユスフザイ",
+        "hint": "女子の教育の権利を訴え、史上最年少（17歳）でノーベル平和賞を受賞しました。",
+        "fact": "国連での演説で「1冊の本と1本のペンが世界を変える」と伝えました。"
+      },
+      "zh": {
+        "prompt": "马拉拉·优素福扎伊",
+        "hint": "为女学生受教育权发声，以17岁最年轻年龄获得诺贝尔和平奖。",
+        "fact": "在联合国演讲中说“一本书和一支笔可以改变世界”。"
+      },
+      "es": {
+        "prompt": "Malala Yousafzai",
+        "hint": "Defendió el derecho de las niñas a la educación y ganó el Nobel de la Paz más joven de la historia, con 17 años.",
+        "fact": "En su discurso en la ONU dijo que 'un libro y un lápiz pueden cambiar el mundo'."
+      },
+      "fr": {
+        "prompt": "Malala Yousafzai",
+        "hint": "Elle a défendu le droit des filles à l'éducation et reçu le prix Nobel de la paix à 17 ans, la plus jeune lauréate.",
+        "fact": "Dans son discours à l'ONU, elle a déclaré : « Un livre et un stylo peuvent changer le monde »."
+      }
+    }
+  },
+  {
+    "id": "ppl_phl",
+    "category": "people",
+    "emoji": "🥊",
+    "prompt": "매니 파키아오",
+    "promptEn": "Manny Pacquiao",
+    "countryId": "PHL",
+    "lat": 15.0797,
+    "lng": 121.8625,
+    "continent": "아시아",
+    "hint": "복싱 역사상 유일하게 8체급을 석권한 전설적인 챔피언이에요.",
+    "fact": "국민적 영웅으로 사랑받으며 상원의원으로도 활동했습니다.",
+    "imageAsset": "assets/images/people/ppl_phl.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A legendary champion who is the only boxer in history to win titles in eight weight classes.",
+        "fact": "Loved as a national hero, he also served as a senator."
+      },
+      "ja": {
+        "prompt": "マニー・パッキャオ",
+        "hint": "ボクシング史上唯一8階級を制覇した伝説のチャンピオンです。",
+        "fact": "国民的英雄として愛され、上院議員としても活動しました。"
+      },
+      "zh": {
+        "prompt": "曼尼·帕奎奥",
+        "hint": "拳击史上唯一横跨8个级别夺冠的传奇冠军。",
+        "fact": "作为国民英雄受到爱戴，也曾担任参议员。"
+      },
+      "es": {
+        "prompt": "Manny Pacquiao",
+        "hint": "Es el legendario campeón, el único en la historia del boxeo que ganó títulos en 8 categorías.",
+        "fact": "Es un héroe nacional muy querido que también fue senador."
+      },
+      "fr": {
+        "prompt": "Manny Pacquiao",
+        "hint": "C'est le champion légendaire, le seul boxeur de l'histoire à avoir remporté des titres dans 8 catégories.",
+        "fact": "Héros national très aimé, il a aussi été sénateur."
+      }
+    }
+  },
+  {
+    "id": "ppl_mar",
+    "category": "people",
+    "emoji": "🧭",
+    "prompt": "이븐 바투타",
+    "promptEn": "Ibn Battuta",
+    "countryId": "MAR",
+    "lat": 28.5174,
+    "lng": -8.9883,
+    "continent": "아프리카",
+    "hint": "14세기에 약 12만 km를 여행한 중세 최대의 탐험가예요.",
+    "fact": "마르코 폴로보다 세 배 이상 먼 거리를 여행하며 방대한 여행기를 남겼습니다.",
+    "imageAsset": "assets/images/people/ppl_mar.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "The greatest medieval explorer, who traveled about 120,000 km in the 14th century.",
+        "fact": "He traveled more than three times as far as Marco Polo, leaving behind extensive travel writings."
+      },
+      "ja": {
+        "prompt": "イブン・バットゥータ",
+        "hint": "14世紀に約12万kmを旅した中世最大の探検家です。",
+        "fact": "マルコ・ポーロの3倍以上もの距離を旅し、膨大な旅行記を残しました。"
+      },
+      "zh": {
+        "prompt": "伊本·白图泰",
+        "hint": "14世纪旅行约12万公里的中世纪最大探险家。",
+        "fact": "比马可·波罗多旅行三倍以上距离，留下大量游记。"
+      },
+      "es": {
+        "prompt": "Ibn Battuta",
+        "hint": "Es el mayor explorador medieval, que viajó unos 120 000 km en el siglo XIV.",
+        "fact": "Viajó más del triple que Marco Polo y dejó un inmenso relato de viaje."
+      },
+      "fr": {
+        "prompt": "Ibn Battûta",
+        "hint": "C'est le plus grand explorateur du Moyen Âge, qui a parcouru environ 120 000 km au XIVe siècle.",
+        "fact": "Il a voyagé trois fois plus loin que Marco Polo et a laissé un immense récit de voyage."
+      }
+    }
+  },
+  {
+    "id": "ppl_isl",
+    "category": "people",
+    "emoji": "🎤",
+    "prompt": "비요크 (Björk)",
+    "promptEn": "Björk",
+    "countryId": "ISL",
+    "lat": 65.3204,
+    "lng": -19.874,
+    "continent": "유럽",
+    "hint": "독창적인 음악과 예술 세계로 세계적인 인기를 얻은 아티스트예요.",
+    "fact": "칸 영화제 여우주연상도 수상한 멀티 아티스트입니다.",
+    "imageAsset": "assets/images/people/ppl_isl.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "An artist who gained worldwide fame for an original world of music and art.",
+        "fact": "She is a multi-talented artist who also won Best Actress at the Cannes Film Festival."
+      },
+      "ja": {
+        "prompt": "ビョーク",
+        "hint": "独創的な音楽と芸術世界で世界的な人気を得たアーティストです。",
+        "fact": "カンヌ国際映画祭の主演女優賞も受賞したマルチアーティストです。"
+      },
+      "zh": {
+        "prompt": "比约克",
+        "hint": "以独创音乐与艺术世界获得全球人气的艺术家。",
+        "fact": "也是获得戛纳电影节最佳女演员奖的多栖艺术家。"
+      },
+      "es": {
+        "prompt": "Björk",
+        "hint": "Es una artista de fama mundial por su música y su arte originales.",
+        "fact": "Es una artista polifacética que también ganó el premio a la mejor actriz en el Festival de Cannes."
+      },
+      "fr": {
+        "prompt": "Björk",
+        "hint": "C'est une artiste de renommée mondiale, à la musique et à l'univers artistique uniques.",
+        "fact": "C'est aussi une artiste polyvalente, lauréate du prix d'interprétation féminine au Festival de Cannes."
+      }
+    }
+  },
+  {
+    "id": "ppl_hrv",
+    "category": "people",
+    "emoji": "⚽",
+    "prompt": "루카 모드리치",
+    "promptEn": "Luka Modrić",
+    "countryId": "HRV",
+    "lat": 45.1198,
+    "lng": 16.5781,
+    "continent": "유럽",
+    "hint": "2018년 월드컵 골든볼과 발롱도르를 거머쥔 천재 미드필더예요.",
+    "fact": "인구 400만의 소국을 월드컵 결승으로 이끌며 세계를 놀라게 했습니다.",
+    "imageAsset": "assets/images/people/ppl_hrv.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A genius midfielder who won the 2018 World Cup Golden Ball and Ballon d'Or.",
+        "fact": "He led a small nation of 4 million people to the World Cup final, astonishing the world."
+      },
+      "ja": {
+        "prompt": "ルカ・モドリッチ",
+        "hint": "2018年のワールドカップ・ゴールデンボールとバロンドールを獲得した天才ミッドフィールダーです。",
+        "fact": "人口400万人の小国をワールドカップ決勝に導き、世界を驚かせました。"
+      },
+      "zh": {
+        "prompt": "卢卡·莫德里奇",
+        "hint": "2018年夺得世界杯金球奖和金球奖的天才中场。",
+        "fact": "带领人口400万的小国打进世界杯决赛，震惊世界。"
+      },
+      "es": {
+        "prompt": "Luka Modrić",
+        "hint": "Es un genio del centro del campo que ganó el Balón de Oro y el Balón de Oro del Mundial en 2018.",
+        "fact": "Llevó a un pequeño país de 4 millones de habitantes a la final del Mundial y asombró al mundo."
+      },
+      "fr": {
+        "prompt": "Luka Modrić",
+        "hint": "C'est un milieu de terrain génial, Ballon d'or et Ballon d'or de la Coupe du monde 2018.",
+        "fact": "Il a mené un petit pays de 4 millions d'habitants en finale de la Coupe du monde, étonnant le monde entier."
+      }
+    }
+  },
+  {
+    "id": "ppl_ukR",
+    "category": "people",
+    "emoji": "🩰",
+    "prompt": "타라스 셰우첸코",
+    "promptEn": "Taras Shevchenko",
+    "countryId": "UKR",
+    "lat": 48.7613,
+    "lng": 31.0072,
+    "continent": "유럽",
+    "hint": "현대 문학과 예술의 아버지로 추앙받는 시인이자 화가예요.",
+    "fact": "키이우 국립대학교가 그의 이름을 따서 명명되었습니다.",
+    "imageAsset": "assets/images/people/ppl_ukR.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A poet and painter revered as the father of modern literature and art.",
+        "fact": "Kyiv National University was named after him."
+      },
+      "ja": {
+        "prompt": "タラス・シェフチェンコ",
+        "hint": "現代文学と芸術の父として尊敬される詩人であり画家です。",
+        "fact": "キーウ国立大学が彼の名前にちなんで名づけられました。"
+      },
+      "zh": {
+        "prompt": "塔拉斯·舍甫琴科",
+        "hint": "被尊为现代文学与艺术之父的诗人兼画家。",
+        "fact": "基辅国立大学以他的名字命名。"
+      },
+      "es": {
+        "prompt": "Taras Shevchenko",
+        "hint": "Es el poeta y pintor venerado como el padre de la literatura y el arte modernos.",
+        "fact": "La Universidad Nacional de Kiev lleva su nombre."
+      },
+      "fr": {
+        "prompt": "Taras Chevtchenko",
+        "hint": "C'est un poète et peintre vénéré comme le père de la littérature et de l'art modernes.",
+        "fact": "L'université nationale de Kyiv porte son nom."
+      }
+    }
+  },
+  {
+    "id": "ppl_per",
+    "category": "people",
+    "emoji": "📖",
+    "prompt": "마리오 바르가스 요사",
+    "promptEn": "Mario Vargas Llosa",
+    "countryId": "PER",
+    "lat": -7.4283,
+    "lng": -73.9831,
+    "continent": "남아메리카",
+    "hint": "라틴아메리카 문학 붐을 이끈 2010년 노벨 문학상 수상 작가예요.",
+    "fact": "권력과 개인의 자유를 탐구한 수많은 걸작 소설을 남겼습니다.",
+    "imageAsset": "assets/images/people/ppl_per.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A 2010 Nobel Prize in Literature winner who led the Latin American literary boom.",
+        "fact": "He left numerous masterpieces exploring power and individual freedom."
+      },
+      "ja": {
+        "prompt": "マリオ・バルガス＝リョサ",
+        "hint": "ラテンアメリカ文学ブームを率いた2010年のノーベル文学賞受賞作家です。",
+        "fact": "権力と個人の自由を追究した数多くの傑作小説を残しました。"
+      },
+      "zh": {
+        "prompt": "马里奥·巴尔加斯·略萨",
+        "hint": "引领拉丁美洲文学热潮的2010年诺贝尔文学奖得主。",
+        "fact": "留下众多探讨权力与个人自由的杰作小说。"
+      },
+      "es": {
+        "prompt": "Mario Vargas Llosa",
+        "hint": "Es el escritor que lideró el boom de la literatura latinoamericana y ganó el Nobel de Literatura en 2010.",
+        "fact": "Dejó numerosas novelas maestras que exploran el poder y la libertad individual."
+      },
+      "fr": {
+        "prompt": "Mario Vargas Llosa",
+        "hint": "C'est un écrivain lauréat du prix Nobel de littérature 2010, qui a mené le boom de la littérature latino-américaine.",
+        "fact": "Il a laissé de nombreux chefs-d'œuvre romanesques qui explorent le pouvoir et la liberté individuelle."
+      }
+    }
+  },
+  {
+    "id": "ppl_kor_2",
+    "category": "people",
+    "emoji": "⚓",
+    "prompt": "이순신 장군",
+    "promptEn": "Admiral Yi Sun-sin",
+    "countryId": "KOR",
+    "lat": 36.0915,
+    "lng": 127.3718,
+    "continent": "아시아",
+    "hint": "거북선과 학익진 전술로 23전 23승을 거둔 불패의 해군 명장이에요.",
+    "fact": "난중일기는 유네스코 세계기록유산으로 등재되어 있습니다.",
+    "imageAsset": "assets/images/people/ppl_kor_2.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "An undefeated naval commander who won 23 out of 23 battles with the turtle ship and the crane-wing formation.",
+        "fact": "His war diary, Nanjung Ilgi, is listed as a UNESCO World Documentary Heritage."
+      },
+      "ja": {
+        "prompt": "李舜臣将軍",
+        "hint": "亀甲船と鶴翼の陣で23戦23勝を挙げた無敗の海軍の名将です。",
+        "fact": "『乱中日記』はユネスコの世界記憶遺産に登録されています。"
+      },
+      "zh": {
+        "prompt": "李舜臣将军",
+        "hint": "凭龟船和鹤翼阵战术取得23战23胜的不败海军名将。",
+        "fact": "《乱中日记》已列入联合国教科文组织世界记忆遗产。"
+      },
+      "es": {
+        "prompt": "Almirante Yi Sun-sin",
+        "hint": "Es el almirante invicto que ganó 23 batallas de 23 con el barco tortuga y la formación de las alas de grulla.",
+        "fact": "Su diario de guerra, el Nanjung Ilgi, es Patrimonio Documental Mundial de la UNESCO."
+      },
+      "fr": {
+        "prompt": "Amiral Yi Sun-sin",
+        "hint": "C'est un amiral invaincu, 23 victoires en 23 batailles, grâce au bateau-tortue et à la tactique de la grue.",
+        "fact": "Son journal de guerre, le Nanjung Ilgi, est inscrit au registre Mémoire du monde de l'UNESCO."
+      }
+    }
+  },
+  {
+    "id": "ppl_kor_3",
+    "category": "people",
+    "emoji": "⛸️",
+    "prompt": "김연아 (피겨 여왕)",
+    "promptEn": "Yuna Kim",
+    "countryId": "KOR",
+    "lat": 36.0915,
+    "lng": 127.3718,
+    "continent": "아시아",
+    "hint": "2010 밴쿠버 올림픽에서 세계 신기록으로 금메달을 딴 피겨 전설이에요.",
+    "fact": "선수 생활 모든 대회에서 단 한 번도 시상대 밖으로 내려온 적이 없습니다.",
+    "imageAsset": "assets/images/people/ppl_kor_3.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A figure skating legend who won gold with a world record at the 2010 Vancouver Olympics.",
+        "fact": "In her competitive career, she never once finished off the podium in any competition."
+      },
+      "ja": {
+        "prompt": "キム・ヨナ（フィギュアの女王）",
+        "hint": "2010年のバンクーバー・オリンピックで世界新記録で金メダルを獲得したフィギュアの伝説です。",
+        "fact": "選手生活のすべての大会で、一度も表彰台を外れたことがありません。"
+      },
+      "zh": {
+        "prompt": "金妍儿（花滑女王）",
+        "hint": "2010年温哥华奥运会以世界纪录夺得金牌的花滑传奇。",
+        "fact": "职业生涯所有比赛中从未一次跌出领奖台。"
+      },
+      "es": {
+        "prompt": "Yuna Kim",
+        "hint": "Es una leyenda del patinaje artístico que ganó el oro con récord mundial en los Juegos Olímpicos de Vancouver 2010.",
+        "fact": "En toda su carrera, nunca bajó del podio en ninguna competición."
+      },
+      "fr": {
+        "prompt": "Yuna Kim",
+        "hint": "C'est une légende du patinage artistique, médaille d'or avec un record du monde aux Jeux olympiques de Vancouver 2010.",
+        "fact": "Au cours de sa carrière, elle n'est jamais descendue du podium dans aucune compétition."
+      }
+    }
+  },
+  {
+    "id": "ppl_usa_2",
+    "category": "people",
+    "emoji": "🌕",
+    "prompt": "닐 암스트롱",
+    "promptEn": "Neil Armstrong",
+    "countryId": "USA",
+    "lat": 37.9735,
+    "lng": -90.2382,
+    "continent": "북아메리카",
+    "hint": "1969년 아폴로 11호를 타고 인류 최초로 달에 첫발을 내디뎠어요.",
+    "fact": "'한 사람에게는 작은 발걸음이지만 인류에게는 위대한 도약'이라 말했습니다.",
+    "imageAsset": "assets/images/people/ppl_usa_2.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "He took humanity's first step on the Moon aboard Apollo 11 in 1969.",
+        "fact": "He said, 'That's one small step for a man, one giant leap for mankind.'"
+      },
+      "ja": {
+        "prompt": "ニール・アームストロング",
+        "hint": "1969年にアポロ11号で人類で初めて月に第一歩を踏み出しました。",
+        "fact": "「一人の人間にとっては小さな一歩だが、人類にとっては大きな飛躍だ」と言いました。"
+      },
+      "zh": {
+        "prompt": "尼尔·阿姆斯特朗",
+        "hint": "1969年乘阿波罗11号、人类首位踏上月球的人。",
+        "fact": "他说：“对一个人来说是一小步，对人类来说却是一大步。”"
+      },
+      "es": {
+        "prompt": "Neil Armstrong",
+        "hint": "En 1969, a bordo del Apolo 11, fue el primer ser humano en pisar la Luna.",
+        "fact": "Dijo: 'Es un pequeño paso para el hombre, pero un gran salto para la humanidad'."
+      },
+      "fr": {
+        "prompt": "Neil Armstrong",
+        "hint": "Il a été le premier homme à poser le pied sur la Lune, à bord d'Apollo 11 en 1969.",
+        "fact": "Il a dit : « C'est un petit pas pour un homme, mais un pas de géant pour l'humanité »."
+      }
+    }
+  },
+  {
+    "id": "ppl_usa_3",
+    "category": "people",
+    "emoji": "✊",
+    "prompt": "마틴 루터 킹 주니어",
+    "promptEn": "Martin Luther King Jr.",
+    "countryId": "USA",
+    "lat": 37.9735,
+    "lng": -90.2382,
+    "continent": "북아메리카",
+    "hint": "'나에게는 꿈이 있습니다' 연설로 비폭력 인권 운동을 이끌었어요.",
+    "fact": "1964년 노벨 평화상을 수상하며 평등과 정의의 상징이 되었습니다.",
+    "imageAsset": "assets/images/people/ppl_usa_3.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "He led the nonviolent civil rights movement with the 'I Have a Dream' speech.",
+        "fact": "He won the Nobel Peace Prize in 1964 and became a symbol of equality and justice."
+      },
+      "ja": {
+        "prompt": "マーティン・ルーサー・キング・ジュニア",
+        "hint": "「私には夢がある」の演説で非暴力の人権運動を率いました。",
+        "fact": "1964年にノーベル平和賞を受賞し、平等と正義の象徴となりました。"
+      },
+      "zh": {
+        "prompt": "马丁·路德·金",
+        "hint": "以《我有一个梦想》演讲领导非暴力人权运动。",
+        "fact": "1964年获得诺贝尔和平奖，成为平等与正义的象征。"
+      },
+      "es": {
+        "prompt": "Martin Luther King Jr.",
+        "hint": "Lideró el movimiento no violento por los derechos civiles con su discurso 'Tengo un sueño'.",
+        "fact": "Ganó el Nobel de la Paz en 1964 y se convirtió en un símbolo de la igualdad y la justicia."
+      },
+      "fr": {
+        "prompt": "Martin Luther King Jr.",
+        "hint": "Il a mené le mouvement des droits civiques non violent avec son discours « I Have a Dream ».",
+        "fact": "Lauréat du prix Nobel de la paix en 1964, il est devenu le symbole de l'égalité et de la justice."
+      }
+    }
+  },
+  {
+    "id": "ppl_gbr_2",
+    "category": "people",
+    "emoji": "🎭",
+    "prompt": "윌리엄 셰익스피어",
+    "promptEn": "William Shakespeare",
+    "countryId": "GBR",
+    "lat": 54.219,
+    "lng": -3.2056,
+    "continent": "유럽",
+    "hint": "로미오와 줄리엣·햄릿·맥베스를 쓴 세계 최고의 극작가예요.",
+    "fact": "그가 작품에서 새로 만들어낸 영어 단어만 1,700개가 넘습니다.",
+    "imageAsset": "assets/images/people/ppl_gbr_2.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "The world's greatest playwright, who wrote Romeo and Juliet, Hamlet, and Macbeth.",
+        "fact": "He created more than 1,700 new English words in his works."
+      },
+      "ja": {
+        "prompt": "ウィリアム・シェイクスピア",
+        "hint": "『ロミオとジュリエット』『ハムレット』『マクベス』を書いた世界最高の劇作家です。",
+        "fact": "彼が作品の中で新しく生み出した英単語は1,700語を超えます。"
+      },
+      "zh": {
+        "prompt": "威廉·莎士比亚",
+        "hint": "写了《罗密欧与朱丽叶》《哈姆雷特》《麦克白》的世界最伟大剧作家。",
+        "fact": "他作品中新创造的英语单词就超过1700个。"
+      },
+      "es": {
+        "prompt": "William Shakespeare",
+        "hint": "Es el mayor dramaturgo del mundo, autor de Romeo y Julieta, Hamlet y Macbeth.",
+        "fact": "Solo él creó más de 1 700 palabras nuevas en inglés en sus obras."
+      },
+      "fr": {
+        "prompt": "William Shakespeare",
+        "hint": "C'est le plus grand dramaturge du monde, auteur de Roméo et Juliette, Hamlet et Macbeth.",
+        "fact": "Il a créé plus de 1 700 mots anglais dans ses œuvres."
+      }
+    }
+  },
+  {
+    "id": "ppl_gbr_3",
+    "category": "people",
+    "emoji": "🦎",
+    "prompt": "찰스 다윈",
+    "promptEn": "Charles Darwin",
+    "countryId": "GBR",
+    "lat": 54.219,
+    "lng": -3.2056,
+    "continent": "유럽",
+    "hint": "비글호 항해 끝에 '종의 기원'을 발표해 진화론을 정립했어요.",
+    "fact": "자연선택 이론으로 현대 생물학의 토대를 세웠습니다.",
+    "imageAsset": "assets/images/people/ppl_gbr_3.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "He established the theory of evolution by publishing 'On the Origin of Species' after his voyage on the Beagle.",
+        "fact": "His theory of natural selection laid the foundations of modern biology."
+      },
+      "ja": {
+        "prompt": "チャールズ・ダーウィン",
+        "hint": "ビーグル号の航海を経て『種の起源』を発表し、進化論を確立しました。",
+        "fact": "自然選択説で現代生物学の基礎を築きました。"
+      },
+      "zh": {
+        "prompt": "查尔斯·达尔文",
+        "hint": "在贝格尔号航行后发表《物种起源》，确立进化论。",
+        "fact": "以自然选择理论奠定了现代生物学基础。"
+      },
+      "es": {
+        "prompt": "Charles Darwin",
+        "hint": "Tras su viaje en el Beagle, publicó 'El origen de las especies' y estableció la teoría de la evolución.",
+        "fact": "Con la teoría de la selección natural sentó las bases de la biología moderna."
+      },
+      "fr": {
+        "prompt": "Charles Darwin",
+        "hint": "Après son voyage sur le Beagle, il a publié « L'Origine des espèces » et établi la théorie de l'évolution.",
+        "fact": "Sa théorie de la sélection naturelle a posé les bases de la biologie moderne."
+      }
+    }
+  },
+  {
+    "id": "ppl_gbr_4",
+    "category": "people",
+    "emoji": "💻",
+    "prompt": "앨런 튜링",
+    "promptEn": "Alan Turing",
+    "countryId": "GBR",
+    "lat": 54.219,
+    "lng": -3.2056,
+    "continent": "유럽",
+    "hint": "컴퓨터 과학의 아버지이자 인공지능 판별 '튜링 테스트'를 고안했어요.",
+    "fact": "제2차 세계대전 당시 암호 해독기 개발로 전쟁을 앞당겨 끝냈습니다.",
+    "imageAsset": "assets/images/people/ppl_gbr_4.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "The father of computer science who devised the 'Turing Test' for artificial intelligence.",
+        "fact": "During World War II, his code-breaking machine helped bring the war to an earlier end."
+      },
+      "ja": {
+        "prompt": "アラン・チューリング",
+        "hint": "コンピュータ科学の父であり、人工知能の判定法「チューリング・テスト」を考案しました。",
+        "fact": "第二次世界大戦中、暗号解読機の開発で戦争の終結を早めました。"
+      },
+      "zh": {
+        "prompt": "阿兰·图灵",
+        "hint": "计算机科学之父，设计人工智能判别“图灵测试”。",
+        "fact": "二战期间开发密码破译机，让战争提前结束。"
+      },
+      "es": {
+        "prompt": "Alan Turing",
+        "hint": "Es el padre de la informática y creador del 'test de Turing' para distinguir a la inteligencia artificial.",
+        "fact": "Durante la Segunda Guerra Mundial, su máquina de descifrado ayudó a terminar la guerra antes."
+      },
+      "fr": {
+        "prompt": "Alan Turing",
+        "hint": "C'est le père de l'informatique, qui a conçu le « test de Turing » pour l'intelligence artificielle.",
+        "fact": "Pendant la Seconde Guerre mondiale, il a contribué à décrypter les codes et à écourter la guerre."
+      }
+    }
+  },
+  {
+    "id": "ppl_fra_2",
+    "category": "people",
+    "emoji": "🔬",
+    "prompt": "루이 파스퇴르",
+    "promptEn": "Louis Pasteur",
+    "countryId": "FRA",
+    "lat": 46.6136,
+    "lng": 2.6344,
+    "continent": "유럽",
+    "hint": "저온 살균법과 광견병 백신을 개발해 수많은 생명을 구한 미생물학자예요.",
+    "fact": "우유 저온 살균(Pasteurization)이 바로 그의 이름에서 유래했습니다.",
+    "imageAsset": "assets/images/people/ppl_fra_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A microbiologist who developed pasteurization and the rabies vaccine, saving countless lives.",
+        "fact": "Milk pasteurization is named after him."
+      },
+      "ja": {
+        "prompt": "ルイ・パスツール",
+        "hint": "低温殺菌法と狂犬病ワクチンを開発し、数多くの命を救った微生物学者です。",
+        "fact": "牛乳の低温殺菌（パスツリゼーション）はまさに彼の名前に由来します。"
+      },
+      "zh": {
+        "prompt": "路易·巴斯德",
+        "hint": "开发低温杀菌法和狂犬病疫苗、拯救无数生命的微生物学家。",
+        "fact": "牛奶低温杀菌（巴氏杀菌）正是源于他的名字。"
+      },
+      "es": {
+        "prompt": "Louis Pasteur",
+        "hint": "Es el microbiólogo que desarrolló la pasteurización y la vacuna contra la rabia y salvó innumerables vidas.",
+        "fact": "La pasteurización de la leche lleva su nombre."
+      },
+      "fr": {
+        "prompt": "Louis Pasteur",
+        "hint": "C'est un microbiologiste qui a mis au point la pasteurisation et le vaccin contre la rage, sauvant d'innombrables vies.",
+        "fact": "La pasteurisation du lait vient de son nom."
+      }
+    }
+  },
+  {
+    "id": "ppl_fra_3",
+    "category": "people",
+    "emoji": "📖",
+    "prompt": "빅토르 위고",
+    "promptEn": "Victor Hugo",
+    "countryId": "FRA",
+    "lat": 46.6136,
+    "lng": 2.6344,
+    "continent": "유럽",
+    "hint": "'레 미제라블'과 '노트르담 드 파리'를 쓴 대문호예요.",
+    "fact": "인간애와 사회 정의를 그린 작품으로 전 세계인의 사랑을 받습니다.",
+    "imageAsset": "assets/images/people/ppl_fra_3.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A great writer of 'Les Misérables' and 'The Hunchback of Notre-Dame'.",
+        "fact": "His works, portraying humanity and social justice, are loved by people all over the world."
+      },
+      "ja": {
+        "prompt": "ヴィクトル・ユーゴー",
+        "hint": "『レ・ミゼラブル』と『ノートルダム・ド・パリ』を書いた文豪です。",
+        "fact": "人間愛と社会正義を描いた作品で、世界中の人々に愛されています。"
+      },
+      "zh": {
+        "prompt": "维克多·雨果",
+        "hint": "写了《悲惨世界》和《巴黎圣母院》的文豪。",
+        "fact": "以描绘人道与社会正义的作品受到全世界人的喜爱。"
+      },
+      "es": {
+        "prompt": "Victor Hugo",
+        "hint": "Es el gran escritor autor de 'Los miserables' y 'Nuestra Señora de París'.",
+        "fact": "Sus obras, llenas de humanidad y justicia social, son queridas en todo el mundo."
+      },
+      "fr": {
+        "prompt": "Victor Hugo",
+        "hint": "C'est le grand écrivain, auteur des « Misérables » et de « Notre-Dame de Paris ».",
+        "fact": "Ses œuvres, pleines d'humanité et de justice sociale, sont aimées dans le monde entier."
+      }
+    }
+  },
+  {
+    "id": "ppl_deu_2",
+    "category": "people",
+    "emoji": "🎹",
+    "prompt": "루트비히 판 베토벤",
+    "promptEn": "Ludwig van Beethoven",
+    "countryId": "DEU",
+    "lat": 50.7024,
+    "lng": 10.2732,
+    "continent": "유럽",
+    "hint": "청력을 잃고도 교향곡 9번 '합창'을 완성한 불멸의 악성(樂聖)이에요.",
+    "fact": "그의 '환희의 송가'는 오늘날 유럽연합의 공식 국가로 쓰입니다.",
+    "imageAsset": "assets/images/people/ppl_deu_2.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "The immortal 'saint of music' who completed his 9th Symphony, 'Choral', even after losing his hearing.",
+        "fact": "His 'Ode to Joy' is now the official anthem of the European Union."
+      },
+      "ja": {
+        "prompt": "ルートヴィヒ・ヴァン・ベートーヴェン",
+        "hint": "聴力を失いながらも交響曲第9番「合唱」を完成させた不滅の楽聖です。",
+        "fact": "彼の「歓喜の歌」は今日、欧州連合（EU）の公式の歌として使われています。"
+      },
+      "zh": {
+        "prompt": "路德维希·范·贝多芬",
+        "hint": "失聪后仍完成第九交响曲《合唱》的不朽乐圣。",
+        "fact": "他的《欢乐颂》如今是欧盟的官方盟歌。"
+      },
+      "es": {
+        "prompt": "Ludwig van Beethoven",
+        "hint": "Es el inmortal genio de la música que, aun perdiendo el oído, completó la Novena Sinfonía 'Coral'.",
+        "fact": "Su 'Oda a la alegría' es hoy el himno oficial de la Unión Europea."
+      },
+      "fr": {
+        "prompt": "Ludwig van Beethoven",
+        "hint": "C'est le « saint de la musique », qui a achevé sa 9e symphonie, « l'Hymne à la joie », après avoir perdu l'ouïe.",
+        "fact": "Son « Hymne à la joie » est aujourd'hui l'hymne officiel de l'Union européenne."
+      }
+    }
+  },
+  {
+    "id": "ppl_deu_3",
+    "category": "people",
+    "emoji": "🖨️",
+    "prompt": "요하네스 구텐베르크",
+    "promptEn": "Johannes Gutenberg",
+    "countryId": "DEU",
+    "lat": 50.7024,
+    "lng": 10.2732,
+    "continent": "유럽",
+    "hint": "유럽 최초의 금속활자 인쇄술을 발명해 지식 혁명을 일으켰어요.",
+    "fact": "책의 대량 보급으로 르네상스와 과학 혁명의 불씨를 지폈습니다.",
+    "imageAsset": "assets/images/people/ppl_deu_3.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "He invented Europe's first movable-type printing press, sparking a revolution in knowledge.",
+        "fact": "The mass distribution of books fueled the Renaissance and the Scientific Revolution."
+      },
+      "ja": {
+        "prompt": "ヨハネス・グーテンベルク",
+        "hint": "ヨーロッパ初の金属活字印刷術を発明し、知識の革命を起こしました。",
+        "fact": "本の大量普及により、ルネサンスと科学革命の火種を育みました。"
+      },
+      "zh": {
+        "prompt": "约翰内斯·古腾堡",
+        "hint": "发明欧洲首台金属活字印刷术，引发知识革命。",
+        "fact": "书籍的大量普及点燃了文艺复兴与科学革命的火种。"
+      },
+      "es": {
+        "prompt": "Johannes Gutenberg",
+        "hint": "Inventó la imprenta de tipos móviles de metal en Europa y provocó una revolución del conocimiento.",
+        "fact": "La difusión masiva de libros avivó el Renacimiento y la revolución científica."
+      },
+      "fr": {
+        "prompt": "Johannes Gutenberg",
+        "hint": "Il a inventé l'imprimerie à caractères mobiles en métal, en Europe, et déclenché une révolution du savoir.",
+        "fact": "La diffusion massive des livres a alimenté la Renaissance et la révolution scientifique."
+      }
+    }
+  },
+  {
+    "id": "ppl_ita_2",
+    "category": "people",
+    "emoji": "🔭",
+    "prompt": "갈릴레오 갈릴레이",
+    "promptEn": "Galileo Galilei",
+    "countryId": "ITA",
+    "lat": 43.8587,
+    "lng": 11.9016,
+    "continent": "유럽",
+    "hint": "망원경으로 목성의 위성을 발견하고 지동설을 옹호한 '현대 과학의 아버지'예요.",
+    "fact": "'그래도 지구는 돈다'라는 일화로 널리 알려져 있습니다.",
+    "imageAsset": "assets/images/people/ppl_ita_2.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "The 'father of modern science' who discovered Jupiter's moons with a telescope and defended heliocentrism.",
+        "fact": "He is widely known for the anecdote, 'And yet it moves.'"
+      },
+      "ja": {
+        "prompt": "ガリレオ・ガリレイ",
+        "hint": "望遠鏡で木星の衛星を発見し、地動説を擁護した「近代科学の父」です。",
+        "fact": "「それでも地球は動く」という逸話で広く知られています。"
+      },
+      "zh": {
+        "prompt": "伽利略·伽利莱",
+        "hint": "用望远镜发现木星卫星、支持日心说的“现代科学之父”。",
+        "fact": "以“但地球仍在转动”的轶事广为人知。"
+      },
+      "es": {
+        "prompt": "Galileo Galilei",
+        "hint": "Es el 'padre de la ciencia moderna', que descubrió las lunas de Júpiter con el telescopio y defendió el heliocentrismo.",
+        "fact": "Es muy conocido por la anécdota 'Y sin embargo se mueve'."
+      },
+      "fr": {
+        "prompt": "Galilée",
+        "hint": "Avec son télescope, il a découvert les lunes de Jupiter et défendu l'héliocentrisme : c'est le « père de la science moderne ».",
+        "fact": "Il est largement connu pour l'anecdote : « Et pourtant, elle tourne »."
+      }
+    }
+  },
+  {
+    "id": "ppl_ita_3",
+    "category": "people",
+    "emoji": "🧭",
+    "prompt": "마르코 폴로",
+    "promptEn": "Marco Polo",
+    "countryId": "ITA",
+    "lat": 43.8587,
+    "lng": 11.9016,
+    "continent": "유럽",
+    "hint": "실크로드를 따라 동방을 24년간 여행하고 '동방견문록'을 남겼어요.",
+    "fact": "유럽에 아시아의 문물과 지리를 알린 중세 대표 여행가입니다.",
+    "imageAsset": "assets/images/people/ppl_ita_3.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "He traveled the Silk Road to the East for 24 years and left behind 'The Travels of Marco Polo'.",
+        "fact": "He was the leading medieval traveler who introduced Asia's goods and geography to Europe."
+      },
+      "ja": {
+        "prompt": "マルコ・ポーロ",
+        "hint": "シルクロードに沿って東方を24年間旅し、『東方見聞録』を残しました。",
+        "fact": "ヨーロッパにアジアの文物と地理を伝えた中世を代表する旅行家です。"
+      },
+      "zh": {
+        "prompt": "马可·波罗",
+        "hint": "沿丝绸之路旅行东方24年，留下《东方见闻录》。",
+        "fact": "是向欧洲介绍亚洲文物与地理的中世纪代表旅行家。"
+      },
+      "es": {
+        "prompt": "Marco Polo",
+        "hint": "Viajó 24 años por la Ruta de la Seda hasta Oriente y dejó 'El libro de las maravillas'.",
+        "fact": "Es el viajero medieval más representativo que dio a conocer a Europa los productos y la geografía de Asia."
+      },
+      "fr": {
+        "prompt": "Marco Polo",
+        "hint": "Il a voyagé 24 ans en Orient, le long de la Route de la soie, et laissé le « Livre des merveilles ».",
+        "fact": "C'est le plus célèbre voyageur médiéval qui a fait découvrir à l'Europe les biens et la géographie de l'Asie."
+      }
+    }
+  },
+  {
+    "id": "ppl_esp_2",
+    "category": "people",
+    "emoji": "⛪",
+    "prompt": "안토니 가우디",
+    "promptEn": "Antoni Gaudí",
+    "countryId": "ESP",
+    "lat": 40.9107,
+    "lng": -3.9786,
+    "continent": "유럽",
+    "hint": "자연의 곡선에서 영감을 받아 바르셀로나의 걸작들을 설계한 천재 건축가예요.",
+    "fact": "그가 설계한 7개 건축물이 유네스코 세계문화유산에 등재됐습니다.",
+    "imageAsset": "assets/images/people/ppl_esp_2.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A genius architect who designed Barcelona's masterpieces inspired by the curves of nature.",
+        "fact": "Seven of the buildings he designed are listed as UNESCO World Cultural Heritage sites."
+      },
+      "ja": {
+        "prompt": "アントニ・ガウディ",
+        "hint": "自然の曲線から着想を得て、バルセロナの傑作を設計した天才建築家です。",
+        "fact": "彼が設計した7つの建築物がユネスコの世界文化遺産に登録されています。"
+      },
+      "zh": {
+        "prompt": "安东尼·高迪",
+        "hint": "从自然曲线中获得灵感，设计巴塞罗那杰作的天才建筑师。",
+        "fact": "他设计的7座建筑被列入联合国教科文组织世界文化遗产。"
+      },
+      "es": {
+        "prompt": "Antoni Gaudí",
+        "hint": "Es el genial arquitecto que, inspirado en las curvas de la naturaleza, diseñó las obras maestras de Barcelona.",
+        "fact": "Siete de sus edificios son Patrimonio Cultural Mundial de la UNESCO."
+      },
+      "fr": {
+        "prompt": "Antoni Gaudí",
+        "hint": "C'est un architecte génial qui s'est inspiré des courbes de la nature pour concevoir les chefs-d'œuvre de Barcelone.",
+        "fact": "Sept de ses bâtiments sont inscrits au patrimoine mondial de l'UNESCO."
+      }
+    }
+  },
+  {
+    "id": "ppl_esp_3",
+    "category": "people",
+    "emoji": "📖",
+    "prompt": "미겔 데 세르반테스",
+    "promptEn": "Miguel de Cervantes",
+    "countryId": "ESP",
+    "lat": 40.9107,
+    "lng": -3.9786,
+    "continent": "유럽",
+    "hint": "풍차를 향해 돌진하는 기사 이야기 '돈키호테'를 쓴 근대 소설의 아버지예요.",
+    "fact": "돈키호테는 성경 다음으로 세계에서 가장 많이 번역된 책 중 하나입니다.",
+    "imageAsset": "assets/images/people/ppl_esp_3.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "The father of the modern novel, who wrote 'Don Quixote', the story of a knight charging at windmills.",
+        "fact": "Don Quixote is one of the most translated books in the world after the Bible."
+      },
+      "ja": {
+        "prompt": "ミゲル・デ・セルバンテス",
+        "hint": "風車に向かって突進する騎士の物語『ドン・キホーテ』を書いた近代小説の父です。",
+        "fact": "『ドン・キホーテ』は聖書の次に世界で最も多く翻訳された本の一つです。"
+      },
+      "zh": {
+        "prompt": "米格尔·德·塞万提斯",
+        "hint": "写了冲向风车的骑士故事《堂吉诃德》的近代小说之父。",
+        "fact": "《堂吉诃德》是仅次于《圣经》、世界上翻译最多的书之一。"
+      },
+      "es": {
+        "prompt": "Miguel de Cervantes",
+        "hint": "Es el padre de la novela moderna, autor de 'Don Quijote', la historia del caballero que arremetía contra los molinos.",
+        "fact": "Don Quijote es uno de los libros más traducidos del mundo, después de la Biblia."
+      },
+      "fr": {
+        "prompt": "Miguel de Cervantes",
+        "hint": "C'est le père du roman moderne, auteur de Don Quichotte, l'histoire du chevalier qui charge les moulins à vent.",
+        "fact": "Don Quichotte est l'un des livres les plus traduits au monde, après la Bible."
+      }
+    }
+  },
+  {
+    "id": "ppl_prt_2",
+    "category": "people",
+    "emoji": "⛵",
+    "prompt": "페르디난드 마젤란",
+    "promptEn": "Ferdinand Magellan",
+    "countryId": "PRT",
+    "lat": 39.9566,
+    "lng": -7.8954,
+    "continent": "유럽",
+    "hint": "인류 최초로 지구를 한 바퀴 도는 대항해 원정을 이끌었어요.",
+    "fact": "남아메리카 끝 마젤란 해협과 태평양의 이름이 그에게서 유래했습니다.",
+    "imageAsset": "assets/images/people/ppl_prt_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "He led the first expedition to circumnavigate the Earth.",
+        "fact": "The Magellan Strait at the tip of South America and the Pacific Ocean are named after him."
+      },
+      "ja": {
+        "prompt": "フェルディナンド・マゼラン",
+        "hint": "人類で初めて地球を一周する大航海の遠征を率いました。",
+        "fact": "南米の先端にあるマゼラン海峡と太平洋の名前は彼に由来します。"
+      },
+      "zh": {
+        "prompt": "费迪南德·麦哲伦",
+        "hint": "率领人类首次环球航行远征。",
+        "fact": "南美洲南端的麦哲伦海峡和太平洋的名字源于他。"
+      },
+      "es": {
+        "prompt": "Fernando de Magallanes",
+        "hint": "Lideró la primera expedición que dio la vuelta al mundo.",
+        "fact": "El estrecho de Magallanes, en el extremo de Sudamérica, y el océano Pacífico deben su nombre a él."
+      },
+      "fr": {
+        "prompt": "Fernand de Magellan",
+        "hint": "Il a mené la première expédition autour du monde.",
+        "fact": "Le détroit de Magellan, à l'extrémité de l'Amérique du Sud, et le Pacifique doivent leur nom à lui."
+      }
+    }
+  },
+  {
+    "id": "ppl_nld_2",
+    "category": "people",
+    "emoji": "🎨",
+    "prompt": "렘브란트 판 레인",
+    "promptEn": "Rembrandt van Rijn",
+    "countryId": "NLD",
+    "lat": 51.8173,
+    "lng": 5.5851,
+    "continent": "유럽",
+    "hint": "'야경'으로 유명한 빛과 그림자의 마술사, 황금시대 거장 화가예요.",
+    "fact": "평생 80점 넘는 자화상을 남겨 자신의 삶을 화폭에 기록했습니다.",
+    "imageAsset": "assets/images/people/ppl_nld_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A master painter of the Golden Age, a magician of light and shadow famous for 'The Night Watch'.",
+        "fact": "He left more than 80 self-portraits in his lifetime, recording his life on canvas."
+      },
+      "ja": {
+        "prompt": "レンブラント・ファン・レイン",
+        "hint": "『夜警』で有名な光と影の魔術師、黄金時代の巨匠画家です。",
+        "fact": "生涯で80点を超える自画像を残し、自分の人生を画布に記録しました。"
+      },
+      "zh": {
+        "prompt": "伦勃朗·范·莱因",
+        "hint": "以《夜巡》闻名的光影魔术师、黄金时代大师画家。",
+        "fact": "一生留下80多幅自画像，把自己的人生记录在画布上。"
+      },
+      "es": {
+        "prompt": "Rembrandt van Rijn",
+        "hint": "Es el gran maestro de la Edad de Oro, mago de la luz y la sombra, famoso por 'La ronda de noche'.",
+        "fact": "Dejó más de 80 autorretratos en los que registró su vida en el lienzo."
+      },
+      "fr": {
+        "prompt": "Rembrandt van Rijn",
+        "hint": "C'est un maître du Siècle d'or, magicien de la lumière et de l'ombre, célèbre pour « La Ronde de nuit ».",
+        "fact": "Il a laissé plus de 80 autoportraits au cours de sa vie, racontant sa vie en peinture."
+      }
+    }
+  },
+  {
+    "id": "ppl_aut_2",
+    "category": "people",
+    "emoji": "🧠",
+    "prompt": "지그문트 프로이트",
+    "promptEn": "Sigmund Freud",
+    "countryId": "AUT",
+    "lat": 47.5774,
+    "lng": 13.4278,
+    "continent": "유럽",
+    "hint": "무의식과 꿈의 해석을 연구해 정신분석학을 창시한 의학자예요.",
+    "fact": "현대 심리학과 문학·예술 전반에 지대한 영향을 미쳤습니다.",
+    "imageAsset": "assets/images/people/ppl_aut_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A physician who founded psychoanalysis by studying the unconscious and the interpretation of dreams.",
+        "fact": "He profoundly influenced modern psychology and literature and art as a whole."
+      },
+      "ja": {
+        "prompt": "ジークムント・フロイト",
+        "hint": "無意識と夢の解釈を研究し、精神分析学を創始した医学者です。",
+        "fact": "現代心理学と文学・芸術全般に大きな影響を与えました。"
+      },
+      "zh": {
+        "prompt": "西格蒙德·弗洛伊德",
+        "hint": "研究无意识与梦的解析、创立精神分析学的医学家。",
+        "fact": "对现代心理学与文学、艺术整体产生了巨大影响。"
+      },
+      "es": {
+        "prompt": "Sigmund Freud",
+        "hint": "Es el médico que creó el psicoanálisis estudiando el inconsciente y la interpretación de los sueños.",
+        "fact": "Influyó enormemente en la psicología moderna y en la literatura y el arte."
+      },
+      "fr": {
+        "prompt": "Sigmund Freud",
+        "hint": "C'est le médecin qui a fondé la psychanalyse en étudiant l'inconscient et l'interprétation des rêves.",
+        "fact": "Il a profondément influencé la psychologie moderne, ainsi que la littérature et l'art."
+      }
+    }
+  },
+  {
+    "id": "ppl_rus_2",
+    "category": "people",
+    "emoji": "📚",
+    "prompt": "레프 톨스토이",
+    "promptEn": "Leo Tolstoy",
+    "countryId": "RUS",
+    "lat": 59.6423,
+    "lng": 94.1291,
+    "continent": "유럽/아시아",
+    "hint": "'전쟁과 평화'와 '안나 카레니나'를 쓴 세계 문학의 거봉이에요.",
+    "fact": "그의 비폭력 사상은 간디와 마틴 루터 킹에게도 깊은 영감을 주었습니다.",
+    "imageAsset": "assets/images/people/ppl_rus_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A towering figure of world literature who wrote 'War and Peace' and 'Anna Karenina'.",
+        "fact": "His ideas of nonviolence deeply inspired Gandhi and Martin Luther King Jr. as well."
+      },
+      "ja": {
+        "prompt": "レフ・トルストイ",
+        "hint": "『戦争と平和』と『アンナ・カレーニナ』を書いた世界文学の巨峰です。",
+        "fact": "彼の非暴力思想はガンジーやマーティン・ルーサー・キングにも深い感銘を与えました。"
+      },
+      "zh": {
+        "prompt": "列夫·托尔斯泰",
+        "hint": "写了《战争与和平》和《安娜·卡列尼娜》的世界文学巨匠。",
+        "fact": "他的非暴力思想也深深启发了甘地和马丁·路德·金。"
+      },
+      "es": {
+        "prompt": "León Tolstói",
+        "hint": "Es un coloso de la literatura mundial, autor de 'Guerra y paz' y 'Ana Karenina'.",
+        "fact": "Su pensamiento no violento inspiró profundamente a Gandhi y a Martin Luther King."
+      },
+      "fr": {
+        "prompt": "Léon Tolstoï",
+        "hint": "C'est un géant de la littérature mondiale, auteur de « Guerre et Paix » et d'« Anna Karénine ».",
+        "fact": "Sa pensée non violente a aussi profondément inspiré Gandhi et Martin Luther King."
+      }
+    }
+  },
+  {
+    "id": "ppl_rus_3",
+    "category": "people",
+    "emoji": "🧪",
+    "prompt": "드미트리 멘델레예프",
+    "promptEn": "Dmitri Mendeleev",
+    "countryId": "RUS",
+    "lat": 59.6423,
+    "lng": 94.1291,
+    "continent": "유럽/아시아",
+    "hint": "원소 주기율표를 만들어 아직 발견되지 않은 원소까지 예측했어요.",
+    "fact": "원자번호 101번 '멘델레븀(Md)'은 그의 이름을 기려 지어졌습니다.",
+    "imageAsset": "assets/images/people/ppl_rus_3.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "He created the periodic table of elements, even predicting elements not yet discovered.",
+        "fact": "Element 101, 'Mendelevium' (Md), was named in his honor."
+      },
+      "ja": {
+        "prompt": "ドミトリ・メンデレーエフ",
+        "hint": "元素の周期表を作り、まだ発見されていない元素まで予測しました。",
+        "fact": "原子番号101番の元素「メンデレビウム（Md）」は彼の名前にちなんで名づけられました。"
+      },
+      "zh": {
+        "prompt": "德米特里·门捷列夫",
+        "hint": "制定元素周期表，甚至预测了尚未发现的元素。",
+        "fact": "101号元素“钔”以他的名字命名。"
+      },
+      "es": {
+        "prompt": "Dmitri Mendeléyev",
+        "hint": "Creó la tabla periódica de los elementos y predijo elementos aún no descubiertos.",
+        "fact": "El elemento 101, el mendelevio (Md), lleva su nombre en su honor."
+      },
+      "fr": {
+        "prompt": "Dmitri Mendeleïev",
+        "hint": "Il a créé le tableau périodique des éléments et prédit même des éléments non encore découverts.",
+        "fact": "L'élément 101, le mendélévium (Md), porte son nom."
+      }
+    }
+  },
+  {
+    "id": "ppl_pol_2",
+    "category": "people",
+    "emoji": "🎹",
+    "prompt": "프레데리크 쇼팽",
+    "promptEn": "Frédéric Chopin",
+    "countryId": "POL",
+    "lat": 51.4036,
+    "lng": 19.1075,
+    "continent": "유럽",
+    "hint": "섬세하고 서정적인 피아노 곡으로 '피아노의 시인'이라 불려요.",
+    "fact": "바르샤바에서는 5년마다 세계 최고 권위의 쇼팽 피아노 콩쿠르가 열립니다.",
+    "imageAsset": "assets/images/people/ppl_pol_2.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "Known as the 'poet of the piano' for his delicate, lyrical piano works.",
+        "fact": "Every five years, the world's most prestigious Chopin Piano Competition is held in Warsaw."
+      },
+      "ja": {
+        "prompt": "フレデリック・ショパン",
+        "hint": "繊細で叙情的なピアノ曲で「ピアノの詩人」と呼ばれています。",
+        "fact": "ワルシャワでは5年ごとに世界最高権威のショパン国際ピアノコンクールが開かれます。"
+      },
+      "zh": {
+        "prompt": "弗雷德里克·肖邦",
+        "hint": "以细腻抒情的钢琴曲被称为“钢琴诗人”。",
+        "fact": "华沙每五年举办一次世界最权威的肖邦钢琴比赛。"
+      },
+      "es": {
+        "prompt": "Frédéric Chopin",
+        "hint": "Es llamado el 'poeta del piano' por sus piezas delicadas y líricas.",
+        "fact": "En Varsovia se celebra cada 5 años el prestigioso Concurso Internacional de Piano Chopin."
+      },
+      "fr": {
+        "prompt": "Frédéric Chopin",
+        "hint": "On l'appelle le « poète du piano » pour ses œuvres délicates et lyriques.",
+        "fact": "À Varsovie, le prestigieux concours de piano Chopin a lieu tous les cinq ans."
+      }
+    }
+  },
+  {
+    "id": "ppl_pol_3",
+    "category": "people",
+    "emoji": "☀️",
+    "prompt": "니콜라우스 코페르니쿠스",
+    "promptEn": "Nicolaus Copernicus",
+    "countryId": "POL",
+    "lat": 51.4036,
+    "lng": 19.1075,
+    "continent": "유럽",
+    "hint": "지구가 태양 주위를 돈다는 지동설을 발표해 우주관을 뒤바꿨어요.",
+    "fact": "'코페르니쿠스적 전환'이라는 말의 주인공입니다.",
+    "imageAsset": "assets/images/people/ppl_pol_3.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "He announced the heliocentric theory that the Earth revolves around the Sun, changing our view of the universe.",
+        "fact": "He is the namesake of the phrase 'Copernican Revolution'."
+      },
+      "ja": {
+        "prompt": "ニコラウス・コペルニクス",
+        "hint": "地球が太陽の周りを回るという地動説を発表し、宇宙観を一変させました。",
+        "fact": "「コペルニクス的転回」という言葉の主人公です。"
+      },
+      "zh": {
+        "prompt": "尼古拉·哥白尼",
+        "hint": "发表地球围绕太阳运转的日心说，颠覆宇宙观。",
+        "fact": "是“哥白尼式转变”一词的主人公。"
+      },
+      "es": {
+        "prompt": "Nicolás Copérnico",
+        "hint": "Presentó el heliocentrismo, que la Tierra gira alrededor del Sol, y cambió la visión del universo.",
+        "fact": "Es el protagonista de la expresión 'giro copernicano'."
+      },
+      "fr": {
+        "prompt": "Nicolas Copernic",
+        "hint": "Il a annoncé l'héliocentrisme, la Terre tourne autour du Soleil, bouleversant la vision du cosmos.",
+        "fact": "Il est à l'origine de l'expression « révolution copernicienne »."
+      }
+    }
+  },
+  {
+    "id": "ppl_ind_2",
+    "category": "people",
+    "emoji": "✍️",
+    "prompt": "라빈드라나트 타고르",
+    "promptEn": "Rabindranath Tagore",
+    "countryId": "IND",
+    "lat": 24.9132,
+    "lng": 82.6937,
+    "continent": "아시아",
+    "hint": "아시아 최초로 노벨 문학상을 받은 시인이자 사상가예요.",
+    "fact": "한국을 '동방의 등불'이라 노래한 시로도 친숙합니다.",
+    "imageAsset": "assets/images/people/ppl_ind_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "The first Asian Nobel laureate in Literature, a poet and thinker.",
+        "fact": "He is also familiar for a poem praising Korea as the 'Lamp of the East'."
+      },
+      "ja": {
+        "prompt": "ラビンドラナート・タゴール",
+        "hint": "アジアで初めてノーベル文学賞を受賞した詩人であり思想家です。",
+        "fact": "韓国を「東方の灯」と歌った詩でも親しまれています。"
+      },
+      "zh": {
+        "prompt": "罗宾德拉纳特·泰戈尔",
+        "hint": "亚洲首位诺贝尔文学奖得主、诗人兼思想家。",
+        "fact": "也因把韩国歌颂为“东方之灯”的诗而为人熟知。"
+      },
+      "es": {
+        "prompt": "Rabindranath Tagore",
+        "hint": "Es el primer poeta asiático en ganar el Nobel de Literatura, además de pensador.",
+        "fact": "También es conocido por su poema que llama a Corea 'la lámpara de Oriente'."
+      },
+      "fr": {
+        "prompt": "Rabindranath Tagore",
+        "hint": "C'est le premier poète asiatique lauréat du prix Nobel de littérature, un poète et penseur.",
+        "fact": "Il est aussi connu pour son poème qui appelle la Corée la « lampe de l'Orient »."
+      }
+    }
+  },
+  {
+    "id": "ppl_chn_2",
+    "category": "people",
+    "emoji": "🚀",
+    "prompt": "채륜 (종이 발명)",
+    "promptEn": "Cai Lun",
+    "countryId": "CHN",
+    "lat": 36.2153,
+    "lng": 106.1484,
+    "continent": "아시아",
+    "hint": "나무껍질과 삼베 등으로 실용적인 종이 제조법을 완성했어요.",
+    "fact": "종이의 발명은 인류 기록 문화를 획기적으로 발전시켰습니다.",
+    "imageAsset": "assets/images/people/ppl_chn_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "He perfected a practical method of making paper from tree bark, hemp, and other materials.",
+        "fact": "The invention of paper dramatically advanced the culture of human record-keeping."
+      },
+      "ja": {
+        "prompt": "蔡倫（紙の発明）",
+        "hint": "木の皮や麻などを使って実用的な紙の製造法を完成させました。",
+        "fact": "紙の発明は人類の記録文化を画期的に発展させました。"
+      },
+      "zh": {
+        "prompt": "蔡伦（造纸发明）",
+        "hint": "用树皮和麻布等完成了实用的造纸方法。",
+        "fact": "纸的发明极大地推进了人类记录文化。"
+      },
+      "es": {
+        "prompt": "Cai Lun",
+        "hint": "Perfeccionó un método práctico para fabricar papel con corteza de árbol y cáñamo.",
+        "fact": "La invención del papel hizo avanzar de forma decisiva la cultura escrita de la humanidad."
+      },
+      "fr": {
+        "prompt": "Cai Lun",
+        "hint": "Il a mis au point une méthode pratique de fabrication du papier, à partir d'écorce et de chanvre.",
+        "fact": "L'invention du papier a révolutionné la culture de l'écrit dans l'humanité."
+      }
+    }
+  },
+  {
+    "id": "ppl_jpn_2",
+    "category": "people",
+    "emoji": "🎨",
+    "prompt": "가쓰시카 호쿠사이",
+    "promptEn": "Katsushika Hokusai",
+    "countryId": "JPN",
+    "lat": 36.7208,
+    "lng": 137.8266,
+    "continent": "아시아",
+    "hint": "거대한 파도 너머 후지산을 그린 '가나가와 해변의 높은 파도 아래'의 화가예요.",
+    "fact": "고흐와 모네 등 유럽 인상파 화가들에게도 엄청난 영향을 주었습니다.",
+    "imageAsset": "assets/images/people/ppl_jpn_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "The painter of 'The Great Wave off Kanagawa', showing Mount Fuji beyond a giant wave.",
+        "fact": "He also had an enormous influence on European Impressionist painters such as Van Gogh and Monet."
+      },
+      "ja": {
+        "prompt": "葛飾北斎",
+        "hint": "大きな波の向こうに富士山を描いた『神奈川沖浪裏』の画家です。",
+        "fact": "ゴッホやモネなどヨーロッパの印象派の画家たちにも大きな影響を与えました。"
+      },
+      "zh": {
+        "prompt": "葛饰北斋",
+        "hint": "画了巨浪之后富士山的《神奈川冲浪里》的画家。",
+        "fact": "对梵高、莫奈等欧洲印象派画家也产生了巨大影响。"
+      },
+      "es": {
+        "prompt": "Katsushika Hokusai",
+        "hint": "Es el pintor de 'La gran ola de Kanagawa', con el monte Fuji tras una ola gigante.",
+        "fact": "También influyó enormemente en los impresionistas europeos como Van Gogh y Monet."
+      },
+      "fr": {
+        "prompt": "Katsushika Hokusai",
+        "hint": "C'est le peintre de « La Grande Vague de Kanagawa », au-dessus de laquelle se dresse le mont Fuji.",
+        "fact": "Il a aussi énormément influencé les impressionnistes européens, comme Van Gogh et Monet."
+      }
+    }
+  },
+  {
+    "id": "ppl_bra_2",
+    "category": "people",
+    "emoji": "🏎️",
+    "prompt": "아일톤 세나",
+    "promptEn": "Ayrton Senna",
+    "countryId": "BRA",
+    "lat": -10.397,
+    "lng": -56.309,
+    "continent": "남아메리카",
+    "hint": "빗속 레이스의 천재로 불리며 F1 월드 챔피언 3회를 달성한 전설이에요.",
+    "fact": "고국의 어린이 교육 재단을 세워 지금까지도 큰 사랑을 받습니다.",
+    "imageAsset": "assets/images/people/ppl_bra_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A legend known as a genius in rainy races, with three Formula 1 World Championships.",
+        "fact": "He founded a children's education foundation in his homeland, which is still beloved today."
+      },
+      "ja": {
+        "prompt": "アイルトン・セナ",
+        "hint": "雨のレースの天才と呼ばれ、F1ワールドチャンピオンを3回達成した伝説です。",
+        "fact": "母国の子どもの教育財団を設立し、今も大きな愛を受けています。"
+      },
+      "zh": {
+        "prompt": "埃尔顿·塞纳",
+        "hint": "被称为雨中比赛天才、三次夺得F1世界冠军的传奇。",
+        "fact": "为祖国儿童创立教育基金会，至今深受爱戴。"
+      },
+      "es": {
+        "prompt": "Ayrton Senna",
+        "hint": "Es una leyenda de la F1, genio de las carreras bajo la lluvia, con 3 campeonatos mundiales.",
+        "fact": "Fundó una fundación educativa para los niños de su país y sigue siendo muy querido."
+      },
+      "fr": {
+        "prompt": "Ayrton Senna",
+        "hint": "Surnommé le génie des courses sous la pluie, il a remporté trois titres de champion du monde de F1.",
+        "fact": "Il a fondé une fondation pour l'éducation des enfants de son pays, toujours très aimée aujourd'hui."
+      }
+    }
+  },
+  {
+    "id": "ppl_arg_2",
+    "category": "people",
+    "emoji": "⚽",
+    "prompt": "디에고 마라도나",
+    "promptEn": "Diego Maradona",
+    "countryId": "ARG",
+    "lat": -36.2463,
+    "lng": -65.3933,
+    "continent": "남아메리카",
+    "hint": "1986년 월드컵 우승을 이끌며 '축구의 신'으로 추앙받는 전설이에요.",
+    "fact": "환상적인 60m 드리블 골은 '세기의 골'로 선정되었습니다.",
+    "imageAsset": "assets/images/people/ppl_arg_2.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A legend revered as the 'God of Football' after leading his team to victory in the 1986 World Cup.",
+        "fact": "His spectacular 60-meter dribble goal was chosen as the 'Goal of the Century'."
+      },
+      "ja": {
+        "prompt": "ディエゴ・マラドーナ",
+        "hint": "1986年のワールドカップ優勝を率い、「サッカーの神」と崇められる伝説です。",
+        "fact": "幻の60mドリブルゴールは「世紀のゴール」に選ばれました。"
+      },
+      "zh": {
+        "prompt": "迭戈·马拉多纳",
+        "hint": "率领球队夺得1986年世界杯冠军、被尊为“足球之神”的传奇。",
+        "fact": "梦幻般的60米带球破门被评为“世纪进球”。"
+      },
+      "es": {
+        "prompt": "Diego Maradona",
+        "hint": "Es la leyenda venerada como el 'dios del fútbol' que lideró la victoria en el Mundial de 1986.",
+        "fact": "Su fantástico gol tras un regate de 60 m fue elegido el 'gol del siglo'."
+      },
+      "fr": {
+        "prompt": "Diego Maradona",
+        "hint": "Il a mené son pays à la victoire en Coupe du monde 1986 et est vénéré comme le « dieu du football ».",
+        "fact": "Son but fantastique, un dribble de 60 m, a été élu « but du siècle »."
+      }
+    }
+  },
+  {
+    "id": "ppl_mex_2",
+    "category": "people",
+    "emoji": "🎨",
+    "prompt": "디에고 리베라",
+    "promptEn": "Diego Rivera",
+    "countryId": "MEX",
+    "lat": 24.0426,
+    "lng": -102.9225,
+    "continent": "북아메리카",
+    "hint": "국가의 역사와 민중의 삶을 거대한 공공 벽화로 그린 벽화 운동의 거장이에요.",
+    "fact": "멕시코시티 국립궁전의 초대형 벽화가 대표작입니다.",
+    "imageAsset": "assets/images/people/ppl_mex_2.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A master of the mural movement who painted the history of the nation and the lives of its people in huge public murals.",
+        "fact": "His giant mural in the National Palace in Mexico City is his signature work."
+      },
+      "ja": {
+        "prompt": "ディエゴ・リベラ",
+        "hint": "国家の歴史と民衆の生活を巨大な公共壁画に描いた壁画運動の巨匠です。",
+        "fact": "メキシコシティの国立宮殿の超大型壁画が代表作です。"
+      },
+      "zh": {
+        "prompt": "迭戈·里维拉",
+        "hint": "用巨幅公共壁画描绘国家历史与人民生活的壁画运动大师。",
+        "fact": "墨西哥城国家宫殿的超大型壁画是代表作。"
+      },
+      "es": {
+        "prompt": "Diego Rivera",
+        "hint": "Es un maestro del muralismo que pintó la historia y la vida del pueblo en enormes murales públicos.",
+        "fact": "Su obra representativa es el mural gigante del Palacio Nacional de Ciudad de México."
+      },
+      "fr": {
+        "prompt": "Diego Rivera",
+        "hint": "C'est un géant du muralisme, qui a peint l'histoire de la nation et la vie du peuple en immenses fresques publiques.",
+        "fact": "Sa fresque monumentale du Palais national de Mexico est son œuvre emblématique."
+      }
+    }
+  },
+  {
+    "id": "ppl_can_2",
+    "category": "people",
+    "emoji": "💉",
+    "prompt": "프레더릭 밴팅 (인슐린 발견)",
+    "promptEn": "Frederick Banting",
+    "countryId": "CAN",
+    "lat": 60.3131,
+    "lng": -94.4703,
+    "continent": "북아메리카",
+    "hint": "당뇨병 치료제 인슐린을 발견해 노벨 생리의학상을 받았어요.",
+    "fact": "모든 환자가 치료받도록 특허권을 단 1달러에 대학에 양도했습니다.",
+    "imageAsset": "assets/images/people/ppl_can_2.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "He discovered insulin, the treatment for diabetes, and won the Nobel Prize in Physiology or Medicine.",
+        "fact": "He transferred the patent rights to a university for just one dollar so that every patient could be treated."
+      },
+      "ja": {
+        "prompt": "フレデリック・バンティング（インスリン発見）",
+        "hint": "糖尿病治療薬インスリンを発見し、ノーベル生理学・医学賞を受賞しました。",
+        "fact": "すべての患者が治療を受けられるよう、特許権をわずか1ドルで大学に譲渡しました。"
+      },
+      "zh": {
+        "prompt": "弗雷德里克·班廷（发现胰岛素）",
+        "hint": "发现糖尿病治疗药物胰岛素，获得诺贝尔生理学或医学奖。",
+        "fact": "为让所有患者都能得到治疗，仅以1美元把专利权转让给大学。"
+      },
+      "es": {
+        "prompt": "Frederick Banting",
+        "hint": "Descubrió la insulina, el tratamiento de la diabetes, y ganó el Nobel de Medicina.",
+        "fact": "Para que todos los pacientes pudieran recibir el tratamiento, cedió la patente a la universidad por solo 1 dólar."
+      },
+      "fr": {
+        "prompt": "Frederick Banting",
+        "hint": "Il a découvert l'insuline, traitement du diabète, et reçu le prix Nobel de physiologie ou médecine.",
+        "fact": "Pour que tous les patients puissent être soignés, il a cédé son brevet à l'université pour 1 dollar seulement."
+      }
+    }
+  },
+  {
+    "id": "ppl_aus_2",
+    "category": "people",
+    "emoji": "🎭",
+    "prompt": "휴 잭맨",
+    "promptEn": "Hugh Jackman",
+    "countryId": "AUS",
+    "lat": -23.2308,
+    "lng": 134.161,
+    "continent": "오세아니아",
+    "hint": "울버린과 위대한 쇼맨으로 사랑받는 세계적인 배우이자 뮤지컬 스타예요.",
+    "fact": "토니상·에미상·그래미상을 모두 수상한 다재다능한 아티스트입니다.",
+    "imageAsset": "assets/images/people/ppl_aus_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A world-famous actor and musical star loved as Wolverine and in The Greatest Showman.",
+        "fact": "A versatile artist who has won a Tony Award, an Emmy Award, and a Grammy Award."
+      },
+      "ja": {
+        "prompt": "ヒュー・ジャックマン",
+        "hint": "ウルヴァリンや『グレイテスト・ショーマン』で愛される世界的な俳優でありミュージカルスターです。",
+        "fact": "トニー賞・エミー賞・グラミー賞をすべて受賞した多才なアーティストです。"
+      },
+      "zh": {
+        "prompt": "休·杰克曼",
+        "hint": "以金刚狼和《马戏之王》受到喜爱的世界级演员兼音乐剧明星。",
+        "fact": "是同时获得托尼奖、艾美奖、格莱美奖的多才多艺艺术家。"
+      },
+      "es": {
+        "prompt": "Hugh Jackman",
+        "hint": "Es un actor mundialmente querido como Lobezno y en 'El gran showman', además de estrella de musicales.",
+        "fact": "Es un artista polifacético que ha ganado el Tony, el Emmy y el Grammy."
+      },
+      "fr": {
+        "prompt": "Hugh Jackman",
+        "hint": "C'est un acteur et une star de comédie musicale de renommée mondiale, aimé pour Wolverine et The Greatest Showman.",
+        "fact": "C'est un artiste polyvalent, lauréat des Tony Awards, des Emmy Awards et des Grammy Awards."
+      }
+    }
+  },
+  {
+    "id": "ppl_nzl_2",
+    "category": "people",
+    "emoji": "⚛️",
+    "prompt": "어니스트 러더퍼드",
+    "promptEn": "Ernest Rutherford",
+    "countryId": "NZL",
+    "lat": -43.6514,
+    "lng": 170.7786,
+    "continent": "오세아니아",
+    "hint": "원자핵을 발견해 '핵물리학의 아버지'로 불리는 노벨 화학상 수상자예요.",
+    "fact": "뉴질랜드 100달러 지폐의 주인공이기도 합니다.",
+    "imageAsset": "assets/images/people/ppl_nzl_2.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A Nobel laureate in Chemistry known as the 'father of nuclear physics' for discovering the atomic nucleus.",
+        "fact": "He is also the figure on New Zealand's 100-dollar note."
+      },
+      "ja": {
+        "prompt": "アーネスト・ラザフォード",
+        "hint": "原子核を発見し、「核物理学の父」と呼ばれるノーベル化学賞受賞者です。",
+        "fact": "ニュージーランドの100ドル紙幣の主人公でもあります。"
+      },
+      "zh": {
+        "prompt": "欧内斯特·卢瑟福",
+        "hint": "发现原子核、被称为“核物理学之父”的诺贝尔化学奖得主。",
+        "fact": "也是新西兰100元纸币的主人公。"
+      },
+      "es": {
+        "prompt": "Ernest Rutherford",
+        "hint": "Descubrió el núcleo atómico y es llamado el 'padre de la física nuclear', además de ganador del Nobel de Química.",
+        "fact": "También es el protagonista del billete de 100 dólares de Nueva Zelanda."
+      },
+      "fr": {
+        "prompt": "Ernest Rutherford",
+        "hint": "Il a découvert le noyau atomique et est appelé le « père de la physique nucléaire », lauréat du prix Nobel de chimie.",
+        "fact": "Il figure aussi sur le billet néo-zélandais de 100 dollars."
+      }
+    }
+  },
+  {
+    "id": "ppl_swe_2",
+    "category": "people",
+    "emoji": "👧",
+    "prompt": "아스트리드 린드그렌",
+    "promptEn": "Astrid Lindgren",
+    "countryId": "SWE",
+    "lat": 62.5455,
+    "lng": 17.4724,
+    "continent": "유럽",
+    "hint": "'말괄량이 삐삐'를 써 전 세계 어린이들에게 자유와 용기를 선물했어요.",
+    "fact": "스웨덴에서는 매년 그녀의 이름으로 세계 최대 아동문학상을 수여합니다.",
+    "imageAsset": "assets/images/people/ppl_swe_2.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "She wrote 'Pippi Longstocking', giving children around the world freedom and courage.",
+        "fact": "Every year in Sweden, the world's largest children's literature prize is awarded in her name."
+      },
+      "ja": {
+        "prompt": "アストリッド・リンドグレーン",
+        "hint": "『長くつ下のピッピ』を書き、世界中の子どもたちに自由と勇気を贈りました。",
+        "fact": "スウェーデンでは毎年、彼女の名前を冠した世界最大の児童文学賞が授与されています。"
+      },
+      "zh": {
+        "prompt": "阿斯特丽德·林格伦",
+        "hint": "写了《长袜子皮皮》，给全世界孩子带来自由与勇气。",
+        "fact": "瑞典每年以她的名字颁发世界最大儿童文学奖。"
+      },
+      "es": {
+        "prompt": "Astrid Lindgren",
+        "hint": "Escribió 'Pippi Calzaslargas' y regaló libertad y valentía a los niños de todo el mundo.",
+        "fact": "En Suecia se entrega cada año en su nombre el mayor premio mundial de literatura infantil."
+      },
+      "fr": {
+        "prompt": "Astrid Lindgren",
+        "hint": "Elle a écrit « Fifi Brindacier » et offert liberté et courage aux enfants du monde entier.",
+        "fact": "En Suède, le plus grand prix de littérature pour enfants au monde est décerné chaque année en son nom."
+      }
+    }
+  },
+  {
+    "id": "ppl_nor_2",
+    "category": "people",
+    "emoji": "🎨",
+    "prompt": "에드바르 뭉크",
+    "promptEn": "Edvard Munch",
+    "countryId": "NOR",
+    "lat": 65.2495,
+    "lng": 15.107,
+    "continent": "유럽",
+    "hint": "불안과 감정을 강렬한 붓터치로 담은 명화 '절규'를 그렸어요.",
+    "fact": "오슬로에는 그의 작품을 전문으로 전시하는 뭉크 미술관이 있습니다.",
+    "imageAsset": "assets/images/people/ppl_nor_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "He captured anxiety and emotion in bold brushstrokes in his masterpiece 'The Scream'.",
+        "fact": "Oslo has the Munch Museum, dedicated to exhibiting his works."
+      },
+      "ja": {
+        "prompt": "エドヴァルド・ムンク",
+        "hint": "不安や感情を力強い筆致で描いた名画『叫び』を描きました。",
+        "fact": "オスロには彼の作品を専門に展示するムンク美術館があります。"
+      },
+      "zh": {
+        "prompt": "爱德华·蒙克",
+        "hint": "用强烈的笔触表现不安与情感，画了名画《呐喊》。",
+        "fact": "奥斯陆有专门展出他作品的蒙克美术馆。"
+      },
+      "es": {
+        "prompt": "Edvard Munch",
+        "hint": "Pintó 'El grito', obra célebre que plasma la ansiedad y la emoción con pinceladas intensas.",
+        "fact": "En Oslo hay un museo dedicado a su obra, el Museo Munch."
+      },
+      "fr": {
+        "prompt": "Edvard Munch",
+        "hint": "Il a peint « Le Cri », œuvre célèbre qui exprime l'angoisse et les émotions par des coups de pinceau intenses.",
+        "fact": "À Oslo, le musée Munch est consacré à ses œuvres."
+      }
+    }
+  },
+  {
+    "id": "ppl_dnk_2",
+    "category": "people",
+    "emoji": "⚛️",
+    "prompt": "닐스 보어",
+    "promptEn": "Niels Bohr",
+    "countryId": "DNK",
+    "lat": 56.2012,
+    "lng": 9.4784,
+    "continent": "유럽",
+    "hint": "원자 구조와 양자역학의 기틀을 세워 노벨 물리학상을 받았어요.",
+    "fact": "코펜하겐 학파를 이끌며 20세기 물리학의 황금기를 열었습니다.",
+    "imageAsset": "assets/images/people/ppl_dnk_2.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "He laid the foundations of atomic structure and quantum mechanics and won the Nobel Prize in Physics.",
+        "fact": "He led the Copenhagen school and opened the golden age of 20th-century physics."
+      },
+      "ja": {
+        "prompt": "ニールス・ボーア",
+        "hint": "原子構造と量子力学の基礎を築き、ノーベル物理学賞を受賞しました。",
+        "fact": "コペンハーゲン学派を率い、20世紀物理学の黄金時代を切り開きました。"
+      },
+      "zh": {
+        "prompt": "尼尔斯·玻尔",
+        "hint": "奠定原子结构与量子力学基础，获得诺贝尔物理学奖。",
+        "fact": "领导哥本哈根学派，开启20世纪物理学的黄金时代。"
+      },
+      "es": {
+        "prompt": "Niels Bohr",
+        "hint": "Sentó las bases de la estructura atómica y la mecánica cuántica y ganó el Nobel de Física.",
+        "fact": "Lideró la escuela de Copenhague y abrió la época dorada de la física del siglo XX."
+      },
+      "fr": {
+        "prompt": "Niels Bohr",
+        "hint": "Il a posé les bases de la structure atomique et de la mécanique quantique, et reçu le prix Nobel de physique.",
+        "fact": "Il a dirigé l'école de Copenhague et ouvert l'âge d'or de la physique du XXe siècle."
+      }
+    }
+  },
+  {
+    "id": "ppl_fin_2",
+    "category": "people",
+    "emoji": "🎼",
+    "prompt": "장 시벨리우스",
+    "promptEn": "Jean Sibelius",
+    "countryId": "FIN",
+    "lat": 64.8286,
+    "lng": 25.3526,
+    "continent": "유럽",
+    "hint": "교향시 '핀란디아'로 조국의 독립 정신을 노래한 국민 작곡가예요.",
+    "fact": "헬싱키의 시벨리우스 공원에는 거대한 파이프 오르간 기념비가 서 있습니다.",
+    "imageAsset": "assets/images/people/ppl_fin_2.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A national composer who sang of his homeland's spirit of independence in the symphonic poem 'Finlandia'.",
+        "fact": "A huge pipe organ monument stands in Sibelius Park in Helsinki."
+      },
+      "ja": {
+        "prompt": "ジャン・シベリウス",
+        "hint": "交響詩『フィンランディア』で祖国の独立の精神を歌った国民的作曲家です。",
+        "fact": "ヘルシンキのシベリウス公園には巨大なパイプオルガンの記念碑が立っています。"
+      },
+      "zh": {
+        "prompt": "让·西贝柳斯",
+        "hint": "以交响诗《芬兰颂》歌颂祖国独立精神的国民作曲家。",
+        "fact": "赫尔辛基的西贝柳斯公园立着巨大的管风琴纪念碑。"
+      },
+      "es": {
+        "prompt": "Jean Sibelius",
+        "hint": "Es el compositor nacional que cantó el espíritu de independencia de su patria con el poema sinfónico 'Finlandia'.",
+        "fact": "En el parque Sibelius de Helsinki hay un monumento gigante en forma de órgano de tubos."
+      },
+      "fr": {
+        "prompt": "Jean Sibelius",
+        "hint": "C'est le compositeur national qui a chanté l'esprit d'indépendance de sa patrie avec le poème symphonique « Finlandia ».",
+        "fact": "Dans le parc Sibelius d'Helsinki se dresse un immense monument en forme d'orgue."
+      }
+    }
+  },
+  {
+    "id": "ppl_che_2",
+    "category": "people",
+    "emoji": "🏥",
+    "prompt": "앙리 뒤낭 (적십자 창설)",
+    "promptEn": "Henry Dunant",
+    "countryId": "CHE",
+    "lat": 46.7318,
+    "lng": 8.3082,
+    "continent": "유럽",
+    "hint": "전쟁 부상자를 국적 없이 돕는 국제 적십자사를 창설해 첫 노벨 평화상을 받았어요.",
+    "fact": "적십자 마크는 스위스 국기의 색을 반전시켜 만들었습니다.",
+    "imageAsset": "assets/images/people/ppl_che_2.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "He founded the International Red Cross to help the wounded in war regardless of nationality, and received the first Nobel Peace Prize.",
+        "fact": "The Red Cross emblem was created by reversing the colors of the Swiss flag."
+      },
+      "ja": {
+        "prompt": "アンリ・デュナン（赤十字創設）",
+        "hint": "戦傷者を国籍を問わず助ける国際赤十字社を創設し、初のノーベル平和賞を受賞しました。",
+        "fact": "赤十字のマークはスイス国旗の色を反転させて作られました。"
+      },
+      "zh": {
+        "prompt": "亨利·杜南（创立红十字会）",
+        "hint": "创立不分国籍救助战争伤员的国际红十字会，获得首届诺贝尔和平奖。",
+        "fact": "红十字标志是将瑞士国旗颜色反转而成的。"
+      },
+      "es": {
+        "prompt": "Henry Dunant",
+        "hint": "Fundó la Cruz Roja Internacional para ayudar a los heridos de guerra sin distinción de nacionalidad y recibió el primer Nobel de la Paz.",
+        "fact": "La marca de la Cruz Roja se creó invirtiendo los colores de la bandera suiza."
+      },
+      "fr": {
+        "prompt": "Henry Dunant",
+        "hint": "Il a fondé la Croix-Rouge internationale, qui aide les blessés de guerre sans distinction de nationalité, et reçu le premier prix Nobel de la paix.",
+        "fact": "Le symbole de la Croix-Rouge a été créé en inversant les couleurs du drapeau suisse."
+      }
+    }
+  },
+  {
+    "id": "ppl_grc_2",
+    "category": "people",
+    "emoji": "📐",
+    "prompt": "아르키메데스 & 피타고라스",
+    "promptEn": "Archimedes & Pythagoras",
+    "countryId": "GRC",
+    "lat": 39.4318,
+    "lng": 22.9946,
+    "continent": "유럽",
+    "hint": "'유레카!' 부력의 원리와 직각삼각형 정리를 발견한 고대 수학 천재들이에요.",
+    "fact": "현대 수학과 공학의 기초가 된 수많은 원리를 남겼습니다.",
+    "imageAsset": "assets/images/people/ppl_grc_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "Ancient mathematical geniuses who discovered the principle of buoyancy ('Eureka!') and the Pythagorean theorem.",
+        "fact": "He left behind countless principles that became the foundations of modern mathematics and engineering."
+      },
+      "ja": {
+        "prompt": "アルキメデス＆ピタゴラス",
+        "hint": "「ユーレカ！」浮力の原理と直角三角形の定理を発見した古代の数学の天才たちです。",
+        "fact": "現代の数学と工学の基礎となった数多くの原理を残しました。"
+      },
+      "zh": {
+        "prompt": "阿基米德与毕达哥拉斯",
+        "hint": "发现“尤里卡！”浮力原理和直角三角形定理的古代数学天才。",
+        "fact": "留下了成为现代数学与工程基础的众多原理。"
+      },
+      "es": {
+        "prompt": "Arquímedes y Pitágoras",
+        "hint": "Son los genios matemáticos antiguos que descubrieron el principio de flotación con el '¡Eureka!' y el teorema del triángulo rectángulo.",
+        "fact": "Dejaron numerosos principios que son la base de las matemáticas y la ingeniería modernas."
+      },
+      "fr": {
+        "prompt": "Archimède et Pythagore",
+        "hint": "Ce sont les génies mathématiques de l'Antiquité, auteurs du « Eurêka ! », du principe de flottabilité et du théorème du triangle rectangle.",
+        "fact": "Ils ont laissé de nombreux principes qui sont devenus les fondements des mathématiques et de l'ingénierie modernes."
+      }
+    }
+  },
+  {
+    "id": "ppl_rou_2",
+    "category": "people",
+    "emoji": "🤸",
+    "prompt": "나디아 코마네치",
+    "promptEn": "Nadia Comăneci",
+    "countryId": "ROU",
+    "lat": 45.8475,
+    "lng": 24.5412,
+    "continent": "유럽",
+    "hint": "1976년 올림픽 체조에서 사상 최초로 10점 만점을 받은 전설이에요.",
+    "fact": "당시 전광판에 10.00을 표시할 자리가 없어 1.00으로 떴던 일화가 유명합니다.",
+    "imageAsset": "assets/images/people/ppl_rou_2.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A legend who scored the first-ever perfect 10 in Olympic gymnastics in 1976.",
+        "fact": "At the time, the scoreboard had no room to display 10.00, so it famously showed 1.00 instead."
+      },
+      "ja": {
+        "prompt": "ナディア・コマネチ",
+        "hint": "1976年のオリンピック体操で史上初の10点満点を獲得した伝説です。",
+        "fact": "当時、電光掲示板に10.00を表示する桁がなく、1.00と表示された逸話が有名です。"
+      },
+      "zh": {
+        "prompt": "纳迪亚·科马内奇",
+        "hint": "1976年奥运会体操史上首位获得10分满分的传奇。",
+        "fact": "当时记分牌没有显示10.00的位置，显示为1.00的轶事很有名。"
+      },
+      "es": {
+        "prompt": "Nadia Comăneci",
+        "hint": "Es una leyenda que logró el primer 10 perfecto de la historia en gimnasia, en los Juegos Olímpicos de 1976.",
+        "fact": "Es famosa la anécdota de que el marcador mostró 1.00 porque no tenía espacio para mostrar 10.00."
+      },
+      "fr": {
+        "prompt": "Nadia Comăneci",
+        "hint": "C'est une légende qui a obtenu le premier 10 parfait de l'histoire aux Jeux olympiques de gymnastique de 1976.",
+        "fact": "Le tableau d'affichage ne pouvait pas afficher 10,00, alors il a montré 1,00 : une anecdote célèbre."
+      }
+    }
+  },
+  {
+    "id": "ppl_cze_2",
+    "category": "people",
+    "emoji": "📖",
+    "prompt": "프란츠 카프카",
+    "promptEn": "Franz Kafka",
+    "countryId": "CZE",
+    "lat": 49.8761,
+    "lng": 15.4362,
+    "continent": "유럽",
+    "hint": "어느 날 아침 벌레로 변한 이야기 '변신'을 쓴 현대 문학의 거장이에요.",
+    "fact": "프라하 구시가지에는 회전하는 거대한 카프카 두상 조각이 명물입니다.",
+    "imageAsset": "assets/images/people/ppl_cze_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A master of modern literature who wrote 'The Metamorphosis', the story of a man who wakes up one morning transformed into a bug.",
+        "fact": "A giant rotating sculpture of Kafka's head is a famous sight in Prague's Old Town."
+      },
+      "ja": {
+        "prompt": "フランツ・カフカ",
+        "hint": "ある朝虫に変身してしまう物語『変身』を書いた現代文学の巨匠です。",
+        "fact": "プラハの旧市街には回転する巨大なカフカの頭の彫刻が名物です。"
+      },
+      "zh": {
+        "prompt": "弗兰茨·卡夫卡",
+        "hint": "写了某天早晨变成虫子的故事《变形记》的现代文学大师。",
+        "fact": "布拉格老城旋转的巨大卡夫卡头像雕塑是名胜。"
+      },
+      "es": {
+        "prompt": "Franz Kafka",
+        "hint": "Es un maestro de la literatura moderna, autor de 'La metamorfosis', la historia de quien se despierta convertido en insecto.",
+        "fact": "En el casco antiguo de Praga es famosa la escultura gigante y giratoria de su cabeza."
+      },
+      "fr": {
+        "prompt": "Franz Kafka",
+        "hint": "C'est un géant de la littérature moderne, auteur de « La Métamorphose », l'histoire d'un homme transformé en insecte un matin.",
+        "fact": "Dans la vieille ville de Prague, une immense sculpture rotative de la tête de Kafka est célèbre."
+      }
+    }
+  },
+  {
+    "id": "ppl_hun_2",
+    "category": "people",
+    "emoji": "🎼",
+    "prompt": "프란츠 리스트",
+    "promptEn": "Franz Liszt",
+    "countryId": "HUN",
+    "lat": 47.2339,
+    "lng": 19.4114,
+    "continent": "유럽",
+    "hint": "화려한 기교로 유럽을 열광시킨 '피아노의 왕'이자 독주회(리사이틀)의 창시자예요.",
+    "fact": "부다페스트 국제공항이 그의 이름을 따서 명명되었습니다.",
+    "imageAsset": "assets/images/people/ppl_hun_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "The 'King of the Piano' who thrilled Europe with dazzling technique and invented the solo recital.",
+        "fact": "Budapest International Airport was named after him."
+      },
+      "ja": {
+        "prompt": "フランツ・リスト",
+        "hint": "華麗な技巧でヨーロッパを熱狂させた「ピアノの王」であり、リサイタルの創始者です。",
+        "fact": "ブダペスト国際空港が彼の名前にちなんで名づけられました。"
+      },
+      "zh": {
+        "prompt": "弗朗茨·李斯特",
+        "hint": "以华丽技巧让欧洲为之狂热的“钢琴之王”，独奏会的创始人。",
+        "fact": "布达佩斯国际机场以他的名字命名。"
+      },
+      "es": {
+        "prompt": "Franz Liszt",
+        "hint": "Es el 'rey del piano' que entusiasmó a Europa con su técnica brillante y el creador del recital en solitario.",
+        "fact": "El aeropuerto internacional de Budapest lleva su nombre."
+      },
+      "fr": {
+        "prompt": "Franz Liszt",
+        "hint": "C'est le « roi du piano », qui a enthousiasmé l'Europe par sa virtuosité, et le créateur du récital en solo.",
+        "fact": "L'aéroport international de Budapest porte son nom."
+      }
+    }
+  },
+  {
+    "id": "ppl_zaf_2",
+    "category": "people",
+    "emoji": "❤️",
+    "prompt": "크리스티안 바너드",
+    "promptEn": "Christiaan Barnard",
+    "countryId": "ZAF",
+    "lat": -28.1576,
+    "lng": 24.3143,
+    "continent": "아프리카",
+    "hint": "1967년 케이프타운에서 인류 최초로 심장 이식 수술에 성공한 외과의사예요.",
+    "fact": "현대 장기 이식 의학의 새로운 시대를 열었습니다.",
+    "imageAsset": "assets/images/people/ppl_zaf_2.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A surgeon who performed humanity's first heart transplant in Cape Town in 1967.",
+        "fact": "He opened a new era in modern organ transplant medicine."
+      },
+      "ja": {
+        "prompt": "クリスティアン・バーナード",
+        "hint": "1967年にケープタウンで人類初の心臓移植手術に成功した外科医です。",
+        "fact": "現代の臓器移植医学の新たな時代を切り開きました。"
+      },
+      "zh": {
+        "prompt": "克里斯蒂安·巴纳德",
+        "hint": "1967年在开普敦成功实施人类首例心脏移植手术的外科医生。",
+        "fact": "开启了现代器官移植医学的新时代。"
+      },
+      "es": {
+        "prompt": "Christiaan Barnard",
+        "hint": "Es el cirujano que realizó el primer trasplante de corazón de la humanidad en Ciudad del Cabo, en 1967.",
+        "fact": "Abrió una nueva era en la medicina moderna de trasplantes de órganos."
+      },
+      "fr": {
+        "prompt": "Christiaan Barnard",
+        "hint": "Il a réussi la première transplantation cardiaque de l'histoire au Cap en 1967.",
+        "fact": "Il a ouvert une nouvelle ère de la médecine des transplantations d'organes."
+      }
+    }
+  },
+  {
+    "id": "ppl_gha",
+    "category": "people",
+    "emoji": "🕊️",
+    "prompt": "코피 아난",
+    "promptEn": "Kofi Annan",
+    "countryId": "GHA",
+    "lat": 8.2913,
+    "lng": -1.0853,
+    "continent": "아프리카",
+    "hint": "사하라 이남 아프리카 최초로 유엔(UN) 사무총장을 지내고 노벨 평화상을 받았어요.",
+    "fact": "세계 평화와 빈곤 퇴치를 위해 평생 헌신한 외교관입니다.",
+    "imageAsset": "assets/images/people/ppl_gha.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "The first UN Secretary-General from sub-Saharan Africa, and a Nobel Peace Prize laureate.",
+        "fact": "A diplomat who devoted his life to world peace and the fight against poverty."
+      },
+      "ja": {
+        "prompt": "コフィ・アナン",
+        "hint": "サハラ以南のアフリカで初めて国連（UN）事務総長を務め、ノーベル平和賞を受賞しました。",
+        "fact": "世界の平和と貧困撲滅のために生涯を捧げた外交官です。"
+      },
+      "zh": {
+        "prompt": "科菲·安南",
+        "hint": "撒哈拉以南非洲首位联合国秘书长，获得诺贝尔和平奖。",
+        "fact": "是为世界和平与消除贫困终身奉献的外交官。"
+      },
+      "es": {
+        "prompt": "Kofi Annan",
+        "hint": "Fue el primer secretario general de la ONU del África subsahariana y ganó el Nobel de la Paz.",
+        "fact": "Fue un diplomático que dedicó su vida a la paz mundial y a la lucha contra la pobreza."
+      },
+      "fr": {
+        "prompt": "Kofi Annan",
+        "hint": "Il a été le premier secrétaire général de l'ONU d'Afrique subsaharienne et a reçu le prix Nobel de la paix.",
+        "fact": "C'est un diplomate qui a consacré sa vie à la paix dans le monde et à la lutte contre la pauvreté."
+      }
+    }
+  },
+  {
+    "id": "ppl_nga",
+    "category": "people",
+    "emoji": "📖",
+    "prompt": "치누아 아체베",
+    "promptEn": "Chinua Achebe",
+    "countryId": "NGA",
+    "lat": 8.6341,
+    "lng": 7.762,
+    "continent": "아프리카",
+    "hint": "'모든 것이 산산이 부서지다'로 현대 아프리카 문학의 아버지로 불려요.",
+    "fact": "아프리카의 목소리를 세계 문학에 당당히 알린 거장입니다.",
+    "imageAsset": "assets/images/people/ppl_nga.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "Called the father of modern African literature for 'Things Fall Apart'.",
+        "fact": "A great writer who proudly brought the voice of Africa to world literature."
+      },
+      "ja": {
+        "prompt": "チヌア・アチェベ",
+        "hint": "『すべてが崩れ去るとき』で現代アフリカ文学の父と呼ばれています。",
+        "fact": "アフリカの声を世界文学に堂々と伝えた巨匠です。"
+      },
+      "zh": {
+        "prompt": "奇努阿·阿切贝",
+        "hint": "凭《万物崩溃》被称为现代非洲文学之父。",
+        "fact": "把非洲的声音堂堂正正地介绍给世界文学的大师。"
+      },
+      "es": {
+        "prompt": "Chinua Achebe",
+        "hint": "Es llamado el padre de la literatura africana moderna por 'Todo se desmorona'.",
+        "fact": "Es un maestro que dio a conocer con orgullo la voz de África en la literatura mundial."
+      },
+      "fr": {
+        "prompt": "Chinua Achebe",
+        "hint": "Il est appelé le père de la littérature africaine moderne pour « Tout s'effondre ».",
+        "fact": "C'est un géant qui a fait entendre la voix de l'Afrique dans la littérature mondiale."
+      }
+    }
+  },
+  {
+    "id": "ppl_cub",
+    "category": "people",
+    "emoji": "⚾",
+    "prompt": "호세 마르티",
+    "promptEn": "José Martí",
+    "countryId": "CUB",
+    "lat": 21.6171,
+    "lng": -79.2647,
+    "continent": "북아메리카",
+    "hint": "독립 운동을 이끈 시인이자 사상가로 아바나 국제공항의 이름 주인공이에요.",
+    "fact": "관타나메라 노래 가사의 원작 시를 쓴 국민 영웅입니다.",
+    "imageAsset": "assets/images/people/ppl_cub.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "An independence leader, poet, and thinker after whom Havana International Airport is named.",
+        "fact": "A national hero who wrote the original poem for the lyrics of the song 'Guantanamera'."
+      },
+      "ja": {
+        "prompt": "ホセ・マルティ",
+        "hint": "独立運動を率いた詩人であり思想家で、ハバナ国際空港の名前の由来です。",
+        "fact": "「グアンタナメラ」の歌詞の原作詩を書いた国民的英雄です。"
+      },
+      "zh": {
+        "prompt": "何塞·马蒂",
+        "hint": "领导独立运动的诗人兼思想家，哈瓦那国际机场以他命名。",
+        "fact": "是创作《关塔那梅拉》歌词原诗的国民英雄。"
+      },
+      "es": {
+        "prompt": "José Martí",
+        "hint": "Es el poeta y pensador que lideró el movimiento independentista y da nombre al aeropuerto internacional de La Habana.",
+        "fact": "Es un héroe nacional que escribió el poema original de la canción Guantanamera."
+      },
+      "fr": {
+        "prompt": "José Martí",
+        "hint": "C'est un poète et penseur qui a mené le mouvement d'indépendance, et dont le nom a été donné à l'aéroport international de La Havane.",
+        "fact": "C'est un héros national, auteur du poème à l'origine de la chanson Guantanamera."
+      }
+    }
+  },
+  {
+    "id": "ppl_ven",
+    "category": "people",
+    "emoji": "⚔️",
+    "prompt": "시몬 볼리바르",
+    "promptEn": "Simón Bolívar",
+    "countryId": "VEN",
+    "lat": 7.1295,
+    "lng": -66.0909,
+    "continent": "남아메리카",
+    "hint": "남아메리카 여러 나라의 독립을 이끌어 '해방자(엘 리베르타도르)'로 불려요.",
+    "fact": "볼리비아의 나라 이름과 화폐 단위가 그의 이름에서 유래했습니다.",
+    "imageAsset": "assets/images/people/ppl_ven.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "He led the independence of several South American countries and is called the 'Liberator' (El Libertador).",
+        "fact": "Bolivia's country name and currency unit come from his name."
+      },
+      "ja": {
+        "prompt": "シモン・ボリバル",
+        "hint": "南米の多くの国々の独立を率い、「解放者（エル・リベルタドール）」と呼ばれています。",
+        "fact": "ボリビアの国名と通貨単位は彼の名前に由来します。"
+      },
+      "zh": {
+        "prompt": "西蒙·玻利瓦尔",
+        "hint": "领导南美洲多国独立，被称为“解放者”。",
+        "fact": "玻利维亚的国名和货币单位源于他的名字。"
+      },
+      "es": {
+        "prompt": "Simón Bolívar",
+        "hint": "Lideró la independencia de varios países sudamericanos y es llamado el 'Libertador'.",
+        "fact": "El nombre y la moneda de Bolivia proceden de él."
+      },
+      "fr": {
+        "prompt": "Simón Bolívar",
+        "hint": "Il a mené l'indépendance de plusieurs pays d'Amérique du Sud et est appelé le « Libérateur ».",
+        "fact": "Le nom du pays, la Bolivie, et sa monnaie viennent de son nom."
+      }
+    }
+  },
+  {
+    "id": "ppl_idn",
+    "category": "people",
+    "emoji": "🏛️",
+    "prompt": "수카르노",
+    "promptEn": "Sukarno",
+    "countryId": "IDN",
+    "lat": 0.0564,
+    "lng": 101.4396,
+    "continent": "아시아",
+    "hint": "1945년 독립을 선언하고 수많은 섬을 하나로 묶은 초대 대통령이에요.",
+    "fact": "자카르타의 관문인 수카르노 하타 국제공항에 이름이 남아 있습니다.",
+    "imageAsset": "assets/images/people/ppl_idn.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "The first president who declared independence in 1945 and united countless islands into one nation.",
+        "fact": "His name remains in Soekarno–Hatta International Airport, the gateway to Jakarta."
+      },
+      "ja": {
+        "prompt": "スカルノ",
+        "hint": "1945年に独立を宣言し、数多くの島々を一つにまとめた初代大統領です。",
+        "fact": "ジャカルタの玄関口であるスカルノ・ハッタ国際空港に名前が残っています。"
+      },
+      "zh": {
+        "prompt": "苏加诺",
+        "hint": "1945年宣布独立、把众多岛屿统一为一国的首任总统。",
+        "fact": "雅加达门户苏加诺—哈达国际机场保留着他的名字。"
+      },
+      "es": {
+        "prompt": "Sukarno",
+        "hint": "Es el primer presidente que declaró la independencia en 1945 y unió miles de islas.",
+        "fact": "Su nombre permanece en el aeropuerto internacional Soekarno-Hatta de Yakarta."
+      },
+      "fr": {
+        "prompt": "Sukarno",
+        "hint": "Il a proclamé l'indépendance en 1945 et uni de nombreuses îles en un seul pays, en tant que premier président.",
+        "fact": "Son nom est resté à l'aéroport international Soekarno-Hatta, porte d'entrée de Jakarta."
+      }
+    }
+  },
+  {
+    "id": "ppl_tha",
+    "category": "people",
+    "emoji": "🥊",
+    "prompt": "토니 자 & 부아까오",
+    "promptEn": "Tony Jaa & Buakaw",
+    "countryId": "THA",
+    "lat": 13.7995,
+    "lng": 100.8187,
+    "continent": "아시아",
+    "hint": "전통 무술 무에타이를 전 세계 영화와 격투기 무대에 알린 스타들이에요.",
+    "fact": "무에타이는 양주먹·팔꿈치·무릎·정강이를 모두 쓰는 '8지의 예술'로 불립니다.",
+    "imageAsset": "assets/images/people/ppl_tha.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "Stars who introduced the traditional martial art Muay Thai to films and fighting stages around the world.",
+        "fact": "Muay Thai is called the 'Art of Eight Limbs' because it uses both fists, elbows, knees, and shins."
+      },
+      "ja": {
+        "prompt": "トニー・ジャー＆ブアカーオ",
+        "hint": "伝統武術ムエタイを世界の映画や格闘技の舞台に広めたスターたちです。",
+        "fact": "ムエタイは両拳・肘・膝・すねをすべて使う「8本の手足の芸術」と呼ばれます。"
+      },
+      "zh": {
+        "prompt": "托尼·贾与播求",
+        "hint": "把传统武术泰拳推向世界电影和格斗舞台的明星。",
+        "fact": "泰拳使用双拳、肘、膝、胫，被称为“八肢艺术”。"
+      },
+      "es": {
+        "prompt": "Tony Jaa y Buakaw",
+        "hint": "Son las estrellas que dieron a conocer el arte marcial tradicional muay thai en el cine y las artes marciales de todo el mundo.",
+        "fact": "El muay thai, que usa puños, codos, rodillas y espinillas, es llamado el 'arte de las ocho extremidades'."
+      },
+      "fr": {
+        "prompt": "Tony Jaa et Buakaw",
+        "hint": "Ce sont les stars qui ont fait connaître le muay-thaï, art martial traditionnel, au cinéma et sur les rings du monde entier.",
+        "fact": "Le muay-thaï est appelé « l'art des huit membres », car il utilise les deux poings, les coudes, les genoux et les tibias."
+      }
+    }
+  },
+  {
+    "id": "ppl_irn",
+    "category": "people",
+    "emoji": "🩺",
+    "prompt": "이븐 시나 (아비센나)",
+    "promptEn": "Avicenna (Ibn Sina)",
+    "countryId": "IRN",
+    "lat": 33.5925,
+    "lng": 53.0235,
+    "continent": "아시아",
+    "hint": "'의학 정전'을 저술해 중세 유럽과 이슬람 의학의 교과서가 된 대학자예요.",
+    "fact": "현대 의학의 선구자 중 한 명으로 꼽히는 박학다식한 천재였습니다.",
+    "imageAsset": "assets/images/people/ppl_irn.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A great scholar whose 'Canon of Medicine' became the textbook of medieval European and Islamic medicine.",
+        "fact": "He is counted among the pioneers of modern medicine, a polymath and genius."
+      },
+      "ja": {
+        "prompt": "イブン・スィーナー（アヴィセンナ）",
+        "hint": "『医学正典』を著し、中世ヨーロッパとイスラム医学の教科書となった大学者です。",
+        "fact": "現代医学の先駆者の一人とされる博学の天才でした。"
+      },
+      "zh": {
+        "prompt": "伊本·西那（阿维森纳）",
+        "hint": "著有《医典》，成为中世纪欧洲与伊斯兰医学教科书的大学者。",
+        "fact": "是被誉为现代医学先驱之一的博学天才。"
+      },
+      "es": {
+        "prompt": "Avicena (Ibn Sina)",
+        "hint": "Es el gran sabio que escribió el 'Canon de medicina', libro de texto de la medicina europea medieval e islámica.",
+        "fact": "Es uno de los pioneros de la medicina moderna, un genio polifacético."
+      },
+      "fr": {
+        "prompt": "Avicenne (Ibn Sina)",
+        "hint": "C'est un grand savant, auteur du « Canon de la médecine », manuel de la médecine européenne médiévale et islamique.",
+        "fact": "C'était un génie encyclopédique, considéré comme l'un des pionniers de la médecine moderne."
+      }
+    }
+  },
+  {
+    "id": "ppl_egy_3",
+    "category": "people",
+    "emoji": "⚽",
+    "prompt": "모하메드 살라",
+    "promptEn": "Mohamed Salah",
+    "countryId": "EGY",
+    "lat": 27.6401,
+    "lng": 30.8034,
+    "continent": "아프리카",
+    "hint": "잉글랜드 프리미어리그 득점왕을 여러 차례 차지한 '이집트 왕'이에요.",
+    "fact": "고향 마을에 학교와 병원을 짓는 꾸준한 기부로도 존경받습니다.",
+    "imageAsset": "assets/images/people/ppl_egy_3.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A Premier League top scorer several times over, known as the 'Egyptian King'.",
+        "fact": "He is also respected for his steady donations, building schools and hospitals in his hometown village."
+      },
+      "ja": {
+        "prompt": "モハメド・サラー",
+        "hint": "イングランド・プレミアリーグの得点王を何度も獲得した「エジプト王」です。",
+        "fact": "故郷の村に学校や病院を建てる継続的な寄付でも尊敬されています。"
+      },
+      "zh": {
+        "prompt": "穆罕默德·萨拉赫",
+        "hint": "多次夺得英格兰超级联赛金靴的“埃及之王”。",
+        "fact": "在家乡村庄建学校和医院，以持续捐赠受到尊敬。"
+      },
+      "es": {
+        "prompt": "Mohamed Salah",
+        "hint": "Es el 'rey egipcio' que ha ganado varias veces el título de máximo goleador de la Premier League inglesa.",
+        "fact": "También es respetado por sus constantes donaciones para construir escuelas y hospitales en su pueblo natal."
+      },
+      "fr": {
+        "prompt": "Mohamed Salah",
+        "hint": "C'est le « roi d'Égypte », plusieurs fois meilleur buteur de la Premier League anglaise.",
+        "fact": "Il est aussi respecté pour ses dons réguliers, qui ont permis de construire une école et un hôpital dans son village natal."
+      }
+    }
+  },
+  {
+    "id": "ppl_sen",
+    "category": "people",
+    "emoji": "⚽",
+    "prompt": "사디오 마네",
+    "promptEn": "Sadio Mané",
+    "countryId": "SEN",
+    "lat": 14.0334,
+    "lng": -14.3803,
+    "continent": "아프리카",
+    "hint": "아프리카 네이션스컵 우승을 이끈 월드클래스 축구 선수예요.",
+    "fact": "고향 밤발리에 병원·학교·경기장을 지어 큰 감동을 주었습니다.",
+    "imageAsset": "assets/images/people/ppl_sen.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A world-class footballer who led his country to victory in the Africa Cup of Nations.",
+        "fact": "He moved many people by building a hospital, school, and stadium in his hometown of Bambali."
+      },
+      "ja": {
+        "prompt": "サディオ・マネ",
+        "hint": "アフリカネイションズカップ優勝を率いたワールドクラスのサッカー選手です。",
+        "fact": "故郷バンバリに病院・学校・競技場を建て、大きな感動を与えました。"
+      },
+      "zh": {
+        "prompt": "萨迪奥·马内",
+        "hint": "率队夺得非洲国家杯冠军的世界级足球运动员。",
+        "fact": "在家乡班巴利建医院、学校、体育场，令人感动。"
+      },
+      "es": {
+        "prompt": "Sadio Mané",
+        "hint": "Es un jugador de talla mundial que lideró la victoria en la Copa Africana de Naciones.",
+        "fact": "Conmovió a muchos al construir un hospital, escuelas y un estadio en su pueblo natal, Bambali."
+      },
+      "fr": {
+        "prompt": "Sadio Mané",
+        "hint": "C'est un joueur de football de classe mondiale qui a mené son pays à la victoire en Coupe d'Afrique des nations.",
+        "fact": "Il a profondément ému en construisant un hôpital, une école et un stade dans son village natal de Bambali."
+      }
+    }
+  }
+]

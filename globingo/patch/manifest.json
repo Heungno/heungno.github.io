@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-13T09:27:34Z",
+  "quizzes": {
+    "capitals": {
+      "path": "quizzes/capitals.json",
+      "sha256": "cc5c52a7e96291829ccf7d3d25cf3357a6491ad122477ff7957e0806f1d004ef"
+    },
+    "countries": {
+      "path": "quizzes/countries.json",
+      "sha256": "c9e26986285a3d22d5edeec1cd9fd91ccda2c1683a22123b781ee12b8d21ca18"
+    },
+    "flags": {
+      "path": "quizzes/flags.json",
+      "sha256": "b053192d0dc446aa1ef7bbc6020a248a5ddb93aede8e764d798a3eced0649066"
+    },
+    "foods": {
+      "path": "quizzes/foods.json",
+      "sha256": "6cfe5193b7f2a830c4adb38b19df59a7fbd0093cb7c37a1d87a267b310290aba"
+    },
+    "landmarks": {
+      "path": "quizzes/landmarks.json",
+      "sha256": "53966c3b2b827b852c42be49013c73d37066333aceba05958e1485d699716d5c"
+    },
+    "people": {
+      "path": "quizzes/people.json",
+      "sha256": "b05662c223caa9f9f891116ce3e412da1dcf67ea65f21843c59f0d3c0e93028f"
+    }
+  },
+  "images": {},
+  "packs": []
+}

@@ -1,0 +1,4102 @@
+[
+  {
+    "id": "land_fra",
+    "category": "landmarks",
+    "emoji": "🗼",
+    "prompt": "에펠탑 (Eiffel Tower)",
+    "promptEn": "Eiffel Tower",
+    "countryId": "FRA",
+    "lat": 48.8584,
+    "lng": 2.2945,
+    "continent": "유럽",
+    "hint": "1889년 만국박람회를 기념해 세워진 철탑이에요.",
+    "fact": "여름철에는 열팽창 때문에 에펠탑 키가 최대 15cm 더 커집니다!",
+    "imageAsset": "assets/images/landmarks/land_fra.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "An iron tower built to commemorate the 1889 World's Fair.",
+        "fact": "In summer, the Eiffel Tower grows up to 15 cm taller due to thermal expansion!"
+      },
+      "ja": {
+        "prompt": "エッフェル塔",
+        "hint": "1889年の万国博覧会を記念して建てられた鉄塔です。",
+        "fact": "夏には熱膨張のため、エッフェル塔の高さが最大15cmも高くなります！"
+      },
+      "zh": {
+        "prompt": "埃菲尔铁塔",
+        "hint": "为纪念1889年世界博览会而建的铁塔。",
+        "fact": "夏天因热膨胀，埃菲尔铁塔的高度最多会增加15厘米！"
+      },
+      "es": {
+        "prompt": "Torre Eiffel",
+        "hint": "Es una torre de hierro construida para conmemorar la Exposición Universal de 1889.",
+        "fact": "En verano, por la dilatación térmica, la torre Eiffel crece hasta 15 cm."
+      },
+      "fr": {
+        "prompt": "Tour Eiffel",
+        "hint": "C'est une tour de fer construite pour l'Exposition universelle de 1889.",
+        "fact": "En été, la dilatation thermique fait grandir la tour Eiffel jusqu'à 15 cm de plus !"
+      }
+    }
+  },
+  {
+    "id": "land_egy",
+    "category": "landmarks",
+    "emoji": "🔺",
+    "prompt": "기자 대피라미드 & 스핑크스",
+    "promptEn": "Great Pyramid of Giza",
+    "countryId": "EGY",
+    "lat": 29.9792,
+    "lng": 31.1342,
+    "continent": "아프리카",
+    "hint": "고대 세계 7대 불가사의 중 유일하게 남아 있어요.",
+    "fact": "약 4,500년 전에 지어졌으며 돌 블록 230만 개가 쓰였습니다.",
+    "imageAsset": "assets/images/landmarks/land_egy.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "The only surviving wonder of the ancient Seven Wonders of the World.",
+        "fact": "It was built about 4,500 years ago, using 2.3 million stone blocks."
+      },
+      "ja": {
+        "prompt": "ギザの大ピラミッド＆スフィンクス",
+        "hint": "古代世界の七不思議の中で唯一残っているものです。",
+        "fact": "約4,500年前に建てられ、石のブロック230万個が使われました。"
+      },
+      "zh": {
+        "prompt": "吉萨金字塔与狮身人面像",
+        "hint": "古代世界七大奇迹中唯一留存至今的。",
+        "fact": "建于约4500年前，共用了230万块石块。"
+      },
+      "es": {
+        "prompt": "Gran Pirámide de Guiza y Esfinge",
+        "hint": "Es la única de las siete maravillas del mundo antiguo que sigue en pie.",
+        "fact": "Se construyó hace unos 4 500 años con 2,3 millones de bloques de piedra."
+      },
+      "fr": {
+        "prompt": "Pyramides de Gizeh et Sphinx",
+        "hint": "C'est la seule des sept merveilles du monde antique encore debout.",
+        "fact": "Elle a été construite il y a environ 4 500 ans, avec 2,3 millions de blocs de pierre."
+      }
+    }
+  },
+  {
+    "id": "land_per",
+    "category": "landmarks",
+    "emoji": "⛰️",
+    "prompt": "마추픽추 (Machu Picchu)",
+    "promptEn": "Machu Picchu",
+    "countryId": "PER",
+    "lat": -13.1631,
+    "lng": -72.545,
+    "continent": "남아메리카",
+    "hint": "안데스 산맥 구름 위에 숨겨진 잉카 제국의 공중 도시예요.",
+    "fact": "접착제 없이 돌을 정교하게 깎아 맞춰 지진에도 견디게 지었습니다.",
+    "imageAsset": "assets/images/landmarks/land_per.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A hidden Inca city in the clouds high in the Andes.",
+        "fact": "It was built by fitting stones together precisely without any mortar, so it withstands earthquakes."
+      },
+      "ja": {
+        "prompt": "マチュピチュ",
+        "hint": "アンデス山脈の雲の上に隠れたインカ帝国の空中都市です。",
+        "fact": "接着剤を使わずに石を精巧に切り合わせて、地震にも耐えるように建てられました。"
+      },
+      "zh": {
+        "prompt": "马丘比丘",
+        "hint": "隐藏在安第斯山脉云雾之上的印加帝国空中之城。",
+        "fact": "不用粘合剂，把石头精细切割拼合，建成后能抵御地震。"
+      },
+      "es": {
+        "prompt": "Machu Picchu",
+        "hint": "Es la ciudad aérea del Imperio inca, escondida entre las nubes de los Andes.",
+        "fact": "Sus piedras están talladas y encajadas con tanta precisión, sin mortero, que resisten los terremotos."
+      },
+      "fr": {
+        "prompt": "Machu Picchu",
+        "hint": "C'est la cité des airs des Incas, cachée dans les nuages des Andes.",
+        "fact": "Les pierres ont été taillées avec précision et assemblées sans mortier, pour résister aux séismes."
+      }
+    }
+  },
+  {
+    "id": "land_ind",
+    "category": "landmarks",
+    "emoji": "🕌",
+    "prompt": "타지마할 (Taj Mahal)",
+    "promptEn": "Taj Mahal",
+    "countryId": "IND",
+    "lat": 27.1751,
+    "lng": 78.0421,
+    "continent": "아시아",
+    "hint": "왕비를 기리기 위해 하얀 대리석으로 지은 영묘예요.",
+    "fact": "햇빛에 따라 아침엔 분홍빛, 낮엔 순백색, 밤엔 황금빛으로 보입니다.",
+    "imageAsset": "assets/images/landmarks/land_ind.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A mausoleum of white marble built to honor a queen.",
+        "fact": "It looks pink in the morning sunlight, pure white at noon, and golden at night."
+      },
+      "ja": {
+        "prompt": "タージ・マハル",
+        "hint": "王妃を偲んで白い大理石で建てた霊廟です。",
+        "fact": "日差しによって、朝はピンク色、昼は純白、夜は黄金色に見えます。"
+      },
+      "zh": {
+        "prompt": "泰姬陵",
+        "hint": "为纪念王妃而用白色大理石建造的陵墓。",
+        "fact": "随阳光变化，早上呈粉色、白天呈纯白色、夜晚呈金色。"
+      },
+      "es": {
+        "prompt": "Taj Mahal",
+        "hint": "Es un mausoleo de mármol blanco construido en honor a una reina.",
+        "fact": "Según la luz del sol, se ve rosa por la mañana, blanco puro al mediodía y dorado por la noche."
+      },
+      "fr": {
+        "prompt": "Taj Mahal",
+        "hint": "C'est un mausolée de marbre blanc, construit en l'honneur d'une reine.",
+        "fact": "Selon la lumière, il paraît rose le matin, blanc pur le jour et doré la nuit."
+      }
+    }
+  },
+  {
+    "id": "land_aus",
+    "category": "landmarks",
+    "emoji": "🎭",
+    "prompt": "시드니 오페라 하우스",
+    "promptEn": "Sydney Opera House",
+    "countryId": "AUS",
+    "lat": -33.8568,
+    "lng": 151.2153,
+    "continent": "오세아니아",
+    "hint": "하얀 조개껍데기(돛) 모양 지붕이 항구 위에 떠 있어요.",
+    "fact": "지붕에는 100만 장이 넘는 스웨덴산 자가 세척 타일이 덮여 있습니다.",
+    "imageAsset": "assets/images/landmarks/land_aus.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A roof shaped like white seashells (sails) floating above the harbor.",
+        "fact": "Its roof is covered with more than a million self-cleaning Swedish tiles."
+      },
+      "ja": {
+        "prompt": "シドニー・オペラハウス",
+        "hint": "白い貝殻（帆）のような形の屋根が港の上に浮かんでいます。",
+        "fact": "屋根には100万枚以上のスウェーデン製の自動洗浄タイルが敷かれています。"
+      },
+      "zh": {
+        "prompt": "悉尼歌剧院",
+        "hint": "白色贝壳（船帆）形屋顶漂浮在港口之上。",
+        "fact": "屋顶上覆盖着100多万片瑞典产自洁瓷砖。"
+      },
+      "es": {
+        "prompt": "Ópera de Sídney",
+        "hint": "Su tejado en forma de conchas blancas (o velas) flota sobre el puerto.",
+        "fact": "Su tejado está cubierto por más de un millón de azulejos suecos autolimpiantes."
+      },
+      "fr": {
+        "prompt": "Opéra de Sydney",
+        "hint": "Son toit en forme de coquilles blanches, comme des voiles, flotte au-dessus du port.",
+        "fact": "Son toit est recouvert de plus d'un million de tuiles suédoises autonettoyantes."
+      }
+    }
+  },
+  {
+    "id": "land_ita",
+    "category": "landmarks",
+    "emoji": "🏟️",
+    "prompt": "콜로세움 (Colosseum)",
+    "promptEn": "Colosseum",
+    "countryId": "ITA",
+    "lat": 41.8902,
+    "lng": 12.4922,
+    "continent": "유럽",
+    "hint": "고대 로마 검투사들이 경기를 펼쳤던 원형 경기장이에요.",
+    "fact": "약 5만 명의 관객이 15분 만에 입장할 수 있는 80개 출입구가 있었습니다.",
+    "imageAsset": "assets/images/landmarks/land_ita.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "The ancient Roman amphitheater where gladiators fought.",
+        "fact": "It had 80 entrances, allowing about 50,000 spectators to enter in 15 minutes."
+      },
+      "ja": {
+        "prompt": "コロッセオ",
+        "hint": "古代ローマの剣闘士たちが試合を繰り広げた円形闘技場です。",
+        "fact": "約5万人の観客が15分で入場できる80もの出入口がありました。"
+      },
+      "zh": {
+        "prompt": "罗马斗兽场",
+        "hint": "古代罗马角斗士比赛的圆形竞技场。",
+        "fact": "约5万名观众可通过80个出入口在15分钟内入场。"
+      },
+      "es": {
+        "prompt": "Coliseo",
+        "hint": "Es el anfiteatro circular donde los gladiadores de la antigua Roma competían.",
+        "fact": "Tenía 80 entradas por las que unos 50 000 espectadores podían entrar en 15 minutos."
+      },
+      "fr": {
+        "prompt": "Colisée",
+        "hint": "C'est un amphithéâtre antique où s'affrontaient les gladiateurs de Rome.",
+        "fact": "Ses 80 entrées permettaient à environ 50 000 spectateurs d'entrer en 15 minutes."
+      }
+    }
+  },
+  {
+    "id": "land_bra",
+    "category": "landmarks",
+    "emoji": "✝️",
+    "prompt": "구세주 그리스도상",
+    "promptEn": "Christ the Redeemer",
+    "countryId": "BRA",
+    "lat": -22.9519,
+    "lng": -43.2105,
+    "continent": "남아메리카",
+    "hint": "코르코바두 산 정상에서 두 팔을 벌리고 있어요.",
+    "fact": "높이 30m, 양팔 폭 28m로 리우데자네이루의 상징입니다.",
+    "imageAsset": "assets/images/landmarks/land_bra.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "It stands on Mount Corcovado with arms outstretched.",
+        "fact": "It is 30 meters tall with an arm span of 28 meters, the symbol of Rio de Janeiro."
+      },
+      "ja": {
+        "prompt": "救世主キリスト像",
+        "hint": "コルコバードの丘の頂上で両腕を広げています。",
+        "fact": "高さ30m、両腕の幅28mで、リオデジャネイロのシンボルです。"
+      },
+      "zh": {
+        "prompt": "里约基督像",
+        "hint": "在科尔科瓦多山顶张开双臂。",
+        "fact": "高30米、双臂宽28米，是里约热内卢的象征。"
+      },
+      "es": {
+        "prompt": "Cristo Redentor",
+        "hint": "Está en la cima del Corcovado, con los brazos abiertos.",
+        "fact": "Con 30 m de altura y 28 m de envergadura, es el símbolo de Río de Janeiro."
+      },
+      "fr": {
+        "prompt": "Christ Rédempteur",
+        "hint": "Il se dresse les bras ouverts au sommet du mont Corcovado.",
+        "fact": "Haut de 30 m, les bras ouverts sur 28 m, il est le symbole de Rio de Janeiro."
+      }
+    }
+  },
+  {
+    "id": "land_chn",
+    "category": "landmarks",
+    "emoji": "🧱",
+    "prompt": "만리장성 (Great Wall)",
+    "promptEn": "Great Wall",
+    "countryId": "CHN",
+    "lat": 40.4319,
+    "lng": 116.5704,
+    "continent": "아시아",
+    "hint": "북방 유목민을 막기 위해 수세기에 걸쳐 쌓은 성벽이에요.",
+    "fact": "모든 구간을 합치면 총 길이가 21,000km를 넘습니다.",
+    "imageAsset": "assets/images/landmarks/land_chn.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A great wall built over centuries to keep out northern nomads.",
+        "fact": "All its sections combined stretch more than 21,000 km in total length."
+      },
+      "ja": {
+        "prompt": "万里の長城",
+        "hint": "北方の遊牧民を防ぐため、何世紀にもわたって築かれた城壁です。",
+        "fact": "すべての区間を合わせると総延長は21,000kmを超えます。"
+      },
+      "zh": {
+        "prompt": "万里长城",
+        "hint": "为抵御北方游牧民族、历经数百年修建的城墙。",
+        "fact": "所有段落加起来总长超过21000公里。"
+      },
+      "es": {
+        "prompt": "Gran Muralla",
+        "hint": "Es una muralla construida durante siglos para frenar a los nómadas del norte.",
+        "fact": "Sumando todos sus tramos, supera los 21 000 km de longitud."
+      },
+      "fr": {
+        "prompt": "Grande Muraille",
+        "hint": "C'est un mur construit pendant des siècles pour arrêter les nomades du Nord.",
+        "fact": "En additionnant toutes ses sections, sa longueur totale dépasse 21 000 km."
+      }
+    }
+  },
+  {
+    "id": "land_jor",
+    "category": "landmarks",
+    "emoji": "🏜️",
+    "prompt": "페트라 (Petra)",
+    "promptEn": "Petra",
+    "countryId": "JOR",
+    "lat": 30.3285,
+    "lng": 35.4444,
+    "continent": "아시아",
+    "hint": "붉은 사암 절벽을 깎아 만든 '장밋빛 도시'예요.",
+    "fact": "영화 인디아나 존스 촬영지로도 전 세계에 알려졌습니다.",
+    "imageAsset": "assets/images/landmarks/land_jor.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "The 'Rose City' carved from red sandstone cliffs.",
+        "fact": "It became known worldwide as a filming location for Indiana Jones."
+      },
+      "ja": {
+        "prompt": "ペトラ",
+        "hint": "赤い砂岩の崖を削って作られた「バラ色の都市」です。",
+        "fact": "映画『インディ・ジョーンズ』の撮影地としても世界中に知られています。"
+      },
+      "zh": {
+        "prompt": "佩特拉",
+        "hint": "在红色砂岩悬崖上雕刻而成的“玫瑰之城”。",
+        "fact": "也是电影《夺宝奇兵》的拍摄地，因此闻名世界。"
+      },
+      "es": {
+        "prompt": "Petra",
+        "hint": "Es la 'ciudad rosa', tallada en acantilados de arenisca roja.",
+        "fact": "Se hizo famosa en todo el mundo como escenario de la película Indiana Jones."
+      },
+      "fr": {
+        "prompt": "Pétra",
+        "hint": "C'est la « ville rose », taillée dans des falaises de grès rouge.",
+        "fact": "Elle est aussi devenue célèbre dans le monde entier comme lieu de tournage d'Indiana Jones."
+      }
+    }
+  },
+  {
+    "id": "land_chl",
+    "category": "landmarks",
+    "emoji": "🗿",
+    "prompt": "모아이 석상 (이스터섬)",
+    "promptEn": "Moai Statues (Easter Island)",
+    "countryId": "CHL",
+    "lat": -27.1127,
+    "lng": -109.3497,
+    "continent": "남아메리카",
+    "hint": "남태평양 외딴 섬에 서 있는 거대한 사람 얼굴 석상이에요.",
+    "fact": "땅 위에 머리만 보이지만 실제로는 몸통까지 땅속에 묻혀 있습니다.",
+    "imageAsset": "assets/images/landmarks/land_chl.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "Giant human-face stone statues standing on a remote island in the South Pacific.",
+        "fact": "Only the heads are visible above ground, but the bodies are actually buried underground."
+      },
+      "ja": {
+        "prompt": "モアイ像（イースター島）",
+        "hint": "南太平洋の孤島に立つ巨大な人面の石像です。",
+        "fact": "地上には頭だけが見えますが、実際は胴体まで地中に埋まっています。"
+      },
+      "zh": {
+        "prompt": "摩艾石像（复活节岛）",
+        "hint": "立在南太平洋偏远岛屿上的巨大人脸石像。",
+        "fact": "地面上只看到头部，实际上身体也埋在地下。"
+      },
+      "es": {
+        "prompt": "Estatuas moái (Isla de Pascua)",
+        "hint": "Son unas enormes estatuas de rostros humanos en una isla remota del Pacífico Sur.",
+        "fact": "Aunque sobre el suelo solo se ven las cabezas, en realidad tienen el cuerpo enterrado."
+      },
+      "fr": {
+        "prompt": "Statues moaï (île de Pâques)",
+        "hint": "Ce sont de gigantesques statues de visages humains, debout sur une île isolée du Pacifique Sud.",
+        "fact": "On ne voit que la tête au-dessus du sol, mais le corps est enfoui sous terre."
+      }
+    }
+  },
+  {
+    "id": "land_khm",
+    "category": "landmarks",
+    "emoji": "🛕",
+    "prompt": "앙코르와트 (Angkor Wat)",
+    "promptEn": "Angkor Wat",
+    "countryId": "KHM",
+    "lat": 13.4125,
+    "lng": 103.867,
+    "continent": "아시아",
+    "hint": "정글 속에 자리한 세계 최대 규모의 종교 유적지예요.",
+    "fact": "이 나라의 국기 한가운데에도 앙코르와트가 그려져 있습니다.",
+    "imageAsset": "assets/images/landmarks/land_khm.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "The world's largest religious site, set in the jungle.",
+        "fact": "Angkor Wat is also pictured in the center of this country's flag."
+      },
+      "ja": {
+        "prompt": "アンコールワット",
+        "hint": "ジャングルの中にある世界最大規模の宗教遺跡です。",
+        "fact": "この国の国旗の真ん中にもアンコールワットが描かれています。"
+      },
+      "zh": {
+        "prompt": "吴哥窟",
+        "hint": "坐落在丛林中的世界最大规模宗教遗址。",
+        "fact": "该国国旗正中央也绘有吴哥窟。"
+      },
+      "es": {
+        "prompt": "Angkor Wat",
+        "hint": "Es el complejo religioso más grande del mundo, en plena selva.",
+        "fact": "Angkor Wat aparece incluso en el centro de la bandera de este país."
+      },
+      "fr": {
+        "prompt": "Angkor Vat",
+        "hint": "C'est le plus grand site religieux du monde, au cœur de la jungle.",
+        "fact": "Angkor Vat figure aussi au centre du drapeau du pays."
+      }
+    }
+  },
+  {
+    "id": "land_usa",
+    "category": "landmarks",
+    "emoji": "🗽",
+    "prompt": "자유의 여신상",
+    "promptEn": "Statue of Liberty",
+    "countryId": "USA",
+    "lat": 40.6892,
+    "lng": -74.0445,
+    "continent": "북아메리카",
+    "hint": "항구 입구에서 횃불을 높이 들고 서 있어요.",
+    "fact": "원래 구리색이었지만 산화되면서 지금의 민트 초록색이 되었습니다.",
+    "imageAsset": "assets/images/landmarks/land_usa.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "It stands at the harbor entrance, holding a torch high.",
+        "fact": "It was originally copper-colored, but oxidation turned it into the mint green we see today."
+      },
+      "ja": {
+        "prompt": "自由の女神像",
+        "hint": "港の入口で松明を高く掲げて立っています。",
+        "fact": "もともとは銅色でしたが、酸化して今のミントグリーンになりました。"
+      },
+      "zh": {
+        "prompt": "自由女神像",
+        "hint": "在港口入口高举火炬站立。",
+        "fact": "原本是铜色，氧化后变成了现在的薄荷绿色。"
+      },
+      "es": {
+        "prompt": "Estatua de la Libertad",
+        "hint": "Está a la entrada del puerto, levantando una antorcha.",
+        "fact": "Al principio era de color cobre, pero se oxidó hasta el verde menta actual."
+      },
+      "fr": {
+        "prompt": "Statue de la Liberté",
+        "hint": "Elle se dresse à l'entrée du port, sa torche levée.",
+        "fact": "Elle était en cuivre à l'origine, mais l'oxydation lui a donné sa couleur vert menthe actuelle."
+      }
+    }
+  },
+  {
+    "id": "land_grc",
+    "category": "landmarks",
+    "emoji": "🏛️",
+    "prompt": "파르테논 신전",
+    "promptEn": "Parthenon",
+    "countryId": "GRC",
+    "lat": 37.9715,
+    "lng": 23.7267,
+    "continent": "유럽",
+    "hint": "아크로폴리스 언덕 위에 세워진 고대 아테나 신전이에요.",
+    "fact": "착시를 보정하기 위해 기둥을 아주 미세하게 안쪽으로 기울여 세웠습니다.",
+    "imageAsset": "assets/images/landmarks/land_grc.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "An ancient temple of Athena on the Acropolis hill.",
+        "fact": "Its columns were tilted inward very slightly to correct an optical illusion."
+      },
+      "ja": {
+        "prompt": "パルテノン神殿",
+        "hint": "アクロポリスの丘の上に建てられた古代アテナの神殿です。",
+        "fact": "錯視を補正するため、柱をほんの少し内側に傾けて建てました。"
+      },
+      "zh": {
+        "prompt": "帕特农神庙",
+        "hint": "建在卫城山丘上的古代雅典娜神庙。",
+        "fact": "为修正视觉错觉，柱子被极其细微地向内倾斜建造。"
+      },
+      "es": {
+        "prompt": "Partenón",
+        "hint": "Es el antiguo templo de Atenea sobre la colina de la Acrópolis.",
+        "fact": "Sus columnas se inclinaron ligeramente hacia dentro para corregir la ilusión óptica."
+      },
+      "fr": {
+        "prompt": "Parthénon",
+        "hint": "C'est un ancien temple d'Athéna, sur la colline de l'Acropole.",
+        "fact": "Pour corriger l'illusion d'optique, les colonnes ont été inclinées très légèrement vers l'intérieur."
+      }
+    }
+  },
+  {
+    "id": "land_kor",
+    "category": "landmarks",
+    "emoji": "🏯",
+    "prompt": "경복궁 (Gyeongbokgung)",
+    "promptEn": "Gyeongbokgung Palace",
+    "countryId": "KOR",
+    "lat": 37.5796,
+    "lng": 126.977,
+    "continent": "아시아",
+    "hint": "북악산을 등지고 자리한 조선 왕조의 법궁이에요.",
+    "fact": "'큰 복을 누리며 번성하라'는 뜻을 담고 있습니다.",
+    "imageAsset": "assets/images/landmarks/land_kor.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "The main palace of the Joseon Dynasty, backed by Mount Bugak.",
+        "fact": "The name carries the meaning 'may you enjoy great fortune and prosper'."
+      },
+      "ja": {
+        "prompt": "景福宮",
+        "hint": "北岳山を背にして建つ朝鮮王朝の正宮です。",
+        "fact": "「大きな福を受けて栄えよ」という意味が込められています。"
+      },
+      "zh": {
+        "prompt": "景福宫",
+        "hint": "背靠北岳山、朝鲜王朝的正宫。",
+        "fact": "蕴含着“享受大福、繁荣昌盛”的寓意。"
+      },
+      "es": {
+        "prompt": "Palacio Gyeongbokgung",
+        "hint": "Es el palacio principal de la dinastía Joseon, al pie del monte Bugaksan.",
+        "fact": "Su nombre significa 'que disfrutes de gran fortuna y prosperidad'."
+      },
+      "fr": {
+        "prompt": "Palais Gyeongbokgung",
+        "hint": "C'est le palais officiel de la dynastie Joseon, adossé au mont Bugak.",
+        "fact": "Son nom signifie « jouir d'une grande fortune et prospérer »."
+      }
+    }
+  },
+  {
+    "id": "land_are",
+    "category": "landmarks",
+    "emoji": "🏙️",
+    "prompt": "부르즈 할리파 (Burj Khalifa)",
+    "promptEn": "Burj Khalifa",
+    "countryId": "ARE",
+    "lat": 25.1972,
+    "lng": 55.2744,
+    "continent": "아시아",
+    "hint": "높이 828m로 세계에서 가장 높은 마천루예요.",
+    "fact": "1층과 꼭대기 층의 일몰 시간이 약 3분이나 차이 납니다!",
+    "imageAsset": "assets/images/landmarks/land_are.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "The world's tallest skyscraper, at 828 meters.",
+        "fact": "The sunset at the top floor is about 3 minutes later than on the first floor!"
+      },
+      "ja": {
+        "prompt": "ブルジュ・ハリファ",
+        "hint": "高さ828mで世界で最も高い超高層ビルです。",
+        "fact": "1階と最上階では日の入りの時刻が約3分も違います！"
+      },
+      "zh": {
+        "prompt": "哈利法塔",
+        "hint": "高828米、世界最高的摩天大楼。",
+        "fact": "一楼和顶层的日落时间竟相差约3分钟！"
+      },
+      "es": {
+        "prompt": "Burj Khalifa",
+        "hint": "Es el rascacielos más alto del mundo, con 828 m.",
+        "fact": "¡La puesta de sol de la planta baja y la de la última planta se diferencian en unos 3 minutos!"
+      },
+      "fr": {
+        "prompt": "Burj Khalifa",
+        "hint": "Avec ses 828 m, c'est le plus haut gratte-ciel du monde.",
+        "fact": "Le coucher du soleil au dernier étage a lieu environ 3 minutes plus tard qu'au rez-de-chaussée !"
+      }
+    }
+  },
+  {
+    "id": "land_jpn",
+    "category": "landmarks",
+    "emoji": "🗻",
+    "prompt": "후지산 (Mount Fuji)",
+    "promptEn": "Mount Fuji",
+    "countryId": "JPN",
+    "lat": 36.7208,
+    "lng": 137.8266,
+    "continent": "아시아",
+    "hint": "완벽한 원뿔 모양의 설산으로 이 나라의 최고봉이에요.",
+    "fact": "해발 3,776m의 성층 화산으로 유네스코 세계문화유산입니다.",
+    "imageAsset": "assets/images/landmarks/land_jpn.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A perfect cone-shaped snowy mountain and the highest peak of its country.",
+        "fact": "It is a 3,776-meter stratovolcano and a UNESCO World Heritage site."
+      },
+      "ja": {
+        "prompt": "富士山",
+        "hint": "完璧な円すい形の雪山で、この国の最高峰です。",
+        "fact": "標高3,776mの成層火山で、ユネスコの世界文化遺産です。"
+      },
+      "zh": {
+        "prompt": "富士山",
+        "hint": "完美的圆锥形雪山，是该国的最高峰。",
+        "fact": "海拔3776米的层状火山，是联合国教科文组织世界文化遗产。"
+      },
+      "es": {
+        "prompt": "Monte Fuji",
+        "hint": "Es una montaña nevada con forma de cono perfecto y la cumbre más alta de este país.",
+        "fact": "Es un estratovolcán de 3 776 m, Patrimonio Cultural Mundial de la UNESCO."
+      },
+      "fr": {
+        "prompt": "Mont Fuji",
+        "hint": "C'est un volcan enneigé en forme de cône parfait, le plus haut sommet du pays.",
+        "fact": "C'est un stratovolcan de 3 776 m d'altitude, inscrit au patrimoine mondial de l'UNESCO."
+      }
+    }
+  },
+  {
+    "id": "land_gbr",
+    "category": "landmarks",
+    "emoji": "🕰️",
+    "prompt": "빅벤 & 스톤헨지",
+    "promptEn": "Big Ben & Stonehenge",
+    "countryId": "GBR",
+    "lat": 54.219,
+    "lng": -3.2056,
+    "continent": "유럽",
+    "hint": "런던 국회의사당의 거대한 시계탑과 선사시대 거석 유적이에요.",
+    "fact": "빅벤은 사실 시계탑 자체가 아니라 안에 달린 13톤짜리 종의 별명입니다.",
+    "imageAsset": "assets/images/landmarks/land_gbr.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "London's great clock tower of the Houses of Parliament, plus a prehistoric stone monument.",
+        "fact": "Big Ben is not the clock tower itself, but the nickname of the 13-ton bell inside it."
+      },
+      "ja": {
+        "prompt": "ビッグベン＆ストーンヘンジ",
+        "hint": "ロンドンの国会議事堂の大きな時計塔と、先史時代の巨石遺跡です。",
+        "fact": "ビッグベンは実は時計塔そのものではなく、中にある13トンの鐘の愛称です。"
+      },
+      "zh": {
+        "prompt": "大本钟与巨石阵",
+        "hint": "伦敦国会大厦的巨大钟楼和史前巨石遗址。",
+        "fact": "大本钟其实不是钟楼本身，而是里面13吨重大钟的别名。"
+      },
+      "es": {
+        "prompt": "Big Ben y Stonehenge",
+        "hint": "Son la gran torre del reloj del Parlamento de Londres y un monumento megalítico prehistórico.",
+        "fact": "Big Ben no es la torre en sí, sino el apodo de la campana de 13 toneladas que hay dentro."
+      },
+      "fr": {
+        "prompt": "Big Ben et Stonehenge",
+        "hint": "C'est le grand clocher du Parlement de Londres et un site mégalithique préhistorique.",
+        "fact": "En fait, Big Ben n'est pas le nom de la tour, mais le surnom de sa cloche de 13 tonnes."
+      }
+    }
+  },
+  {
+    "id": "land_esp",
+    "category": "landmarks",
+    "emoji": "⛪",
+    "prompt": "사그라다 파밀리아",
+    "promptEn": "Sagrada Família",
+    "countryId": "ESP",
+    "lat": 40.9107,
+    "lng": -3.9786,
+    "continent": "유럽",
+    "hint": "건축가 가우디가 설계해 140년 넘게 지어지고 있는 성당이에요.",
+    "fact": "바르셀로나의 상징으로 자연의 곡선을 건축에 그대로 담았습니다.",
+    "imageAsset": "assets/images/landmarks/land_esp.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A cathedral designed by architect Gaudí, under construction for more than 140 years.",
+        "fact": "A symbol of Barcelona, it brings the curves of nature into architecture."
+      },
+      "ja": {
+        "prompt": "サグラダ・ファミリア",
+        "hint": "建築家ガウディが設計し、140年以上も建設が続いている聖堂です。",
+        "fact": "バルセロナのシンボルで、自然の曲線を建築にそのまま取り入れました。"
+      },
+      "zh": {
+        "prompt": "圣家堂",
+        "hint": "建筑师高迪设计、建造140多年仍在继续的教堂。",
+        "fact": "作为巴塞罗那的象征，把自然的曲线原样融入建筑。"
+      },
+      "es": {
+        "prompt": "Sagrada Familia",
+        "hint": "Es una basílica diseñada por el arquitecto Gaudí que lleva más de 140 años en construcción.",
+        "fact": "Es el símbolo de Barcelona y traslada las curvas de la naturaleza a la arquitectura."
+      },
+      "fr": {
+        "prompt": "Sagrada Família",
+        "hint": "C'est une cathédrale dessinée par l'architecte Gaudí, en construction depuis plus de 140 ans.",
+        "fact": "Symbole de Barcelone, elle transpose les courbes de la nature dans l'architecture."
+      }
+    }
+  },
+  {
+    "id": "land_deu",
+    "category": "landmarks",
+    "emoji": "🏰",
+    "prompt": "노이슈반슈타인 성",
+    "promptEn": "Neuschwanstein Castle",
+    "countryId": "DEU",
+    "lat": 50.7024,
+    "lng": 10.2732,
+    "continent": "유럽",
+    "hint": "알프스 기슭에 우뚝 선 동화 속 백조의 성이에요.",
+    "fact": "디즈니랜드 잠자는 숲속의 공주 성의 실제 모델이 되었습니다.",
+    "imageAsset": "assets/images/landmarks/land_deu.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A fairy-tale swan castle standing at the foot of the Alps.",
+        "fact": "It became the real-life model for the Sleeping Beauty Castle at Disneyland."
+      },
+      "ja": {
+        "prompt": "ノイシュヴァンシュタイン城",
+        "hint": "アルプスのふもとにそびえ立つ、おとぎ話に出てくる白鳥の城です。",
+        "fact": "ディズニーランドの「眠れる森の美女」の城の実際のモデルになりました。"
+      },
+      "zh": {
+        "prompt": "新天鹅堡",
+        "hint": "矗立在阿尔卑斯山麓的童话般的天鹅之城。",
+        "fact": "成为迪士尼乐园睡美人城堡的真实原型。"
+      },
+      "es": {
+        "prompt": "Castillo de Neuschwanstein",
+        "hint": "Es el castillo de cuento de un cisne blanco, al pie de los Alpes.",
+        "fact": "Fue el modelo real del castillo de la Bella Durmiente de Disneyland."
+      },
+      "fr": {
+        "prompt": "Château de Neuschwanstein",
+        "hint": "C'est un château de conte de fées au pied des Alpes, celui du cygne.",
+        "fact": "C'est le modèle du château de la Belle au bois dormant de Disneyland."
+      }
+    }
+  },
+  {
+    "id": "land_tur",
+    "category": "landmarks",
+    "emoji": "🕌",
+    "prompt": "아야 소피아 & 카파도키아",
+    "promptEn": "Hagia Sophia & Cappadocia",
+    "countryId": "TUR",
+    "lat": 38.6374,
+    "lng": 35.7617,
+    "continent": "아시아/유럽",
+    "hint": "열기구가 뜨는 기암괴석 계곡과 비잔틴 대성당이 유명해요.",
+    "fact": "카파도키아에는 고대 사람들이 바위를 파서 만든 지하 도시가 있습니다.",
+    "imageAsset": "assets/images/landmarks/land_tur.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A valley of rock formations where hot air balloons float, with a Byzantine cathedral.",
+        "fact": "Cappadocia also has underground cities carved into rock by ancient people."
+      },
+      "ja": {
+        "prompt": "アヤソフィア＆カッパドキア",
+        "hint": "熱気球が浮かぶ奇岩の谷とビザンチン様式の大聖堂が有名です。",
+        "fact": "カッパドキアには古代の人々が岩を掘って作った地下都市があります。"
+      },
+      "zh": {
+        "prompt": "圣索菲亚大教堂与卡帕多奇亚",
+        "hint": "热气球升起的奇岩怪石山谷和拜占庭大教堂闻名。",
+        "fact": "卡帕多奇亚有古代人在岩石中开凿的地下城市。"
+      },
+      "es": {
+        "prompt": "Santa Sofía y Capadocia",
+        "hint": "Es famoso por su valle de formaciones rocosas con globos aerostáticos y su gran basílica bizantina.",
+        "fact": "En Capadocia hay ciudades subterráneas excavadas en la roca por los pueblos antiguos."
+      },
+      "fr": {
+        "prompt": "Sainte-Sophie et Cappadoce",
+        "hint": "Sa vallée de rochers étranges, ses montgolfières et sa cathédrale byzantine sont célèbres.",
+        "fact": "En Cappadoce, il existe des villes souterraines creusées dans la roche par les peuples antiques."
+      }
+    }
+  },
+  {
+    "id": "land_rus",
+    "category": "landmarks",
+    "emoji": "⛪",
+    "prompt": "성 바실리 대성당 & 붉은 광장",
+    "promptEn": "Saint Basil's Cathedral",
+    "countryId": "RUS",
+    "lat": 59.6423,
+    "lng": 94.1291,
+    "continent": "유럽/아시아",
+    "hint": "알록달록한 양파 모양 돔 지붕이 인상적인 광장의 랜드마크예요.",
+    "fact": "모스크바 중심부에 16세기 중반 완공된 대표 건축물입니다.",
+    "imageAsset": "assets/images/landmarks/land_rus.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "The landmark of a square with colorful onion-shaped domes.",
+        "fact": "It is the signature building in the center of Moscow, completed in the mid-16th century."
+      },
+      "ja": {
+        "prompt": "聖ワシリイ大聖堂＆赤の広場",
+        "hint": "色とりどりのタマネギ形のドーム屋根が印象的な広場のランドマークです。",
+        "fact": "モスクワの中心部にある16世紀半ばに完成した代表的な建築物です。"
+      },
+      "zh": {
+        "prompt": "圣瓦西里大教堂与红场",
+        "hint": "色彩缤纷的洋葱形圆顶是广场上令人印象深刻的地标。",
+        "fact": "是位于莫斯科市中心、16世纪中叶竣工的代表建筑。"
+      },
+      "es": {
+        "prompt": "Catedral de San Basilio",
+        "hint": "Es el monumento de la plaza, con sus llamativas cúpulas en forma de cebolla de colores.",
+        "fact": "Es un edificio emblemático del centro de Moscú, terminado a mediados del siglo XVI."
+      },
+      "fr": {
+        "prompt": "Cathédrale Saint-Basile",
+        "hint": "C'est un monument de la place, reconnaissable à ses dômes en forme d'oignon colorés.",
+        "fact": "C'est l'édifice emblématique du centre de Moscou, achevé au milieu du XVIe siècle."
+      }
+    }
+  },
+  {
+    "id": "land_mex",
+    "category": "landmarks",
+    "emoji": "🔺",
+    "prompt": "치첸이트사 (Chichén Itzá)",
+    "promptEn": "Chichén Itzá",
+    "countryId": "MEX",
+    "lat": 24.0426,
+    "lng": -102.9225,
+    "continent": "북아메리카",
+    "hint": "유카탄 반도에 자리한 고대 마야 문명의 계단식 피라미드예요.",
+    "fact": "춘분과 추분에는 계단에 뱀 모양의 그림자가 내려오는 장관이 펼쳐집니다.",
+    "imageAsset": "assets/images/landmarks/land_mex.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "An ancient Maya step pyramid on the Yucatán Peninsula.",
+        "fact": "On the spring and autumn equinoxes, a snake-shaped shadow descends the steps in a spectacular sight."
+      },
+      "ja": {
+        "prompt": "チチェン・イッツァ",
+        "hint": "ユカタン半島にある古代マヤ文明の階段式ピラミッドです。",
+        "fact": "春分と秋分には階段にヘビの形の影が降りる光景が広がります。"
+      },
+      "zh": {
+        "prompt": "奇琴伊察",
+        "hint": "位于尤卡坦半岛的古代玛雅文明阶梯金字塔。",
+        "fact": "春分和秋分时，台阶上会出现蛇形影子的壮观景象。"
+      },
+      "es": {
+        "prompt": "Chichén Itzá",
+        "hint": "Es una pirámide escalonada de la antigua civilización maya en la península de Yucatán.",
+        "fact": "En los equinoccios de primavera y otoño, una sombra en forma de serpiente desciende por las escalinatas."
+      },
+      "fr": {
+        "prompt": "Chichén Itzá",
+        "hint": "C'est une pyramide à degrés de l'ancienne civilisation maya, dans la péninsule du Yucatán.",
+        "fact": "Aux équinoxes de printemps et d'automne, l'ombre d'un serpent descend les marches."
+      }
+    }
+  },
+  {
+    "id": "land_can",
+    "category": "landmarks",
+    "emoji": "🌊",
+    "prompt": "나이아가라 폭포 & 밴프",
+    "promptEn": "Niagara Falls & Banff",
+    "countryId": "CAN",
+    "lat": 60.3131,
+    "lng": -94.4703,
+    "continent": "북아메리카",
+    "hint": "거대한 말발굽 모양 폭포와 에메랄드빛 로키 산맥 호수가 유명해요.",
+    "fact": "말발굽 폭포는 매초 약 2,400톤의 물이 쏟아져 내립니다.",
+    "imageAsset": "assets/images/landmarks/land_can.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A giant horseshoe-shaped waterfall and an emerald lake in the Rocky Mountains.",
+        "fact": "About 2,400 tons of water pour over the Horseshoe Falls every second."
+      },
+      "ja": {
+        "prompt": "ナイアガラの滝＆バンフ",
+        "hint": "巨大な馬蹄形の滝とエメラルド色のロッキー山脈の湖が有名です。",
+        "fact": "馬蹄形の滝では毎秒約2,400トンの水が流れ落ちます。"
+      },
+      "zh": {
+        "prompt": "尼亚加拉瀑布与班夫",
+        "hint": "巨大的马蹄形瀑布和翡翠色的落基山脉湖泊闻名。",
+        "fact": "马蹄瀑布每秒约有2400吨水倾泻而下。"
+      },
+      "es": {
+        "prompt": "Cataratas del Niágara y Banff",
+        "hint": "Son famosas la enorme catarata en forma de herradura y el lago esmeralda de las Rocosas.",
+        "fact": "Por la catarata de la Herradura caen unas 2 400 toneladas de agua por segundo."
+      },
+      "fr": {
+        "prompt": "Chutes du Niagara et Banff",
+        "hint": "Ses chutes en fer à cheval et son lac émeraude des Rocheuses sont célèbres.",
+        "fact": "Les chutes du Fer à cheval déversent environ 2 400 tonnes d'eau par seconde."
+      }
+    }
+  },
+  {
+    "id": "land_che",
+    "category": "landmarks",
+    "emoji": "🏔️",
+    "prompt": "마터호른 & 융프라우",
+    "promptEn": "Matterhorn & Jungfraujoch",
+    "countryId": "CHE",
+    "lat": 46.7318,
+    "lng": 8.3082,
+    "continent": "유럽",
+    "hint": "삼각형 피라미드 모양의 알프스 명봉이 초콜릿 포장지에도 그려져 있어요.",
+    "fact": "융프라우요흐 역은 해발 3,454m로 유럽에서 가장 높은 기차역입니다.",
+    "imageAsset": "assets/images/landmarks/land_che.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A pyramid-shaped Alpine peak also pictured on a chocolate wrapper.",
+        "fact": "Jungfraujoch station, at 3,454 meters, is the highest railway station in Europe."
+      },
+      "ja": {
+        "prompt": "マッターホルン＆ユングフラウ",
+        "hint": "三角形のピラミッド形をしたアルプスの名峰がチョコレートのパッケージにも描かれています。",
+        "fact": "ユングフラウヨッホ駅は標高3,454mで、ヨーロッパで最も高い鉄道駅です。"
+      },
+      "zh": {
+        "prompt": "马特洪峰与少女峰",
+        "hint": "三角形金字塔形的阿尔卑斯名峰，也绘在巧克力包装上。",
+        "fact": "少女峰站海拔3454米，是欧洲最高的火车站。"
+      },
+      "es": {
+        "prompt": "Matterhorn y Jungfraujoch",
+        "hint": "Es el famoso pico alpino en forma de pirámide triangular que también aparece en un envoltorio de chocolate.",
+        "fact": "La estación de Jungfraujoch, a 3 454 m, es la estación de tren más alta de Europa."
+      },
+      "fr": {
+        "prompt": "Cervin et Jungfraujoch",
+        "hint": "C'est un célèbre sommet alpin en forme de pyramide triangulaire, aussi dessiné sur un emballage de chocolat.",
+        "fact": "La gare de Jungfraujoch, à 3 454 m d'altitude, est la plus haute gare d'Europe."
+      }
+    }
+  },
+  {
+    "id": "land_tza",
+    "category": "landmarks",
+    "emoji": "🏔️",
+    "prompt": "킬리만자로 산 & 세렝게티",
+    "promptEn": "Mount Kilimanjaro & Serengeti",
+    "countryId": "TZA",
+    "lat": -6.6061,
+    "lng": 34.4066,
+    "continent": "아프리카",
+    "hint": "적도 근처지만 정상에 만년설이 덮여 있는 아프리카 최고봉이에요.",
+    "fact": "해발 5,895m로 세계에서 가장 높은 독립 화산입니다.",
+    "imageAsset": "assets/images/landmarks/land_tza.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "Africa's highest peak, snow-capped despite being near the equator.",
+        "fact": "At 5,895 meters, it is the highest free-standing mountain in the world."
+      },
+      "ja": {
+        "prompt": "キリマンジャロ山＆セレンゲティ",
+        "hint": "赤道の近くでありながら、頂上に万年雪をいただくアフリカ最高峰です。",
+        "fact": "標高5,895mで、世界で最も高い独立した火山です。"
+      },
+      "zh": {
+        "prompt": "乞力马扎罗山与塞伦盖蒂",
+        "hint": "靠近赤道但山顶覆盖万年积雪的非洲最高峰。",
+        "fact": "海拔5895米，是世界上最高的独立火山。"
+      },
+      "es": {
+        "prompt": "Monte Kilimanjaro y Serengueti",
+        "hint": "Es la montaña más alta de África, con nieve perpetua en la cima aunque está cerca del ecuador.",
+        "fact": "Con 5 895 m, es el volcán independiente más alto del mundo."
+      },
+      "fr": {
+        "prompt": "Mont Kilimandjaro et Serengeti",
+        "hint": "Bien que proche de l'équateur, son sommet est couvert de neiges éternelles : c'est le plus haut sommet d'Afrique.",
+        "fact": "Avec ses 5 895 m, c'est le plus haut volcan isolé du monde."
+      }
+    }
+  },
+  {
+    "id": "land_zmb",
+    "category": "landmarks",
+    "emoji": "🌊",
+    "prompt": "빅토리아 폭포",
+    "promptEn": "Victoria Falls",
+    "countryId": "ZMB",
+    "lat": -12.5062,
+    "lng": 28.7959,
+    "continent": "아프리카",
+    "hint": "현지어로 '천둥 치는 연기'라 불리는 세계 3대 폭포예요.",
+    "fact": "물보라가 20km 밖에서도 보일 만큼 압도적인 규모를 자랑합니다.",
+    "imageAsset": "assets/images/landmarks/land_zmb.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A waterfall called 'the smoke that thunders' in the local language, one of the world's three great falls.",
+        "fact": "The spray is so immense that it can be seen from 20 km away."
+      },
+      "ja": {
+        "prompt": "ビクトリアの滝",
+        "hint": "現地の言葉で「雷鳴の煙」と呼ばれる世界三大瀑布の一つです。",
+        "fact": "水しぶきが20km先からも見えるほど圧倒的な規模を誇ります。"
+      },
+      "zh": {
+        "prompt": "维多利亚瀑布",
+        "hint": "当地语中被称为“雷鸣之烟”的世界三大瀑布之一。",
+        "fact": "水雾在20公里外都能看到，规模惊人。"
+      },
+      "es": {
+        "prompt": "Cataratas Victoria",
+        "hint": "Es una de las tres cataratas más grandes del mundo, llamada en la lengua local 'el humo que truena'.",
+        "fact": "Su cortina de agua es tan impresionante que se ve desde 20 km de distancia."
+      },
+      "fr": {
+        "prompt": "Chutes Victoria",
+        "hint": "Dans la langue locale, on l'appelle la « fumée qui gronde » : c'est l'une des trois plus grandes chutes du monde.",
+        "fact": "Son panache d'eau est visible à 20 km de distance, tant son ampleur est impressionnante."
+      }
+    }
+  },
+  {
+    "id": "land_bol",
+    "category": "landmarks",
+    "emoji": "🪞",
+    "prompt": "우유니 소금사막",
+    "promptEn": "Salar de Uyuni",
+    "countryId": "BOL",
+    "lat": -16.5352,
+    "lng": -65.1471,
+    "continent": "남아메리카",
+    "hint": "비가 오면 하늘을 그대로 비추는 '세상에서 가장 큰 거울'이 돼요.",
+    "fact": "해발 3,656m 안데스 고원에 펼쳐진 세계 최대 소금 평원입니다.",
+    "imageAsset": "assets/images/landmarks/land_bol.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "When it rains, it becomes the 'world's largest mirror', reflecting the sky.",
+        "fact": "It is the world's largest salt flat, spread across the Andean plateau at 3,656 meters."
+      },
+      "ja": {
+        "prompt": "ウユニ塩湖",
+        "hint": "雨が降ると空をそのまま映し出す「世界最大の鏡」になります。",
+        "fact": "標高3,656mのアンデス高原に広がる世界最大の塩原です。"
+      },
+      "zh": {
+        "prompt": "乌尤尼盐沼",
+        "hint": "下雨时会原样映出天空，成为“世界上最大的镜子”。",
+        "fact": "是海拔3656米安第斯高原上展开的世界最大盐原。"
+      },
+      "es": {
+        "prompt": "Salar de Uyuni",
+        "hint": "Cuando llueve, se convierte en el 'espejo más grande del mundo' que refleja el cielo.",
+        "fact": "Es el salar más grande del mundo, en el altiplano andino, a 3 656 m."
+      },
+      "fr": {
+        "prompt": "Salar d'Uyuni",
+        "hint": "Quand il pleut, il devient le « plus grand miroir du monde », qui reflète le ciel.",
+        "fact": "C'est le plus grand désert de sel du monde, à 3 656 m d'altitude sur le plateau andin."
+      }
+    }
+  },
+  {
+    "id": "land_arg",
+    "category": "landmarks",
+    "emoji": "🌊",
+    "prompt": "이구아수 폭포 & 페리토 모레노 빙하",
+    "promptEn": "Iguazu Falls & Perito Moreno",
+    "countryId": "ARG",
+    "lat": -36.2463,
+    "lng": -65.3933,
+    "continent": "남아메리카",
+    "hint": "남미의 거대한 빙하와 '악마의 목구멍' 폭포가 장관이에요.",
+    "fact": "페리토 모레노 빙하는 지금도 매일 전진하며 빙벽이 무너지는 장면을 볼 수 있습니다.",
+    "imageAsset": "assets/images/landmarks/land_arg.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "South America's huge glacier and the 'Devil's Throat' waterfall.",
+        "fact": "The Perito Moreno Glacier still advances every day, and you can watch chunks of ice wall collapse."
+      },
+      "ja": {
+        "prompt": "イグアスの滝＆ペリト・モレノ氷河",
+        "hint": "南米の巨大な氷河と「悪魔の喉笛」と呼ばれる滝が壮観です。",
+        "fact": "ペリト・モレノ氷河は今も毎日少しずつ前進し、氷壁が崩れる様子を見ることができます。"
+      },
+      "zh": {
+        "prompt": "伊瓜苏瀑布与莫雷诺冰川",
+        "hint": "南美巨大的冰川和“魔鬼之喉”瀑布蔚为壮观。",
+        "fact": "莫雷诺冰川至今仍每天向前推进，可以看到冰壁崩塌的场面。"
+      },
+      "es": {
+        "prompt": "Cataratas del Iguazú y glaciar Perito Moreno",
+        "hint": "Son espectaculares el gran glaciar sudamericano y la catarata de la 'Garganta del Diablo'.",
+        "fact": "El glaciar Perito Moreno sigue avanzando cada día y se puede ver cómo se desploman sus paredes de hielo."
+      },
+      "fr": {
+        "prompt": "Chutes d'Iguazú et glacier Perito Moreno",
+        "hint": "Ses immenses glaciers et ses chutes de la « gorge du diable » sont spectaculaires.",
+        "fact": "Le glacier Perito Moreno avance encore chaque jour, et l'on peut voir ses parois de glace s'effondrer."
+      }
+    }
+  },
+  {
+    "id": "land_isl",
+    "category": "landmarks",
+    "emoji": "♨️",
+    "prompt": "블루라군 & 굴포스 폭포",
+    "promptEn": "Blue Lagoon & Gullfoss",
+    "countryId": "ISL",
+    "lat": 65.3204,
+    "lng": -19.874,
+    "continent": "유럽",
+    "hint": "우윳빛 지열 온천과 거대한 황금 폭포, 오로라가 유명해요.",
+    "fact": "국토의 지열 에너지를 활용해 난방과 온천을 친환경적으로 이용합니다.",
+    "imageAsset": "assets/images/landmarks/land_isl.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "Milky geothermal hot springs, a huge golden waterfall, and the aurora.",
+        "fact": "The country uses its geothermal energy to heat homes and hot springs in an eco-friendly way."
+      },
+      "ja": {
+        "prompt": "ブルーラグーン＆グルフォスの滝",
+        "hint": "乳白色の地熱温泉と巨大な黄金の滝、オーロラが有名です。",
+        "fact": "国土の地熱エネルギーを活用し、暖房や温泉を環境にやさしく利用しています。"
+      },
+      "zh": {
+        "prompt": "蓝湖与黄金瀑布",
+        "hint": "乳白色的地热温泉、巨大的黄金瀑布和极光闻名。",
+        "fact": "利用国土的地热能源，环保地用于供暖和温泉。"
+      },
+      "es": {
+        "prompt": "Laguna Azul y cascada Gullfoss",
+        "hint": "Son famosos el lago geotérmico de aguas lechosas, la gran catarata dorada y las auroras.",
+        "fact": "Aprovecha la energía geotérmica del país para la calefacción y las aguas termales de forma ecológica."
+      },
+      "fr": {
+        "prompt": "Lagon bleu et chute de Gullfoss",
+        "hint": "Ses sources chaudes laiteuses, sa grande chute dorée et ses aurores boréales sont célèbres.",
+        "fact": "Le pays utilise l'énergie géothermique pour le chauffage et les bains, de façon écologique."
+      }
+    }
+  },
+  {
+    "id": "land_nor",
+    "category": "landmarks",
+    "emoji": "⛰️",
+    "prompt": "트롤퉁가 & 게이랑에르 피오르드",
+    "promptEn": "Trolltunga & Geirangerfjord",
+    "countryId": "NOR",
+    "lat": 65.2495,
+    "lng": 15.107,
+    "continent": "유럽",
+    "hint": "절벽에서 수평으로 튀어나온 '트롤의 혀' 바위와 빙하 협곡이에요.",
+    "fact": "빙하가 깎아 만든 깊은 U자형 해안 피오르드는 유네스코 세계자연유산입니다.",
+    "imageAsset": "assets/images/landmarks/land_nor.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A rock jutting out like a 'troll's tongue' from a cliff, with glacial fjords.",
+        "fact": "The deep U-shaped coastal fjords carved by glaciers are a UNESCO World Natural Heritage site."
+      },
+      "ja": {
+        "prompt": "トロルツンガ＆ガイランゲルフィヨルド",
+        "hint": "崖から水平に突き出した「トロルの舌」と呼ばれる岩と、氷河の峡谷です。",
+        "fact": "氷河が削って作った深いU字型の海岸フィヨルドはユネスコの世界自然遺産です。"
+      },
+      "zh": {
+        "prompt": "巨魔之舌与盖朗厄尔峡湾",
+        "hint": "从悬崖水平伸出的“巨魔之舌”岩石和冰川峡谷。",
+        "fact": "冰川切割而成的深U形海岸峡湾是联合国教科文组织世界自然遗产。"
+      },
+      "es": {
+        "prompt": "Trolltunga y fiordo de Geiranger",
+        "hint": "Es la roca de la 'lengua del troll' que sobresale horizontalmente del acantilado, con fiordos glaciares.",
+        "fact": "Los profundos fiordos costeros en forma de U, excavados por los glaciares, son Patrimonio Natural Mundial de la UNESCO."
+      },
+      "fr": {
+        "prompt": "Trolltunga et fjord de Geiranger",
+        "hint": "C'est le rocher de la « langue du troll », qui surplombe la falaise, et un fjord glaciaire.",
+        "fact": "Les fjords profonds en forme de U, creusés par les glaciers, sont inscrits au patrimoine naturel mondial de l'UNESCO."
+      }
+    }
+  },
+  {
+    "id": "land_nld",
+    "category": "landmarks",
+    "emoji": "🌬️",
+    "prompt": "킨데르데이크 풍차 마을",
+    "promptEn": "Kinderdijk Windmills",
+    "countryId": "NLD",
+    "lat": 51.8173,
+    "lng": 5.5851,
+    "continent": "유럽",
+    "hint": "운하 옆으로 19개의 전통 풍차가 나란히 서 있는 풍경이 유명해요.",
+    "fact": "해수면보다 낮은 땅의 물을 퍼내기 위해 18세기에 세운 풍차들입니다.",
+    "imageAsset": "assets/images/landmarks/land_nld.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A landscape of 19 traditional windmills lined up beside a canal.",
+        "fact": "These windmills were built in the 18th century to pump water out of land below sea level."
+      },
+      "ja": {
+        "prompt": "キンデルダイクの風車群",
+        "hint": "運河のそばに19基の伝統的な風車が並ぶ風景が有名です。",
+        "fact": "海面より低い土地の水をくみ上げるため、18世紀に建てられた風車です。"
+      },
+      "zh": {
+        "prompt": "小孩堤防风车村",
+        "hint": "运河旁19座传统风车并排而立的风景闻名。",
+        "fact": "是18世纪为抽出低于海平面的土地积水而建的风车。"
+      },
+      "es": {
+        "prompt": "Molinos de Kinderdijk",
+        "hint": "Es famoso el paisaje de 19 molinos tradicionales junto al canal.",
+        "fact": "Son molinos construidos en el siglo XVIII para drenar el agua de las tierras bajo el nivel del mar."
+      },
+      "fr": {
+        "prompt": "Moulins de Kinderdijk",
+        "hint": "Son paysage célèbre est une rangée de 19 moulins traditionnels le long du canal.",
+        "fact": "Ces moulins ont été construits au XVIIIe siècle pour pomper l'eau des terres situées sous le niveau de la mer."
+      }
+    }
+  },
+  {
+    "id": "land_bel",
+    "category": "landmarks",
+    "emoji": "🏛️",
+    "prompt": "그랑플라스 & 오줌싸개 동상",
+    "promptEn": "Grand-Place & Manneken Pis",
+    "countryId": "BEL",
+    "lat": 50.6015,
+    "lng": 4.7161,
+    "continent": "유럽",
+    "hint": "황금빛 길드 하우스로 둘러싸인 유럽에서 가장 아름다운 광장이에요.",
+    "fact": "2년마다 광장 바닥을 수십만 송이 생화로 덮는 플라워 카펫 축제가 열립니다.",
+    "imageAsset": "assets/images/landmarks/land_bel.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "The most beautiful square in Europe, ringed by golden guild houses.",
+        "fact": "Every two years, the square is covered with a flower carpet of hundreds of thousands of fresh flowers."
+      },
+      "ja": {
+        "prompt": "グラン＝プラス＆小便小僧",
+        "hint": "金色のギルドハウスに囲まれた、ヨーロッパで最も美しい広場です。",
+        "fact": "2年に一度、広場の地面を数十万輪の生花で覆うフラワーカーペット祭りが開かれます。"
+      },
+      "zh": {
+        "prompt": "布鲁塞尔大广场与尿尿小童像",
+        "hint": "被金色行会建筑环绕的欧洲最美广场。",
+        "fact": "每两年举办一次花毯节，用数十万朵鲜花铺满广场地面。"
+      },
+      "es": {
+        "prompt": "Grand-Place y Manneken Pis",
+        "hint": "Es la plaza más bonita de Europa, rodeada de casas gremiales doradas.",
+        "fact": "Cada dos años se celebra el festival de la alfombra de flores, que cubre el suelo de la plaza con cientos de miles de flores."
+      },
+      "fr": {
+        "prompt": "Grand-Place et Manneken-Pis",
+        "hint": "C'est la plus belle place d'Europe, entourée de maisons de corporations dorées.",
+        "fact": "Tous les deux ans, le sol de la place est recouvert d'un tapis de centaines de milliers de fleurs fraîches."
+      }
+    }
+  },
+  {
+    "id": "land_cze",
+    "category": "landmarks",
+    "emoji": "🌉",
+    "prompt": "카를교 & 프라하 성",
+    "promptEn": "Charles Bridge & Prague Castle",
+    "countryId": "CZE",
+    "lat": 49.8761,
+    "lng": 15.4362,
+    "continent": "유럽",
+    "hint": "블타바 강 위에 30개의 성인 조각상이 늘어선 중세 돌다리예요.",
+    "fact": "프라하 성은 기네스북에 오른 세계에서 가장 큰 고대 성 단지입니다.",
+    "imageAsset": "assets/images/landmarks/land_cze.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A medieval stone bridge over the Vltava River, lined with 30 statues of saints.",
+        "fact": "Prague Castle is the world's largest ancient castle complex, listed in the Guinness Book of Records."
+      },
+      "ja": {
+        "prompt": "カレル橋＆プラハ城",
+        "hint": "ヴルタヴァ川の上に30体の聖人像が並ぶ中世の石橋です。",
+        "fact": "プラハ城はギネスブックに載る世界最大の古代の城郭です。"
+      },
+      "zh": {
+        "prompt": "查理大桥与布拉格城堡",
+        "hint": "伏尔塔瓦河上排列着30座圣人雕像的中世纪石桥。",
+        "fact": "布拉格城堡是载入吉尼斯世界纪录的世界最大古代城堡群。"
+      },
+      "es": {
+        "prompt": "Puente de Carlos y Castillo de Praga",
+        "hint": "Es un puente medieval de piedra sobre el río Moldava, con 30 estatuas de santos.",
+        "fact": "El castillo de Praga es el complejo de castillo antiguo más grande del mundo, según el Libro Guinness."
+      },
+      "fr": {
+        "prompt": "Pont Charles et château de Prague",
+        "hint": "C'est un pont de pierre médiéval sur la Vltava, bordé de 30 statues de saints.",
+        "fact": "Le château de Prague est le plus grand complexe de château ancien au monde, selon le Guinness Book."
+      }
+    }
+  },
+  {
+    "id": "land_hun",
+    "category": "landmarks",
+    "emoji": "🏛️",
+    "prompt": "부다페스트 국회의사당",
+    "promptEn": "Hungarian Parliament Building",
+    "countryId": "HUN",
+    "lat": 47.2339,
+    "lng": 19.4114,
+    "continent": "유럽",
+    "hint": "다뉴브 강변에서 황금빛 야경으로 빛나는 신고딕 건축물이에요.",
+    "fact": "건물 내부 장식에 약 40kg의 순금이 사용됐습니다.",
+    "imageAsset": "assets/images/landmarks/land_hun.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A neo-Gothic building on the Danube River, glowing golden at night.",
+        "fact": "About 40 kg of pure gold was used in the building's interior decoration."
+      },
+      "ja": {
+        "prompt": "ブダペスト国会議事堂",
+        "hint": "ドナウ川沿いで黄金色の夜景に輝くネオゴシック様式の建築物です。",
+        "fact": "建物の内部装飾に約40kgの純金が使われました。"
+      },
+      "zh": {
+        "prompt": "布达佩斯国会大厦",
+        "hint": "在多瑙河畔以金色夜景闪耀的新哥特式建筑。",
+        "fact": "建筑内部装饰用了约40公斤纯金。"
+      },
+      "es": {
+        "prompt": "Parlamento de Budapest",
+        "hint": "Es un edificio neogótico que brilla con su iluminación dorada junto al Danubio.",
+        "fact": "En su decoración interior se usaron unos 40 kg de oro puro."
+      },
+      "fr": {
+        "prompt": "Parlement de Budapest",
+        "hint": "C'est un bâtiment néo-gothique qui brille d'une lumière dorée sur les rives du Danube.",
+        "fact": "Environ 40 kg d'or pur ont été utilisés pour sa décoration intérieure."
+      }
+    }
+  },
+  {
+    "id": "land_hrv",
+    "category": "landmarks",
+    "emoji": "🏰",
+    "prompt": "두브로브니크 성벽 & 플리트비체",
+    "promptEn": "Dubrovnik Walls & Plitvice",
+    "countryId": "HRV",
+    "lat": 45.1198,
+    "lng": 16.5781,
+    "continent": "유럽",
+    "hint": "푸른 아드리아해와 주황색 지붕이 어우러진 중세 성곽 도시예요.",
+    "fact": "드라마 왕좌의 게임 '킹스랜딩' 촬영지로 전 세계에 알려졌습니다.",
+    "imageAsset": "assets/images/landmarks/land_hrv.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A medieval walled city of orange rooftops by the blue Adriatic Sea.",
+        "fact": "It became known worldwide as the filming location for 'King's Landing' in the drama Game of Thrones."
+      },
+      "ja": {
+        "prompt": "ドゥブロヴニクの城壁＆プリトヴィツェ",
+        "hint": "青いアドリア海とオレンジ色の屋根が調和する中世の城壁都市です。",
+        "fact": "ドラマ『ゲーム・オブ・スローンズ』の「キングズ・ランディング」の撮影地として世界中に知られています。"
+      },
+      "zh": {
+        "prompt": "杜布罗夫尼克城墙与普利特维采",
+        "hint": "碧蓝的亚得里亚海与橙色屋顶交融的中世纪城墙城市。",
+        "fact": "作为电视剧《权力的游戏》中“君临城”的拍摄地闻名世界。"
+      },
+      "es": {
+        "prompt": "Murallas de Dubrovnik y Plitvice",
+        "hint": "Es una ciudad medieval amurallada donde se mezclan el mar Adriático azul y los tejados naranjas.",
+        "fact": "Se hizo famosa en todo el mundo como 'Desembarco del Rey', escenario de la serie Juego de Tronos."
+      },
+      "fr": {
+        "prompt": "Remparts de Dubrovnik et Plitvice",
+        "hint": "C'est une ville médiévale fortifiée, entre la mer Adriatique bleue et les toits orange.",
+        "fact": "Elle est devenue célèbre dans le monde entier comme lieu de tournage de Port-Réal dans Game of Thrones."
+      }
+    }
+  },
+  {
+    "id": "land_vnm",
+    "category": "landmarks",
+    "emoji": "⛵",
+    "prompt": "하롱베이 (Ha Long Bay)",
+    "promptEn": "Ha Long Bay",
+    "countryId": "VNM",
+    "lat": 16.6007,
+    "lng": 106.0806,
+    "continent": "아시아",
+    "hint": "에메랄드빛 바다 위에 1,600개 이상의 석회암 기암괴석이 떠 있어요.",
+    "fact": "'용이 내려온 만'이라는 뜻으로 유네스코 세계자연유산입니다.",
+    "imageAsset": "assets/images/landmarks/land_vnm.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "More than 1,600 limestone karst islets floating on an emerald sea.",
+        "fact": "Its name means 'the bay where the dragon descended', and it is a UNESCO World Natural Heritage site."
+      },
+      "ja": {
+        "prompt": "ハロン湾",
+        "hint": "エメラルド色の海の上に1,600以上の石灰岩の奇岩が浮かんでいます。",
+        "fact": "「龍が降りてきた湾」という意味で、ユネスコの世界自然遺産です。"
+      },
+      "zh": {
+        "prompt": "下龙湾",
+        "hint": "翡翠色海面上漂浮着1600多个石灰岩奇峰。",
+        "fact": "意为“龙降临的海湾”，是联合国教科文组织世界自然遗产。"
+      },
+      "es": {
+        "prompt": "Bahía de Ha Long",
+        "hint": "Son más de 1 600 islotes de caliza que flotan sobre un mar esmeralda.",
+        "fact": "Su nombre significa 'la bahía donde descendió el dragón' y es Patrimonio Natural Mundial de la UNESCO."
+      },
+      "fr": {
+        "prompt": "Baie d'Ha Long",
+        "hint": "Plus de 1 600 pitons calcaires émergent d'une mer émeraude.",
+        "fact": "Son nom signifie « baie où est descendu le dragon » : c'est un site du patrimoine naturel mondial de l'UNESCO."
+      }
+    }
+  },
+  {
+    "id": "land_idn",
+    "category": "landmarks",
+    "emoji": "🛕",
+    "prompt": "보로부두르 사원 & 발리",
+    "promptEn": "Borobudur Temple & Bali",
+    "countryId": "IDN",
+    "lat": 0.0564,
+    "lng": 101.4396,
+    "continent": "아시아",
+    "hint": "자바 섬에 세워진 세계 최대 규모의 불교 유적지예요.",
+    "fact": "9세기에 화산암 200만 개를 쌓아 만든 거대한 계단식 사원입니다.",
+    "imageAsset": "assets/images/landmarks/land_idn.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "The world's largest Buddhist site, built on the island of Java.",
+        "fact": "It is a huge terraced temple built in the 9th century from 2 million volcanic stones."
+      },
+      "ja": {
+        "prompt": "ボロブドゥール寺院＆バリ",
+        "hint": "ジャワ島に建てられた世界最大規模の仏教遺跡です。",
+        "fact": "9世紀に火山岩200万個を積み上げて作った巨大な階段式の寺院です。"
+      },
+      "zh": {
+        "prompt": "婆罗浮屠与巴厘岛",
+        "hint": "建在爪哇岛的世界最大规模佛教遗址。",
+        "fact": "9世纪用200万块火山岩堆砌而成的巨大阶梯式寺庙。"
+      },
+      "es": {
+        "prompt": "Templo de Borobudur y Bali",
+        "hint": "Es el monumento budista más grande del mundo, construido en la isla de Java.",
+        "fact": "Es un enorme templo escalonado del siglo IX, construido con 2 millones de rocas volcánicas."
+      },
+      "fr": {
+        "prompt": "Temple de Borobudur et Bali",
+        "hint": "C'est le plus grand site bouddhique du monde, construit sur l'île de Java.",
+        "fact": "C'est un immense temple en terrasses, construit au IXe siècle avec 2 millions de roches volcaniques."
+      }
+    }
+  },
+  {
+    "id": "land_mys",
+    "category": "landmarks",
+    "emoji": "🏙️",
+    "prompt": "페트로나스 트윈 타워",
+    "promptEn": "Petronas Twin Towers",
+    "countryId": "MYS",
+    "lat": 3.6917,
+    "lng": 114.7798,
+    "continent": "아시아",
+    "hint": "하늘 다리(스카이브리지)로 연결된 높이 452m의 쌍둥이 빌딩이에요.",
+    "fact": "이슬람 기하학 별 문양을 평면 설계에 반영한 현대 건축의 아이콘입니다.",
+    "imageAsset": "assets/images/landmarks/land_mys.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "Twin 452-meter towers connected by a skybridge.",
+        "fact": "It reflects Islamic geometric star patterns in its floor plan design, an icon of modern architecture."
+      },
+      "ja": {
+        "prompt": "ペトロナスツインタワー",
+        "hint": "スカイブリッジでつながれた高さ452mのツインタワーです。",
+        "fact": "イスラム幾何学の星の文様を平面設計に取り入れた、現代建築のアイコンです。"
+      },
+      "zh": {
+        "prompt": "双子塔",
+        "hint": "由空中天桥连接、高452米的双子大楼。",
+        "fact": "把伊斯兰几何星形图案融入平面设计的现代建筑标志。"
+      },
+      "es": {
+        "prompt": "Torres Petronas",
+        "hint": "Son dos torres gemelas de 452 m unidas por un puente aéreo (skybridge).",
+        "fact": "Su diseño incorpora el motivo islámico de la estrella geométrica, un icono de la arquitectura moderna."
+      },
+      "fr": {
+        "prompt": "Tours jumelles Petronas",
+        "hint": "Ce sont des tours jumelles de 452 m, reliées par un pont suspendu, le Skybridge.",
+        "fact": "C'est une icône de l'architecture moderne, dont le plan reprend les motifs géométriques en étoile de l'islam."
+      }
+    }
+  },
+  {
+    "id": "land_sgp",
+    "category": "landmarks",
+    "emoji": "🏨",
+    "prompt": "마리나 베이 샌즈 & 가든스 바이 더 베이",
+    "promptEn": "Marina Bay Sands",
+    "countryId": "SGP",
+    "lat": 1.3667,
+    "lng": 103.8644,
+    "continent": "아시아",
+    "hint": "세 개의 빌딩 위에 배 모양의 인피니티 풀이 올라가 있어요.",
+    "fact": "야경이 화려한 초대형 인공 나무 '슈퍼트리'도 명물입니다.",
+    "imageAsset": "assets/images/landmarks/land_sgp.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "An infinity pool shaped like a ship sits atop three towers.",
+        "fact": "The giant artificial trees called 'Supertrees', glowing at night, are also a famous sight."
+      },
+      "ja": {
+        "prompt": "マリーナベイ・サンズ＆ガーデンズ・バイ・ザ・ベイ",
+        "hint": "3棟のビルの上に船の形のインフィニティプールがのっています。",
+        "fact": "夜景が華やかな超大型の人工の木「スーパーツリー」も名物です。"
+      },
+      "zh": {
+        "prompt": "滨海湾金沙与滨海湾花园",
+        "hint": "三栋大楼上架着船形无边泳池。",
+        "fact": "夜景华丽的超大型人造树“超级树”也是名胜。"
+      },
+      "es": {
+        "prompt": "Marina Bay Sands",
+        "hint": "Sobre tres edificios se levanta una piscina infinita en forma de barco.",
+        "fact": "También son famosas las 'superárboles', enormes árboles artificiales que brillan de noche."
+      },
+      "fr": {
+        "prompt": "Marina Bay Sands",
+        "hint": "Un bateau portant une piscine à débordement couronne trois tours.",
+        "fact": "Ses immenses arbres artificiels illuminés, les « Supertrees », sont aussi célèbres."
+      }
+    }
+  },
+  {
+    "id": "land_tha",
+    "category": "landmarks",
+    "emoji": "🛕",
+    "prompt": "왓 아룬 (새벽 사원) & 왕궁",
+    "promptEn": "Wat Arun & Grand Palace",
+    "countryId": "THA",
+    "lat": 13.7995,
+    "lng": 100.8187,
+    "continent": "아시아",
+    "hint": "차오프라야 강변에 도자기 조각으로 장식된 웅장한 불탑이 서 있어요.",
+    "fact": "해 질 녘과 새벽빛에 반짝이는 모습으로 '새벽 사원'이라 불립니다.",
+    "imageAsset": "assets/images/landmarks/land_tha.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A grand pagoda decorated with porcelain pieces stands on the Chao Phraya River.",
+        "fact": "It is called the 'Temple of Dawn' for the way it sparkles in the sunset and morning light."
+      },
+      "ja": {
+        "prompt": "ワット・アルン（暁の寺）＆王宮",
+        "hint": "チャオプラヤー川沿いに陶器の破片で装飾された壮大な仏塔が立っています。",
+        "fact": "夕日と夜明けの光にきらめく姿から「暁の寺」と呼ばれます。"
+      },
+      "zh": {
+        "prompt": "郑王庙与大皇宫",
+        "hint": "在湄南河畔装饰着陶瓷碎片的雄伟佛塔。",
+        "fact": "因在日落和黎明光线下闪耀而被称为“黎明寺”。"
+      },
+      "es": {
+        "prompt": "Wat Arun y Gran Palacio",
+        "hint": "Junto al río Chao Phraya se levanta una majestuosa torre decorada con piezas de cerámica.",
+        "fact": "Por cómo brilla al atardecer y al amanecer, lo llaman el 'templo del amanecer'."
+      },
+      "fr": {
+        "prompt": "Wat Arun et Grand Palais",
+        "hint": "Un grand stupa décoré de fragments de porcelaine se dresse sur les rives du Chao Phraya.",
+        "fact": "On l'appelle le « temple de l'aube » pour son éclat au coucher du soleil et à l'aube."
+      }
+    }
+  },
+  {
+    "id": "land_npl",
+    "category": "landmarks",
+    "emoji": "🏔️",
+    "prompt": "에베레스트 산 (Mount Everest)",
+    "promptEn": "Mount Everest",
+    "countryId": "NPL",
+    "lat": 28.0971,
+    "lng": 84.3227,
+    "continent": "아시아",
+    "hint": "해발 8,848.86m로 지구에서 가장 높은 산이에요.",
+    "fact": "현지에서는 '하늘의 이마'라는 뜻의 사가르마타로 부릅니다.",
+    "imageAsset": "assets/images/landmarks/land_npl.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "The highest mountain on Earth, at 8,848.86 meters.",
+        "fact": "Locally, it is called Sagarmatha, meaning 'forehead of the sky'."
+      },
+      "ja": {
+        "prompt": "エベレスト山",
+        "hint": "標高8,848.86mで、地球で最も高い山です。",
+        "fact": "現地では「天の額」という意味のサガルマータと呼ばれています。"
+      },
+      "zh": {
+        "prompt": "珠穆朗玛峰",
+        "hint": "海拔8848.86米、地球上最高的山。",
+        "fact": "当地称其为萨加玛塔，意为“天空之额”。"
+      },
+      "es": {
+        "prompt": "Monte Everest",
+        "hint": "Es la montaña más alta de la Tierra, con 8 848,86 m.",
+        "fact": "En la lengua local la llaman Sagarmatha, que significa 'la frente del cielo'."
+      },
+      "fr": {
+        "prompt": "Mont Everest",
+        "hint": "Avec ses 8 848,86 m, c'est la plus haute montagne de la Terre.",
+        "fact": "On l'appelle localement Sagarmatha, ce qui signifie « front du ciel »."
+      }
+    }
+  },
+  {
+    "id": "land_twn",
+    "category": "landmarks",
+    "emoji": "🏙️",
+    "prompt": "타이베이 101",
+    "promptEn": "Taipei 101",
+    "countryId": "TWN",
+    "lat": 23.6597,
+    "lng": 121.0053,
+    "continent": "아시아",
+    "hint": "대나무 마디 모양으로 8개 층씩 쌓아 올린 초고층 랜드마크예요.",
+    "fact": "태풍과 지진을 견디기 위해 660톤짜리 황금색 진자(댐퍼)가 매달려 있습니다.",
+    "imageAsset": "assets/images/landmarks/land_twn.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A super-tall landmark stacked in eight tiers, shaped like bamboo segments.",
+        "fact": "A 660-ton golden pendulum (damper) hangs inside to withstand typhoons and earthquakes."
+      },
+      "ja": {
+        "prompt": "台北101",
+        "hint": "竹の節のように8層ずつ積み上げられた超高層ランドマークです。",
+        "fact": "台風や地震に耐えるため、660トンの金色の振り子（ダンパー）が吊るされています。"
+      },
+      "zh": {
+        "prompt": "台北101",
+        "hint": "像竹节一样每8层叠起的超高层地标。",
+        "fact": "为抵御台风和地震，悬挂着660吨重的金色摆锤（阻尼器）。"
+      },
+      "es": {
+        "prompt": "Taipei 101",
+        "hint": "Es un rascacielos emblemático de pisos apilados de 8 en 8, como los nudos del bambú.",
+        "fact": "Para resistir tifones y terremotos, cuelga de él un péndulo dorado de 660 toneladas."
+      },
+      "fr": {
+        "prompt": "Taipei 101",
+        "hint": "C'est un gratte-ciel construit par étages de huit, en forme de segments de bambou.",
+        "fact": "Pour résister aux typhons et aux séismes, un pendule doré de 660 tonnes y est suspendu."
+      }
+    }
+  },
+  {
+    "id": "land_zaf",
+    "category": "landmarks",
+    "emoji": "⛰️",
+    "prompt": "테이블 마운틴 & 희망봉",
+    "promptEn": "Table Mountain & Cape of Good Hope",
+    "countryId": "ZAF",
+    "lat": -28.1576,
+    "lng": 24.3143,
+    "continent": "아프리카",
+    "hint": "산 정상이 식탁처럼 평평하게 깎여 있는 케이프타운의 상징이에요.",
+    "fact": "가끔 하얀 구름이 산 위를 덮으면 '테이블보'라고 부릅니다.",
+    "imageAsset": "assets/images/landmarks/land_zaf.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "The symbol of Cape Town, a mountain whose flat top looks like a table.",
+        "fact": "When white clouds cover the top, people call it the 'tablecloth'."
+      },
+      "ja": {
+        "prompt": "テーブルマウンテン＆喜望峰",
+        "hint": "山頂がテーブルのように平らに削られたケープタウンのシンボルです。",
+        "fact": "白い雲が山を覆うことがあり、その様子を「テーブルクロス」と呼びます。"
+      },
+      "zh": {
+        "prompt": "桌山与好望角",
+        "hint": "山顶像餐桌一样平坦削平的开普敦象征。",
+        "fact": "有时白云覆盖山顶，人们称之为“桌布”。"
+      },
+      "es": {
+        "prompt": "Montaña de la Mesa y cabo de Buena Esperanza",
+        "hint": "Es el símbolo de Ciudad del Cabo: una montaña cuya cima plana parece una mesa.",
+        "fact": "Cuando una nube blanca cubre la cima, la llaman el 'mantel'."
+      },
+      "fr": {
+        "prompt": "Montagne de la Table et cap de Bonne-Espérance",
+        "hint": "Son sommet plat comme une table est le symbole du Cap.",
+        "fact": "Quand un nuage blanc recouvre la montagne, on l'appelle la « nappe »."
+      }
+    }
+  },
+  {
+    "id": "land_mar",
+    "category": "landmarks",
+    "emoji": "🏘️",
+    "prompt": "셰프샤우엔 (블루 시티)",
+    "promptEn": "Chefchaouen",
+    "countryId": "MAR",
+    "lat": 28.5174,
+    "lng": -8.9883,
+    "continent": "아프리카",
+    "hint": "골목길과 집 벽면 전체가 온통 파란색으로 칠해진 산악 마을이에요.",
+    "fact": "리프 산맥 속에 자리한 사진 명소로 전 세계 여행객이 찾습니다.",
+    "imageAsset": "assets/images/landmarks/land_mar.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A mountain village where the alleyways and house walls are all painted blue.",
+        "fact": "A photo hotspot in the Rif Mountains, visited by travelers from all over the world."
+      },
+      "ja": {
+        "prompt": "シェフシャウエン（青い街）",
+        "hint": "路地や家の壁全体が青色に塗られた山間の村です。",
+        "fact": "リーフ山脈の中にある写真スポットで、世界中の旅行者が訪れます。"
+      },
+      "zh": {
+        "prompt": "舍夫沙万（蓝色之城）",
+        "hint": "小巷和房屋墙面全部涂成蓝色的山间小镇。",
+        "fact": "坐落在里夫山脉中的摄影胜地，吸引世界各地游客。"
+      },
+      "es": {
+        "prompt": "Chefchaouen (la ciudad azul)",
+        "hint": "Es un pueblo de montaña donde las callejuelas y las paredes de las casas están pintadas de azul.",
+        "fact": "Es un destino fotográfico del Rif que atrae a viajeros de todo el mundo."
+      },
+      "fr": {
+        "prompt": "Chefchaouen (ville bleue)",
+        "hint": "C'est un village de montagne dont les ruelles et les murs sont entièrement peints en bleu.",
+        "fact": "Niché dans le Rif, c'est un lieu de photographie prisé des voyageurs du monde entier."
+      }
+    }
+  },
+  {
+    "id": "land_mdg",
+    "category": "landmarks",
+    "emoji": "🌳",
+    "prompt": "바오밥 나무의 길",
+    "promptEn": "Avenue of the Baobabs",
+    "countryId": "MDG",
+    "lat": -17.9137,
+    "lng": 46.8724,
+    "continent": "아프리카",
+    "hint": "수백 년 된 거대한 바오밥 나무들이 흙길 양옆에 줄지어 서 있어요.",
+    "fact": "어린 왕자에도 등장하는 바오밥 나무는 줄기에 수만 리터의 물을 저장합니다.",
+    "imageAsset": "assets/images/landmarks/land_mdg.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "Giant ancient baobab trees line both sides of a dirt road.",
+        "fact": "Baobab trees, which also appear in The Little Prince, store tens of thousands of liters of water in their trunks."
+      },
+      "ja": {
+        "prompt": "バオバブ並木",
+        "hint": "何百年も経た巨大なバオバブの木々が土の道の両側に並んでいます。",
+        "fact": "『星の王子さま』にも登場するバオバブの木は、幹に数万リットルの水を蓄えます。"
+      },
+      "zh": {
+        "prompt": "猴面包树大道",
+        "hint": "数百年历史的巨大猴面包树排列在土路两旁。",
+        "fact": "《小王子》中也出现的猴面包树，树干可储存数万升水。"
+      },
+      "es": {
+        "prompt": "Avenida de los Baobabs",
+        "hint": "Son enormes baobabs centenarios alineados a ambos lados de un camino de tierra.",
+        "fact": "El baobab, que también aparece en El Principito, guarda decenas de miles de litros de agua en su tronco."
+      },
+      "fr": {
+        "prompt": "Allée des baobabs",
+        "hint": "Des baobabs géants, vieux de plusieurs siècles, bordent un chemin de terre.",
+        "fact": "Le baobab, qui apparaît aussi dans Le Petit Prince, stocke des dizaines de milliers de litres d'eau dans son tronc."
+      }
+    }
+  },
+  {
+    "id": "land_nzl",
+    "category": "landmarks",
+    "emoji": "🏞️",
+    "prompt": "밀포드 사운드 & 호비튼",
+    "promptEn": "Milford Sound & Hobbiton",
+    "countryId": "NZL",
+    "lat": -43.6514,
+    "lng": 170.7786,
+    "continent": "오세아니아",
+    "hint": "빙하가 깎은 웅장한 피오르드와 영화 속 호빗 마을이 유명해요.",
+    "fact": "남섬의 밀포드 사운드는 '세계 8대 불가사의'로 불리기도 합니다.",
+    "imageAsset": "assets/images/landmarks/land_nzl.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A majestic fjord carved by glaciers, and a film-famous Hobbit village.",
+        "fact": "Milford Sound on the South Island is sometimes called the 'eighth wonder of the world'."
+      },
+      "ja": {
+        "prompt": "ミルフォード・サウンド＆ホビット村",
+        "hint": "氷河が削った壮大なフィヨルドと、映画に出てくるホビットの村が有名です。",
+        "fact": "南島のミルフォード・サウンドは「世界八番目の不思議」とも呼ばれます。"
+      },
+      "zh": {
+        "prompt": "米尔福德峡湾与霍比屯",
+        "hint": "冰川切割的雄伟峡湾和电影中的霍比特村闻名。",
+        "fact": "南岛的米尔福德峡湾也被称作“世界第八大奇迹”。"
+      },
+      "es": {
+        "prompt": "Milford Sound y Hobbiton",
+        "hint": "Son famosos el imponente fiordo excavado por los glaciares y el pueblo hobbit de las películas.",
+        "fact": "Milford Sound, en la isla Sur, también se conoce como la 'octava maravilla del mundo'."
+      },
+      "fr": {
+        "prompt": "Milford Sound et Hobbiton",
+        "hint": "Ses fjords majestueux sculptés par les glaciers et son village de Hobbits de cinéma sont célèbres.",
+        "fact": "Milford Sound, sur l'île du Sud, est parfois appelé la « huitième merveille du monde »."
+      }
+    }
+  },
+  {
+    "id": "land_prt",
+    "category": "landmarks",
+    "emoji": "🏰",
+    "prompt": "벨렝 탑 & 페나 성",
+    "promptEn": "Belém Tower & Pena Palace",
+    "countryId": "PRT",
+    "lat": 39.9566,
+    "lng": -7.8954,
+    "continent": "유럽",
+    "hint": "대항해시대 탐험가들이 출항하던 강변 요새와 알록달록한 언덕 위 성이에요.",
+    "fact": "리스본의 벨렝 탑은 16세기 마누엘 양식의 걸작입니다.",
+    "imageAsset": "assets/images/landmarks/land_prt.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A riverside fortress from the Age of Discovery and a colorful castle on a hill.",
+        "fact": "The Belém Tower in Lisbon is a masterpiece of 16th-century Manueline style."
+      },
+      "ja": {
+        "prompt": "ベレンの塔＆ペーナ宮殿",
+        "hint": "大航海時代の探検家たちが出航した川辺の要塞と、色とりどりの丘の上の城です。",
+        "fact": "リスボンのベレン塔は16世紀のマヌエル様式の傑作です。"
+      },
+      "zh": {
+        "prompt": "贝伦塔与佩纳宫",
+        "hint": "大航海时代探险家出航的河畔要塞和山丘上色彩缤纷的宫殿。",
+        "fact": "里斯本的贝伦塔是16世纪曼努埃尔式建筑的杰作。"
+      },
+      "es": {
+        "prompt": "Torre de Belém y Palacio de Pena",
+        "hint": "Son una fortaleza junto al río desde donde partieron los exploradores de la Era de los Descubrimientos y un castillo sobre una colina de colores.",
+        "fact": "La torre de Belém de Lisboa es una obra maestra del estilo manuelino del siglo XVI."
+      },
+      "fr": {
+        "prompt": "Tour de Belém et palais de Pena",
+        "hint": "C'est une forteresse au bord du fleuve, d'où partaient les explorateurs des grandes découvertes, et un château sur une colline colorée.",
+        "fact": "La tour de Belém, à Lisbonne, est un chef-d'œuvre du style manuélin du XVIe siècle."
+      }
+    }
+  },
+  {
+    "id": "land_aut",
+    "category": "landmarks",
+    "emoji": "🏘️",
+    "prompt": "할슈타트 (Hallstatt)",
+    "promptEn": "Hallstatt",
+    "countryId": "AUT",
+    "lat": 47.5774,
+    "lng": 13.4278,
+    "continent": "유럽",
+    "hint": "알프스 호숫가에 옹기종기 모여 있는 동화 같은 소금광산 마을이에요.",
+    "fact": "겨울왕국 아렌델 왕국의 모티브 중 하나로도 잘 알려져 있습니다.",
+    "imageAsset": "assets/images/landmarks/land_aut.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A fairy-tale salt-mining village by an Alpine lake.",
+        "fact": "It is also well known as one of the inspirations for the kingdom of Arendelle in Frozen."
+      },
+      "ja": {
+        "prompt": "ハルシュタット",
+        "hint": "アルプスの湖畔に寄り添うように集まる、おとぎ話のような塩鉱の村です。",
+        "fact": "映画『アナと雪の女王』のアレンデール王国のモチーフの一つとしても知られています。"
+      },
+      "zh": {
+        "prompt": "哈尔施塔特",
+        "hint": "阿尔卑斯湖畔聚集的童话般的盐矿小镇。",
+        "fact": "也是《冰雪奇缘》中阿伦黛尔王国的原型之一。"
+      },
+      "es": {
+        "prompt": "Hallstatt",
+        "hint": "Es un pueblo de cuento junto a un lago alpino, famoso por sus minas de sal.",
+        "fact": "También es conocido como una de las inspiraciones del reino de Arendelle en Frozen."
+      },
+      "fr": {
+        "prompt": "Hallstatt",
+        "hint": "C'est un village de conte de fées, ancienne ville de mine de sel, au bord d'un lac alpin.",
+        "fact": "C'est aussi l'une des sources d'inspiration du royaume d'Arendelle de La Reine des neiges."
+      }
+    }
+  },
+  {
+    "id": "land_ecu",
+    "category": "landmarks",
+    "emoji": "🐢",
+    "prompt": "갈라파고스 제도",
+    "promptEn": "Galápagos Islands",
+    "countryId": "ECU",
+    "lat": -2.0159,
+    "lng": -78.578,
+    "continent": "남아메리카",
+    "hint": "찰스 다윈이 진화론의 영감을 얻은 태평양의 화산 군도예요.",
+    "fact": "자이언트 육지거북과 바다이구아나 등 지구 유일의 고유종이 삽니다.",
+    "imageAsset": "assets/images/landmarks/land_ecu.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "The Pacific volcanic archipelago where Charles Darwin found inspiration for the theory of evolution.",
+        "fact": "Giant land tortoises and marine iguanas, species found nowhere else on Earth, live here."
+      },
+      "ja": {
+        "prompt": "ガラパゴス諸島",
+        "hint": "チャールズ・ダーウィンが進化論の着想を得た太平洋の火山群島です。",
+        "fact": "ゾウガメやウミイグアナなど、地球上でここにしかいない固有種が暮らしています。"
+      },
+      "zh": {
+        "prompt": "加拉帕戈斯群岛",
+        "hint": "查尔斯·达尔文获得进化论灵感的太平洋火山群岛。",
+        "fact": "生活着巨型陆龟和海鬣蜥等地球上独有的特有物种。"
+      },
+      "es": {
+        "prompt": "Islas Galápagos",
+        "hint": "Es el archipiélago volcánico del Pacífico donde Charles Darwin se inspiró para la teoría de la evolución.",
+        "fact": "Viven en él especies únicas en el mundo, como la tortuga gigante y la iguana marina."
+      },
+      "fr": {
+        "prompt": "Îles Galápagos",
+        "hint": "C'est un archipel volcanique du Pacifique où Charles Darwin a trouvé l'inspiration de la théorie de l'évolution.",
+        "fact": "On y trouve des espèces uniques au monde, comme la tortue géante terrestre et l'iguane marin."
+      }
+    }
+  },
+  {
+    "id": "land_pan",
+    "category": "landmarks",
+    "emoji": "🚢",
+    "prompt": "파나마 운하 (Panama Canal)",
+    "promptEn": "Panama Canal",
+    "countryId": "PAN",
+    "lat": 8.5002,
+    "lng": -80.1956,
+    "continent": "북아메리카",
+    "hint": "태평양과 대서양을 잇는 길이 82km의 거대한 갑문식 운하예요.",
+    "fact": "남미 끝을 돌아가지 않아도 돼 항해 거리를 1만 km 이상 단축시켰습니다.",
+    "imageAsset": "assets/images/landmarks/land_pan.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A 82-km lock canal linking the Pacific and Atlantic oceans.",
+        "fact": "It saves ships from sailing around the tip of South America, shortening voyages by more than 10,000 km."
+      },
+      "ja": {
+        "prompt": "パナマ運河",
+        "hint": "太平洋と大西洋をつなぐ全長82kmの巨大な閘門式の運河です。",
+        "fact": "南米の先端を回る必要がなくなり、航海距離を1万km以上短縮しました。"
+      },
+      "zh": {
+        "prompt": "巴拿马运河",
+        "hint": "连接太平洋与大西洋、长82公里的巨大船闸式运河。",
+        "fact": "无需绕行南美洲南端，航程缩短了1万公里以上。"
+      },
+      "es": {
+        "prompt": "Canal de Panamá",
+        "hint": "Es un enorme canal de esclusas de 82 km que une el Pacífico y el Atlántico.",
+        "fact": "Evita rodear el extremo de Sudamérica y acorta la navegación en más de 10 000 km."
+      },
+      "fr": {
+        "prompt": "Canal de Panama",
+        "hint": "C'est un canal à écluses de 82 km qui relie le Pacifique et l'Atlantique.",
+        "fact": "Il évite de contourner la pointe de l'Amérique du Sud et raccourcit la navigation de plus de 10 000 km."
+      }
+    }
+  },
+  {
+    "id": "land_irl",
+    "category": "landmarks",
+    "emoji": "🌊",
+    "prompt": "모허 절벽 (Cliffs of Moher)",
+    "promptEn": "Cliffs of Moher",
+    "countryId": "IRL",
+    "lat": 53.4824,
+    "lng": -8.3901,
+    "continent": "유럽",
+    "hint": "대서양 위로 높이 214m의 수직 절벽이 8km나 이어지는 장관이에요.",
+    "fact": "영화 해리포터와 혼혈왕자의 촬영지로도 유명합니다.",
+    "imageAsset": "assets/images/landmarks/land_irl.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A towering 214-meter vertical cliff stretching 8 km above the Atlantic.",
+        "fact": "It is also famous as a filming location for Harry Potter and the Half-Blood Prince."
+      },
+      "ja": {
+        "prompt": "モハーの断崖",
+        "hint": "大西洋の上に高さ214mの垂直の崖が8kmも続く絶景です。",
+        "fact": "映画『ハリー・ポッターと謎のプリンス』の撮影地としても有名です。"
+      },
+      "zh": {
+        "prompt": "莫赫悬崖",
+        "hint": "在大西洋上高214米的垂直悬崖绵延8公里的壮观景象。",
+        "fact": "也是电影《哈利·波特与混血王子》的拍摄地。"
+      },
+      "es": {
+        "prompt": "Acantilados de Moher",
+        "hint": "Es un espectáculo de acantilados verticales de 214 m de altura que se extienden 8 km sobre el Atlántico.",
+        "fact": "También es famoso como escenario de la película Harry Potter y el misterio del príncipe."
+      },
+      "fr": {
+        "prompt": "Falaises de Moher",
+        "hint": "Des falaises verticales de 214 m s'étendent sur 8 km au-dessus de l'Atlantique.",
+        "fact": "Elles sont aussi célèbres comme lieu de tournage de Harry Potter et le Prince de sang-mêlé."
+      }
+    }
+  },
+  {
+    "id": "land_dnk",
+    "category": "landmarks",
+    "emoji": "🧜",
+    "prompt": "인어공주 동상 & 뉘하운 운하",
+    "promptEn": "Little Mermaid & Nyhavn",
+    "countryId": "DNK",
+    "lat": 56.2012,
+    "lng": 9.4784,
+    "continent": "유럽",
+    "hint": "알록달록한 항구 건물들이 운하를 따라 늘어서 있는 코펜하겐의 상징이에요.",
+    "fact": "동화 작가 안데르센이 실제로 뉘하운 운하의 집에서 작품 활동을 했습니다.",
+    "imageAsset": "assets/images/landmarks/land_dnk.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "The symbol of Copenhagen, colorful harbor buildings along a canal.",
+        "fact": "The fairy-tale writer Hans Christian Andersen actually lived and worked in a house on the Nyhavn canal."
+      },
+      "ja": {
+        "prompt": "人魚姫の像＆ニューハウン運河",
+        "hint": "色とりどりの港の建物が運河沿いに並ぶコペンハーゲンのシンボルです。",
+        "fact": "童話作家アンデルセンは実際にニューハウン運河沿いの家で創作活動をしていました。"
+      },
+      "zh": {
+        "prompt": "小美人鱼像与新港运河",
+        "hint": "色彩缤纷的港口建筑沿运河排列的哥本哈根象征。",
+        "fact": "童话作家安徒生曾在新港运河边的房子里进行创作。"
+      },
+      "es": {
+        "prompt": "La Sirenita y Nyhavn",
+        "hint": "Es el símbolo de Copenhague: las casas de colores del puerto junto al canal.",
+        "fact": "El escritor de cuentos Andersen vivió y trabajó en una casa del canal de Nyhavn."
+      },
+      "fr": {
+        "prompt": "Petite Sirène et Nyhavn",
+        "hint": "Ses bâtiments colorés du port, le long du canal, sont le symbole de Copenhague.",
+        "fact": "L'écrivain Andersen a réellement travaillé dans une maison de Nyhavn."
+      }
+    }
+  },
+  {
+    "id": "land_swe",
+    "category": "landmarks",
+    "emoji": "🚢",
+    "prompt": "바사 박물관 & 감라스탄",
+    "promptEn": "Vasa Museum & Gamla Stan",
+    "countryId": "SWE",
+    "lat": 62.5455,
+    "lng": 17.4724,
+    "continent": "유럽",
+    "hint": "1628년 침몰했다가 333년 만에 원형 그대로 인양된 거대 전함이 전시돼 있어요.",
+    "fact": "스톡홀름의 구시가지 감라스탄은 14개 섬 위에 세워진 중세 거리입니다.",
+    "imageAsset": "assets/images/landmarks/land_swe.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A huge warship that sank in 1628 and was raised intact 333 years later is on display here.",
+        "fact": "The old town of Stockholm, Gamla Stan, is a medieval district built on 14 islands."
+      },
+      "ja": {
+        "prompt": "ヴァーサ博物館＆ガムラ・スタン",
+        "hint": "1628年に沈没し、333年後にほぼそのままの姿で引き上げられた巨大な戦艦が展示されています。",
+        "fact": "ストックホルムの旧市街ガムラ・スタンは14の島の上に築かれた中世の街並みです。"
+      },
+      "zh": {
+        "prompt": "瓦萨博物馆与老城",
+        "hint": "1628年沉没、333年后原样打捞的巨大战舰在此展出。",
+        "fact": "斯德哥尔摩的老城建在14座岛屿上的中世纪街区。"
+      },
+      "es": {
+        "prompt": "Museo Vasa y Gamla Stan",
+        "hint": "Se exhibe un gran buque de guerra que se hundió en 1628 y se reflotó intacto 333 años después.",
+        "fact": "El casco antiguo de Estocolmo, Gamla Stan, es un barrio medieval construido sobre 14 islas."
+      },
+      "fr": {
+        "prompt": "Musée Vasa et Gamla Stan",
+        "hint": "Un immense navire de guerre, coulé en 1628 et renfloué 333 ans plus tard, y est exposé intact.",
+        "fact": "La vieille ville de Stockholm, Gamla Stan, est un quartier médiéval construit sur 14 îles."
+      }
+    }
+  },
+  {
+    "id": "land_fin",
+    "category": "landmarks",
+    "emoji": "🎅",
+    "prompt": "로바니에미 산타클로스 마을",
+    "promptEn": "Santa Claus Village",
+    "countryId": "FIN",
+    "lat": 64.8286,
+    "lng": 25.3526,
+    "continent": "유럽",
+    "hint": "북극권 경계선이 바닥에 그려져 있고 1년 내내 산타를 만날 수 있어요.",
+    "fact": "전 세계 어린이들이 보낸 크리스마스 편지가 이곳 우체국에 도착합니다.",
+    "imageAsset": "assets/images/landmarks/land_fin.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "The Arctic Circle line is drawn on the floor here, and you can meet Santa all year round.",
+        "fact": "Christmas letters from children all over the world arrive at the post office here."
+      },
+      "ja": {
+        "prompt": "ロヴァニエミのサンタクロース村",
+        "hint": "北極圏の境界線が床に描かれ、一年中サンタに会えます。",
+        "fact": "世界中の子どもたちから送られたクリスマスの手紙がここの郵便局に届きます。"
+      },
+      "zh": {
+        "prompt": "罗瓦涅米圣诞老人村",
+        "hint": "北极圈界线画在地面上，全年都能见到圣诞老人。",
+        "fact": "全世界孩子们寄出的圣诞信都会寄到这里的邮局。"
+      },
+      "es": {
+        "prompt": "Pueblo de Papá Noel en Rovaniemi",
+        "hint": "Tiene dibujada en el suelo la línea del círculo polar ártico y se puede ver a Papá Noel todo el año.",
+        "fact": "Las cartas de Navidad de niños de todo el mundo llegan a su oficina de correos."
+      },
+      "fr": {
+        "prompt": "Village du Père Noël de Rovaniemi",
+        "hint": "La ligne du cercle polaire est tracée sur le sol, et l'on peut y rencontrer le Père Noël toute l'année.",
+        "fact": "Les lettres de Noël des enfants du monde entier arrivent à son bureau de poste."
+      }
+    }
+  },
+  {
+    "id": "land_pol",
+    "category": "landmarks",
+    "emoji": "⛏️",
+    "prompt": "비엘리치카 소금광산 & 크라쿠프",
+    "promptEn": "Wieliczka Salt Mine",
+    "countryId": "POL",
+    "lat": 51.4036,
+    "lng": 19.1075,
+    "continent": "유럽",
+    "hint": "지하 100m 아래 소금 암벽을 조각해 만든 거대한 지하 성당과 샹들리에가 있어요.",
+    "fact": "700년 넘게 채굴된 세계에서 가장 오래된 소금광산 중 하나입니다.",
+    "imageAsset": "assets/images/landmarks/land_pol.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A huge underground cathedral and chandeliers carved from salt rock 100 meters below ground.",
+        "fact": "It is one of the world's oldest salt mines, mined for more than 700 years."
+      },
+      "ja": {
+        "prompt": "ヴィエリチカ岩塩坑＆クラクフ",
+        "hint": "地下100mの塩の岩壁を彫って作った巨大な地下聖堂とシャンデリアがあります。",
+        "fact": "700年以上掘り続けられた、世界で最も古い塩鉱の一つです。"
+      },
+      "zh": {
+        "prompt": "维利奇卡盐矿与克拉科夫",
+        "hint": "地下100米的盐岩上雕刻而成的巨大地下教堂和吊灯。",
+        "fact": "开采700多年的世界上最古老的盐矿之一。"
+      },
+      "es": {
+        "prompt": "Mina de sal de Wieliczka y Cracovia",
+        "hint": "Hay una enorme catedral subterránea y candelabros tallados en la roca de sal, a 100 m bajo tierra.",
+        "fact": "Es una de las minas de sal más antiguas del mundo, explotada durante más de 700 años."
+      },
+      "fr": {
+        "prompt": "Mine de sel de Wieliczka et Cracovie",
+        "hint": "Une immense cathédrale souterraine, sculptée dans la roche de sel à 100 m sous terre, avec des lustres, s'y trouve.",
+        "fact": "C'est l'une des plus anciennes mines de sel au monde, exploitée depuis plus de 700 ans."
+      }
+    }
+  },
+  {
+    "id": "land_rou",
+    "category": "landmarks",
+    "emoji": "🧛",
+    "prompt": "브란 성 (드라큘라 성)",
+    "promptEn": "Bran Castle",
+    "countryId": "ROU",
+    "lat": 45.8475,
+    "lng": 24.5412,
+    "continent": "유럽",
+    "hint": "트란실바니아의 가파른 바위 절벽 위에 뾰족한 탑을 세운 고딕 성이에요.",
+    "fact": "소설 드라큘라의 배경으로 널리 알려져 전 세계 여행객이 찾습니다.",
+    "imageAsset": "assets/images/landmarks/land_rou.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A Gothic castle with pointed towers perched on a steep rocky cliff in Transylvania.",
+        "fact": "Widely known as the setting of the novel Dracula, it draws travelers from all over the world."
+      },
+      "ja": {
+        "prompt": "ブラン城（ドラキュラ城）",
+        "hint": "トランシルバニアの急な岩の崖の上に尖塔を立てたゴシック様式の城です。",
+        "fact": "小説『ドラキュラ』の背景として広く知られ、世界中の旅行者が訪れます。"
+      },
+      "zh": {
+        "prompt": "布兰城堡（德古拉城堡）",
+        "hint": "特兰西瓦尼亚陡峭岩石悬崖上建有尖塔的哥特式城堡。",
+        "fact": "作为小说《德古拉》的背景而广为人知，吸引世界各地游客。"
+      },
+      "es": {
+        "prompt": "Castillo de Bran (el castillo de Drácula)",
+        "hint": "Es un castillo gótico de torres puntiagudas sobre un escarpado acantilado rocoso de Transilvania.",
+        "fact": "Es conocido en todo el mundo como el escenario de la novela Drácula y atrae a viajeros de todo el planeta."
+      },
+      "fr": {
+        "prompt": "Château de Bran (château de Dracula)",
+        "hint": "C'est un château gothique aux tours pointues, sur une falaise rocheuse escarpée de Transylvanie.",
+        "fact": "Connu comme le décor du roman Dracula, il attire des voyageurs du monde entier."
+      }
+    }
+  },
+  {
+    "id": "land_bgr",
+    "category": "landmarks",
+    "emoji": "⛪",
+    "prompt": "릴라 수도원",
+    "promptEn": "Rila Monastery",
+    "countryId": "BGR",
+    "lat": 42.6142,
+    "lng": 24.9604,
+    "continent": "유럽",
+    "hint": "깊은 산속에 줄무늬 아치와 화려한 벽화로 장식된 10세기 수도원이에요.",
+    "fact": "발칸 반도에서 가장 아름다운 정교회 건축물 중 하나로 유네스코 유산입니다.",
+    "imageAsset": "assets/images/landmarks/land_bgr.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A 10th-century monastery deep in the mountains, decorated with striped arches and vivid murals.",
+        "fact": "It is a UNESCO heritage site, considered one of the most beautiful Orthodox buildings on the Balkan Peninsula."
+      },
+      "ja": {
+        "prompt": "リラ修道院",
+        "hint": "深い山の中に縞模様のアーチと華やかな壁画で飾られた10世紀の修道院です。",
+        "fact": "バルカン半島で最も美しい正教会建築の一つとして、ユネスコ遺産に登録されています。"
+      },
+      "zh": {
+        "prompt": "里拉修道院",
+        "hint": "深山中以条纹拱门和华丽壁画装饰的10世纪修道院。",
+        "fact": "是巴尔干半岛最美丽的东正教建筑之一，联合国教科文组织遗产。"
+      },
+      "es": {
+        "prompt": "Monasterio de Rila",
+        "hint": "Es un monasterio del siglo X en plena montaña, con arcos a rayas y vistosos murales.",
+        "fact": "Es una de las construcciones ortodoxas más bellas de los Balcanes, Patrimonio de la UNESCO."
+      },
+      "fr": {
+        "prompt": "Monastère de Rila",
+        "hint": "C'est un monastère du Xe siècle, décoré d'arches rayées et de fresques colorées, au cœur des montagnes.",
+        "fact": "C'est l'un des plus beaux édifices orthodoxes des Balkans, inscrit au patrimoine de l'UNESCO."
+      }
+    }
+  },
+  {
+    "id": "land_svn",
+    "category": "landmarks",
+    "emoji": "🏝️",
+    "prompt": "블레드 호수 (Lake Bled)",
+    "promptEn": "Lake Bled",
+    "countryId": "SVN",
+    "lat": 46.114,
+    "lng": 14.8278,
+    "continent": "유럽",
+    "hint": "에메랄드빛 알프스 호수 한가운데 작은 섬과 종탑 성당이 떠 있어요.",
+    "fact": "성당의 소원 종을 울리면 소원이 이루어진다는 전설이 있습니다.",
+    "imageAsset": "assets/images/landmarks/land_svn.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A tiny island with a bell-tower church floating in the middle of an emerald Alpine lake.",
+        "fact": "Legend says that if you ring the wishing bell of the church, your wish will come true."
+      },
+      "ja": {
+        "prompt": "ブレッド湖",
+        "hint": "エメラルド色のアルプスの湖の真ん中に、小さな島と鐘楼の教会が浮かんでいます。",
+        "fact": "教会の願い鐘を鳴らすと願いが叶うという伝説があります。"
+      },
+      "zh": {
+        "prompt": "布莱德湖",
+        "hint": "翡翠色的阿尔卑斯湖中央漂浮着小岛和钟楼教堂。",
+        "fact": "传说敲响教堂的许愿钟，愿望就会实现。"
+      },
+      "es": {
+        "prompt": "Lago Bled",
+        "hint": "En medio de un lago alpino esmeralda flota una pequeña isla con una iglesia de campanario.",
+        "fact": "Cuenta la leyenda que si tocas la campana de los deseos de la iglesia, tu deseo se cumple."
+      },
+      "fr": {
+        "prompt": "Lac de Bled",
+        "hint": "Une petite île avec une église et son clocher flotte au milieu d'un lac alpin émeraude.",
+        "fact": "La légende dit que sonner la cloche des vœux de l'église exauce les souhaits."
+      }
+    }
+  },
+  {
+    "id": "land_ukr",
+    "category": "landmarks",
+    "emoji": "⛪",
+    "prompt": "성 소피아 대성당 (키이우)",
+    "promptEn": "Saint Sophia Cathedral",
+    "countryId": "UKR",
+    "lat": 48.7613,
+    "lng": 31.0072,
+    "continent": "유럽",
+    "hint": "황금빛 돔과 11세기 모자이크 벽화를 간직한 동유럽의 유네스코 유산이에요.",
+    "fact": "약 1,000년 동안 키이우의 역사를 지켜온 상징적인 건축물입니다.",
+    "imageAsset": "assets/images/landmarks/land_ukr.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A UNESCO heritage site in Eastern Europe with golden domes and 11th-century mosaic murals.",
+        "fact": "It has watched over the history of Kyiv for about 1,000 years as a symbolic landmark."
+      },
+      "ja": {
+        "prompt": "聖ソフィア大聖堂（キーウ）",
+        "hint": "黄金色のドームと11世紀のモザイク壁画を守る東欧のユネスコ遺産です。",
+        "fact": "約1,000年にわたりキーウの歴史を見守ってきた象徴的な建築物です。"
+      },
+      "zh": {
+        "prompt": "圣索菲亚大教堂（基辅）",
+        "hint": "拥有金色圆顶和11世纪马赛克壁画的东欧联合国教科文组织遗产。",
+        "fact": "约1000年来守护着基辅历史的象征性建筑。"
+      },
+      "es": {
+        "prompt": "Catedral de Santa Sofía (Kiev)",
+        "hint": "Es un monumento de la UNESCO de Europa del Este, con cúpulas doradas y mosaicos del siglo XI.",
+        "fact": "Es un edificio emblemático que ha custodiado la historia de Kiev durante unos 1 000 años."
+      },
+      "fr": {
+        "prompt": "Cathédrale Sainte-Sophie (Kyiv)",
+        "hint": "C'est un site de l'UNESCO d'Europe de l'Est, au dôme doré et aux mosaïques du XIe siècle.",
+        "fact": "C'est un édifice symbolique qui veille sur l'histoire de Kyiv depuis environ 1 000 ans."
+      }
+    }
+  },
+  {
+    "id": "land_est",
+    "category": "landmarks",
+    "emoji": "🏰",
+    "prompt": "탈린 구시가지 성벽",
+    "promptEn": "Tallinn Old Town",
+    "countryId": "EST",
+    "lat": 58.5132,
+    "lng": 25.865,
+    "continent": "유럽",
+    "hint": "빨간 고깔 지붕의 중세 망루와 돌길이 완벽하게 보존된 발트해 도시예요.",
+    "fact": "유럽에서 중세 원형이 가장 잘 남아 있는 구시가지 중 하나입니다.",
+    "imageAsset": "assets/images/landmarks/land_est.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A Baltic city where medieval watchtowers with red cone roofs and stone streets are perfectly preserved.",
+        "fact": "It is one of the old towns in Europe where the medieval layout is best preserved."
+      },
+      "ja": {
+        "prompt": "タリン旧市街の城壁",
+        "hint": "赤い三角屋根の中世の見張り塔と石畳が完璧に保存されたバルト海の都市です。",
+        "fact": "ヨーロッパで中世の姿が最もよく残る旧市街の一つです。"
+      },
+      "zh": {
+        "prompt": "塔林老城城墙",
+        "hint": "红色尖顶中世纪瞭望塔和石板路完美保存的波罗的海城市。",
+        "fact": "是欧洲中世纪原貌保存最完好的老城区之一。"
+      },
+      "es": {
+        "prompt": "Casco antiguo de Tallin",
+        "hint": "Es una ciudad báltica de torres medievales con tejados cónicos rojos y calles de piedra perfectamente conservadas.",
+        "fact": "Tiene uno de los cascos antiguos medievales mejor conservados de Europa."
+      },
+      "fr": {
+        "prompt": "Vieille ville de Tallinn",
+        "hint": "C'est une ville de la Baltique, parfaitement conservée, avec ses tours médiévales aux toits rouges et ses rues pavées.",
+        "fact": "C'est l'une des vieilles villes médiévales les mieux conservées d'Europe."
+      }
+    }
+  },
+  {
+    "id": "land_mlt",
+    "category": "landmarks",
+    "emoji": "⛵",
+    "prompt": "발레타 요새 & 블루 라군",
+    "promptEn": "Valletta & Blue Lagoon",
+    "countryId": "MLT",
+    "lat": 35.8825,
+    "lng": 14.475,
+    "continent": "유럽",
+    "hint": "황금빛 석회암 요새 도시와 투명한 지중해 바다가 어우러진 섬나라예요.",
+    "fact": "발레타는 도시 전체가 유네스코 세계문화유산으로 지정돼 있습니다.",
+    "imageAsset": "assets/images/landmarks/land_mlt.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A golden limestone fortress city on an island nation, beside a clear Mediterranean sea.",
+        "fact": "Valletta is designated as a UNESCO World Cultural Heritage site in its entirety."
+      },
+      "ja": {
+        "prompt": "ヴァレッタ要塞＆ブルーラグーン",
+        "hint": "黄金色の石灰岩の要塞都市と透明な地中海が調和する島国です。",
+        "fact": "バレッタは都市全体がユネスコの世界文化遺産に指定されています。"
+      },
+      "zh": {
+        "prompt": "瓦莱塔要塞与蓝湖",
+        "hint": "金色石灰岩要塞城市与清澈的地中海交融的岛国。",
+        "fact": "瓦莱塔整座城市被指定为联合国教科文组织世界文化遗产。"
+      },
+      "es": {
+        "prompt": "Valeta y Laguna Azul",
+        "hint": "Es un país insular donde se combinan una ciudad fortaleza de piedra caliza dorada y un mar mediterráneo transparente.",
+        "fact": "La Valeta es Patrimonio Cultural Mundial de la UNESCO en su totalidad."
+      },
+      "fr": {
+        "prompt": "La Valette et Lagon bleu",
+        "hint": "C'est une île de forteresse en calcaire doré, au bord d'une mer méditerranéenne transparente.",
+        "fact": "La Valette est entièrement inscrite au patrimoine mondial de l'UNESCO."
+      }
+    }
+  },
+  {
+    "id": "land_mco",
+    "category": "landmarks",
+    "emoji": "🏎️",
+    "prompt": "몬테카를로 카지노 & F1 서킷",
+    "promptEn": "Monte Carlo",
+    "countryId": "MCO",
+    "lat": 43.76,
+    "lng": 7.41,
+    "continent": "유럽",
+    "hint": "지중해 절벽 위 화려한 궁전과 도심 한복판을 달리는 F1 경주 코스예요.",
+    "fact": "세계에서 두 번째로 작은 나라지만 매년 가장 화려한 레이스가 열립니다.",
+    "imageAsset": "assets/images/landmarks/land_mco.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A glamorous palace on a Mediterranean cliff and a Formula 1 circuit running through the city center.",
+        "fact": "It is the world's second-smallest country, yet it hosts the most glamorous race every year."
+      },
+      "ja": {
+        "prompt": "モンテカルロ・カジノ＆F1サーキット",
+        "hint": "地中海の崖の上にある華やかな宮殿と、市街地の真ん中を走るF1のコースです。",
+        "fact": "世界で2番目に小さい国ですが、毎年最も華やかなレースが開かれます。"
+      },
+      "zh": {
+        "prompt": "蒙特卡洛赌场与F1赛道",
+        "hint": "地中海悬崖上华丽的宫殿和穿过市中心的F1赛道。",
+        "fact": "是世界第二小的国家，但每年举办最华丽的比赛。"
+      },
+      "es": {
+        "prompt": "Montecarlo",
+        "hint": "Son un lujoso palacio sobre un acantilado mediterráneo y un circuito de F1 que atraviesa el centro de la ciudad.",
+        "fact": "Es el segundo país más pequeño del mundo, pero cada año acoge la carrera más glamurosa."
+      },
+      "fr": {
+        "prompt": "Monte-Carlo",
+        "hint": "C'est un palais somptueux sur une falaise méditerranéenne, et un circuit de F1 qui traverse le centre-ville.",
+        "fact": "C'est le deuxième plus petit pays du monde, mais il accueille chaque année la course la plus prestigieuse."
+      }
+    }
+  },
+  {
+    "id": "land_irn",
+    "category": "landmarks",
+    "emoji": "🏛️",
+    "prompt": "페르세폴리스 & 나그셰 자한 광장",
+    "promptEn": "Persepolis",
+    "countryId": "IRN",
+    "lat": 33.5925,
+    "lng": 53.0235,
+    "continent": "아시아",
+    "hint": "고대 페르시아 아케메네스 제국의 웅장한 궁전 유적과 푸른 모스크예요.",
+    "fact": "기원전 518년에 건설된 고대 세계의 걸작입니다.",
+    "imageAsset": "assets/images/landmarks/land_irn.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "The grand palace ruins of the ancient Persian Achaemenid Empire, and a blue mosque.",
+        "fact": "A masterpiece of the ancient world, built in 518 BCE."
+      },
+      "ja": {
+        "prompt": "ペルセポリス＆ナグシェ・ジャハーン広場",
+        "hint": "古代ペルシャのアケメネス朝の壮大な宮殿遺跡と青いモスクです。",
+        "fact": "紀元前518年に建設された古代世界の傑作です。"
+      },
+      "zh": {
+        "prompt": "波斯波利斯与伊玛目广场",
+        "hint": "古代波斯阿契美尼德帝国的雄伟宫殿遗址和蓝色清真寺。",
+        "fact": "建于公元前518年的古代世界杰作。"
+      },
+      "es": {
+        "prompt": "Persépolis",
+        "hint": "Son las imponentes ruinas del palacio del antiguo Imperio persa aqueménida y una mezquita azul.",
+        "fact": "Es una obra maestra del mundo antiguo, construida en el año 518 a. C."
+      },
+      "fr": {
+        "prompt": "Persépolis",
+        "hint": "Ce sont les ruines majestueuses du palais de l'empire perse achéménide et une mosquée bleue.",
+        "fact": "C'est un chef-d'œuvre du monde antique, construit en 518 av. J.-C."
+      }
+    }
+  },
+  {
+    "id": "land_sau",
+    "category": "landmarks",
+    "emoji": "🏜️",
+    "prompt": "알울라 (헤그라) 암굴 유적",
+    "promptEn": "AlUla (Hegra)",
+    "countryId": "SAU",
+    "lat": 23.4299,
+    "lng": 45.529,
+    "continent": "아시아",
+    "hint": "사막 한가운데 거대한 사암 바위를 깎아 만든 나바테아 왕국의 무덤군이에요.",
+    "fact": "사우디아라비아 최초의 유네스코 세계문화유산입니다.",
+    "imageAsset": "assets/images/landmarks/land_sau.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A tomb complex of the Nabataean kingdom carved from a giant sandstone rock in the middle of the desert.",
+        "fact": "It is Saudi Arabia's first UNESCO World Cultural Heritage site."
+      },
+      "ja": {
+        "prompt": "アルウラ（ヘグラ）の岩窟遺跡",
+        "hint": "砂漠の真ん中で巨大な砂岩の岩を削って作ったナバテア王国の墓群です。",
+        "fact": "サウジアラビア初のユネスコ世界文化遺産です。"
+      },
+      "zh": {
+        "prompt": "埃尔奥拉（黑格拉）石窟遗址",
+        "hint": "沙漠中在巨大砂岩上开凿的纳巴泰王国墓群。",
+        "fact": "是沙特阿拉伯首个联合国教科文组织世界文化遗产。"
+      },
+      "es": {
+        "prompt": "Al-Ula (Hegra)",
+        "hint": "Es un conjunto de tumbas del reino nabateo, talladas en enormes rocas de arenisca en medio del desierto.",
+        "fact": "Es el primer Patrimonio Cultural Mundial de la UNESCO de Arabia Saudita."
+      },
+      "fr": {
+        "prompt": "AlUla (Hegra)",
+        "hint": "C'est un ensemble de tombes du royaume nabatéen, taillées dans un immense rocher de grès au milieu du désert.",
+        "fact": "C'est le premier site du patrimoine mondial de l'UNESCO en Arabie saoudite."
+      }
+    }
+  },
+  {
+    "id": "land_omn",
+    "category": "landmarks",
+    "emoji": "🕌",
+    "prompt": "술탄 카부스 대모스크 & 와디 샤브",
+    "promptEn": "Sultan Qaboos Grand Mosque",
+    "countryId": "OMN",
+    "lat": 21.099,
+    "lng": 55.8235,
+    "continent": "아시아",
+    "hint": "거대한 스와로브스키 샹들리에와 에메랄드빛 사막 협곡 오아시스가 유명해요.",
+    "fact": "협곡 속 동굴 폭포로 헤엄쳐 들어가는 와디 샤브는 최고의 비경입니다.",
+    "imageAsset": "assets/images/landmarks/land_omn.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A giant Swarovski chandelier and an emerald desert canyon oasis.",
+        "fact": "Wadi Shab, where you swim into a cave waterfall in the canyon, is the finest hidden gem."
+      },
+      "ja": {
+        "prompt": "スルタン・カブース・グランドモスク＆ワディ・シャーブ",
+        "hint": "巨大なスワロフスキーのシャンデリアと、エメラルド色の砂漠の渓谷のオアシスが有名です。",
+        "fact": "渓谷の中の洞窟の滝へ泳いで入るワディ・シャーブは最高の絶景です。"
+      },
+      "zh": {
+        "prompt": "苏丹卡布斯大清真寺与瓦迪沙布",
+        "hint": "巨大的施华洛世奇吊灯和翡翠色沙漠峡谷绿洲闻名。",
+        "fact": "游进峡谷中的洞穴瀑布的瓦迪沙布是最美的秘境。"
+      },
+      "es": {
+        "prompt": "Gran Mezquita del Sultán Qaboos y Wadi Shab",
+        "hint": "Son famosos su enorme araña de cristal Swarovski y el oasis de un cañón desértico de aguas esmeralda.",
+        "fact": "Wadi Shab, al que se llega nadando hasta una cascada en una cueva, es uno de los paisajes más bellos."
+      },
+      "fr": {
+        "prompt": "Grande Mosquée du sultan Qaboos et wadi Shab",
+        "hint": "Ses immenses lustres Swarovski et son oasis de canyon désertique émeraude sont célèbres.",
+        "fact": "Le wadi Shab, où l'on nage jusqu'à une cascade dans une grotte, est un paysage exceptionnel."
+      }
+    }
+  },
+  {
+    "id": "land_qat",
+    "category": "landmarks",
+    "emoji": "🏛️",
+    "prompt": "이슬람 미술관 & 펄 카타르",
+    "promptEn": "Museum of Islamic Art, Doha",
+    "countryId": "QAT",
+    "lat": 25.1982,
+    "lng": 51.1912,
+    "continent": "아시아",
+    "hint": "바다 위 인공섬에 기하학적 백색 석회암으로 지은 미래형 미술관이에요.",
+    "fact": "루브르 피라미드를 설계한 건축가 I.M. 페이의 만년 걸작입니다.",
+    "imageAsset": "assets/images/landmarks/land_qat.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A futuristic museum of white geometric limestone on an artificial island in the sea.",
+        "fact": "It is the late masterpiece of architect I.M. Pei, who designed the Louvre Pyramid."
+      },
+      "ja": {
+        "prompt": "イスラム美術館＆ザ・パール・カタール",
+        "hint": "海上の人工島に幾何学的な白色の石灰岩で建てた未来的な美術館です。",
+        "fact": "ルーヴル・ピラミッドを設計した建築家I.M.ペイの晩年の傑作です。"
+      },
+      "zh": {
+        "prompt": "伊斯兰艺术博物馆与珍珠岛",
+        "hint": "建在海上人工岛上、用几何形白色石灰岩建造的未来派美术馆。",
+        "fact": "是设计卢浮宫金字塔的建筑师贝聿铭晚年的杰作。"
+      },
+      "es": {
+        "prompt": "Museo de Arte Islámico de Doha",
+        "hint": "Es un museo futurista de piedra caliza blanca geométrica, en una isla artificial sobre el mar.",
+        "fact": "Es la obra maestra final de I. M. Pei, el arquitecto que diseñó la pirámide del Louvre."
+      },
+      "fr": {
+        "prompt": "Musée d'art islamique de Doha",
+        "hint": "C'est un musée futuriste en calcaire blanc géométrique, construit sur une île artificielle en mer.",
+        "fact": "C'est le chef-d'œuvre tardif de l'architecte I. M. Pei, qui a aussi conçu la pyramide du Louvre."
+      }
+    }
+  },
+  {
+    "id": "land_uzb",
+    "category": "landmarks",
+    "emoji": "🕌",
+    "prompt": "레기스탄 광장 (사마르칸트)",
+    "promptEn": "Registan Square",
+    "countryId": "UZB",
+    "lat": 41.2627,
+    "lng": 65.7191,
+    "continent": "아시아",
+    "hint": "푸른 타일로 뒤덮인 세 개의 거대한 마드라사가 광장을 둘러싸고 있어요.",
+    "fact": "고대 실크로드의 심장부로 '동방의 진주'라 불렸습니다.",
+    "imageAsset": "assets/images/landmarks/land_uzb.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "Three huge madrasas covered in blue tiles surround a square.",
+        "fact": "The heart of the ancient Silk Road, it was called the 'Pearl of the East'."
+      },
+      "ja": {
+        "prompt": "レギスタン広場（サマルカンド）",
+        "hint": "青いタイルで覆われた3つの巨大なマドラサが広場を囲んでいます。",
+        "fact": "古代シルクロードの中心部で、「東方の真珠」と呼ばれました。"
+      },
+      "zh": {
+        "prompt": "雷吉斯坦广场（撒马尔罕）",
+        "hint": "三座覆盖蓝色瓷砖的巨大经学院环绕着广场。",
+        "fact": "作为古代丝绸之路的心脏，被称为“东方明珠”。"
+      },
+      "es": {
+        "prompt": "Plaza del Registán (Samarcanda)",
+        "hint": "Tres enormes madrasas cubiertas de azulejos azules rodean la plaza.",
+        "fact": "Fue el corazón de la antigua Ruta de la Seda y la llamaban la 'perla de Oriente'."
+      },
+      "fr": {
+        "prompt": "Place du Régistan (Samarcande)",
+        "hint": "Trois immenses madrasas couvertes de tuiles bleues entourent la place.",
+        "fact": "Cœur de l'ancienne Route de la soie, on l'appelait la « perle de l'Orient »."
+      }
+    }
+  },
+  {
+    "id": "land_kaz",
+    "category": "landmarks",
+    "emoji": "🗼",
+    "prompt": "바이테레크 타워 & 차른 협곡",
+    "promptEn": "Baiterek Tower & Charyn Canyon",
+    "countryId": "KAZ",
+    "lat": 47.9608,
+    "lng": 66.1849,
+    "continent": "아시아",
+    "hint": "신화 속 전설의 새가 나무 위에 황금 알을 낳은 모습을 형상화한 타워예요.",
+    "fact": "붉은 바위가 펼쳐진 차른 협곡은 '중앙아시아의 그랜드 캐니언'으로 불립니다.",
+    "imageAsset": "assets/images/landmarks/land_kaz.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A tower shaped like a mythical bird laying a golden egg on a tree.",
+        "fact": "The red rock canyon of Charyn is called the 'Grand Canyon of Central Asia'."
+      },
+      "ja": {
+        "prompt": "バイテレクタワー＆チャリン渓谷",
+        "hint": "神話に登場する伝説の鳥が木の上に金の卵を産んだ姿をかたどったタワーです。",
+        "fact": "赤い岩が広がるチャリン渓谷は「中央アジアのグランドキャニオン」と呼ばれます。"
+      },
+      "zh": {
+        "prompt": "拜特雷克塔与恰伦峡谷",
+        "hint": "将神话中传说之鸟在树上产下金蛋的形象化作塔楼。",
+        "fact": "红色岩石展开的恰伦峡谷被称为“中亚大峡谷”。"
+      },
+      "es": {
+        "prompt": "Torre Baiterek y cañón de Charyn",
+        "hint": "Es una torre que representa a un ave legendaria poniendo un huevo de oro sobre un árbol.",
+        "fact": "El cañón de Charyn, de rocas rojas, es conocido como el 'Gran Cañón de Asia Central'."
+      },
+      "fr": {
+        "prompt": "Tour Baïterek et canyon de Charyn",
+        "hint": "C'est une tour qui représente l'oiseau légendaire pondant un œuf d'or sur un arbre.",
+        "fact": "Le canyon de Charyn, aux rochers rouges, est appelé le « Grand Canyon d'Asie centrale »."
+      }
+    }
+  },
+  {
+    "id": "land_mmr",
+    "category": "landmarks",
+    "emoji": "🎈",
+    "prompt": "바간 불탑 평원 (Bagan)",
+    "promptEn": "Bagan Temples",
+    "countryId": "MMR",
+    "lat": 19.9726,
+    "lng": 96.9377,
+    "continent": "아시아",
+    "hint": "붉은 평원 위에 2,000개가 넘는 고대 불탑과 사원이 끝없이 펼쳐져 있어요.",
+    "fact": "해 뜰 녘 불탑 위로 열기구가 떠오르는 풍경이 장관입니다.",
+    "imageAsset": "assets/images/landmarks/land_mmr.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "More than 2,000 ancient pagodas and temples stretch endlessly across a red plain.",
+        "fact": "At sunrise, hot air balloons float above the pagodas in a spectacular view."
+      },
+      "ja": {
+        "prompt": "バガンの仏塔平原",
+        "hint": "赤い平原の上に2,000を超える古代の仏塔や寺院が果てしなく広がっています。",
+        "fact": "日の出の頃、仏塔の上に気球が浮かぶ風景が壮観です。"
+      },
+      "zh": {
+        "prompt": "蒲甘佛塔平原",
+        "hint": "红色平原上2000多座古代佛塔和寺庙无尽展开。",
+        "fact": "日出时热气球升上佛塔上空的景色蔚为壮观。"
+      },
+      "es": {
+        "prompt": "Templos de Bagán",
+        "hint": "Son más de 2 000 pagodas y templos antiguos que se extienden sin fin sobre una llanura roja.",
+        "fact": "Al amanecer, los globos que flotan sobre las pagodas crean un paisaje espectacular."
+      },
+      "fr": {
+        "prompt": "Temples de Bagan",
+        "hint": "Plus de 2 000 stupas et temples antiques s'étendent à perte de vue sur une plaine rouge.",
+        "fact": "Au lever du soleil, le spectacle des montgolfières au-dessus des stupas est magnifique."
+      }
+    }
+  },
+  {
+    "id": "land_phl",
+    "category": "landmarks",
+    "emoji": "🍫",
+    "prompt": "초콜릿 힐 & 팔라완 지하강",
+    "promptEn": "Chocolate Hills & Palawan",
+    "countryId": "PHL",
+    "lat": 15.0797,
+    "lng": 121.8625,
+    "continent": "아시아",
+    "hint": "보홀 섬에 1,200개 이상의 원뿔형 언덕이 건기마다 초콜릿색으로 변해요.",
+    "fact": "팔라완 푸에르토 프린세사 지하강은 세계 7대 자연경관에 선정됐습니다.",
+    "imageAsset": "assets/images/landmarks/land_phl.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "More than 1,200 cone-shaped hills on Bohol Island turn chocolate-colored in the dry season.",
+        "fact": "The Puerto Princesa Underground River in Palawan was selected as one of the New7Wonders of Nature."
+      },
+      "ja": {
+        "prompt": "チョコレート・ヒルズ＆パラワン地下河川",
+        "hint": "ボホール島に1,200以上の円すい形の丘があり、乾季にはチョコレート色に変わります。",
+        "fact": "パラワンのプエルト・プリンセサ地下河は世界七大自然景観に選ばれました。"
+      },
+      "zh": {
+        "prompt": "巧克力山与巴拉望地下河",
+        "hint": "保和岛上1200多个圆锥形山丘每逢旱季变成巧克力色。",
+        "fact": "巴拉望普林塞萨港地下河被选为世界七大自然景观之一。"
+      },
+      "es": {
+        "prompt": "Colinas de Chocolate y río subterráneo de Palawan",
+        "hint": "En la isla de Bohol hay más de 1 200 colinas cónicas que se vuelven de color chocolate en la estación seca.",
+        "fact": "El río subterráneo de Puerto Princesa, en Palawan, fue elegido una de las siete maravillas naturales del mundo."
+      },
+      "fr": {
+        "prompt": "Collines de chocolat et rivière souterraine de Palawan",
+        "hint": "Sur l'île de Bohol, plus de 1 200 collines coniques deviennent couleur chocolat pendant la saison sèche.",
+        "fact": "La rivière souterraine de Puerto Princesa, à Palawan, fait partie des sept merveilles naturelles du monde."
+      }
+    }
+  },
+  {
+    "id": "land_lka",
+    "category": "landmarks",
+    "emoji": "🪨",
+    "prompt": "시기리야 바위 요새",
+    "promptEn": "Sigiriya Rock Fortress",
+    "countryId": "LKA",
+    "lat": 8.2711,
+    "lng": 80.6476,
+    "continent": "아시아",
+    "hint": "정글 한가운데 200m 높이로 솟은 거대한 바위 꼭대기에 세운 고대 왕궁이에요.",
+    "fact": "바위 입구에 거대한 사자 발 조각이 남아 있어 '사자의 바위'라 불립니다.",
+    "imageAsset": "assets/images/landmarks/land_lka.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "An ancient royal palace built atop a giant rock rising 200 meters from the jungle.",
+        "fact": "A giant lion's paw carving remains at the rock's entrance, so it is called the 'Lion's Rock'."
+      },
+      "ja": {
+        "prompt": "シーギリヤ・ロック",
+        "hint": "ジャングルの真ん中で200mの高さにそびえる巨大な岩の頂上に建てられた古代の王宮です。",
+        "fact": "岩の入口に巨大なライオンの足の彫刻が残り、「ライオンの岩」と呼ばれます。"
+      },
+      "zh": {
+        "prompt": "希格里耶岩石要塞",
+        "hint": "在丛林中高200米的巨大岩石顶上建造的古代王宫。",
+        "fact": "岩石入口处留有巨大的狮爪雕刻，因此被称为“狮子岩”。"
+      },
+      "es": {
+        "prompt": "Fortaleza rocosa de Sigiriya",
+        "hint": "Es un antiguo palacio real construido sobre una enorme roca de 200 m en medio de la selva.",
+        "fact": "En la entrada de la roca quedan las garras de un león gigante, por eso la llaman la 'roca del león'."
+      },
+      "fr": {
+        "prompt": "Forteresse rocheuse de Sigiriya",
+        "hint": "C'est un ancien palais royal construit au sommet d'un immense rocher de 200 m, au cœur de la jungle.",
+        "fact": "Des pattes de lion géantes subsistent à l'entrée du rocher, d'où son nom de « rocher du lion »."
+      }
+    }
+  },
+  {
+    "id": "land_btn",
+    "category": "landmarks",
+    "emoji": "🏔️",
+    "prompt": "탁상 사원 (호랑이 둥지)",
+    "promptEn": "Paro Taktsang (Tiger's Nest)",
+    "countryId": "BTN",
+    "lat": 27.404,
+    "lng": 90.5844,
+    "continent": "아시아",
+    "hint": "해발 3,120m 수직 절벽에 아슬아슬하게 매달려 있는 히말라야 불교 사원이에요.",
+    "fact": "부탄의 가장 신성한 순례지로 구름 위에 떠 있는 듯한 풍경을 자랑합니다.",
+    "imageAsset": "assets/images/landmarks/land_btn.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A Himalayan Buddhist temple clinging precariously to a vertical cliff 3,120 meters high.",
+        "fact": "It is Bhutan's most sacred pilgrimage site, with a view that looks as if it floats above the clouds."
+      },
+      "ja": {
+        "prompt": "タクツァン寺院（タイガーズ・ネスト）",
+        "hint": "標高3,120mの垂直の崖に危うくへばりつくように建つヒマラヤの仏教寺院です。",
+        "fact": "ブータンで最も神聖な巡礼地で、雲の上に浮かぶような景色を誇ります。"
+      },
+      "zh": {
+        "prompt": "虎穴寺",
+        "hint": "在海拔3120米的垂直悬崖上险险悬挂的喜马拉雅佛教寺庙。",
+        "fact": "是不丹最神圣的朝圣地，风景宛如漂浮在云端。"
+      },
+      "es": {
+        "prompt": "Monasterio de Taktsang (el Nido del Tigre)",
+        "hint": "Es un templo budista del Himalaya que cuelga peligrosamente de un acantilado vertical, a 3 120 m.",
+        "fact": "Es el lugar de peregrinación más sagrado de Bután, con vistas que parecen flotar sobre las nubes."
+      },
+      "fr": {
+        "prompt": "Monastère de Paro Taktsang (nid du tigre)",
+        "hint": "C'est un temple bouddhiste himalayen, suspendu à une falaise verticale de 3 120 m d'altitude.",
+        "fact": "C'est le lieu de pèlerinage le plus sacré du Bhoutan, qui semble flotter au-dessus des nuages."
+      }
+    }
+  },
+  {
+    "id": "land_mdv",
+    "category": "landmarks",
+    "emoji": "🏝️",
+    "prompt": "수상 방갈로 & 바아 아톨",
+    "promptEn": "Maldives Overwater Villas",
+    "countryId": "MDV",
+    "lat": 4.192,
+    "lng": 73.506,
+    "continent": "아시아",
+    "hint": "투명한 에메랄드빛 라군 위에 나무 다리로 이어진 수상 빌라가 펼쳐져 있어요.",
+    "fact": "밤이 되면 발광 플랑크톤이 해변을 별빛처럼 비추기도 합니다.",
+    "imageAsset": "assets/images/landmarks/land_mdv.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "Overwater villas connected by wooden walkways above a clear emerald lagoon.",
+        "fact": "At night, glowing plankton sometimes light up the beach like starlight."
+      },
+      "ja": {
+        "prompt": "水上バンガロー＆バア環礁",
+        "hint": "透明なエメラルド色のラグーンの上に木の橋でつながれた水上ヴィラが広がっています。",
+        "fact": "夜になると発光プランクトンがビーチを星明かりのように照らすこともあります。"
+      },
+      "zh": {
+        "prompt": "水上别墅与芭环礁",
+        "hint": "在清澈的翡翠色泻湖上，木桥连接的水上别墅展开。",
+        "fact": "夜晚发光浮游生物会把海滩照得像星光一样。"
+      },
+      "es": {
+        "prompt": "Villas sobre el agua de Maldivas",
+        "hint": "Sobre una laguna transparente de color esmeralda se extienden villas sobre el agua unidas por pasarelas de madera.",
+        "fact": "Por la noche, el plancton luminoso ilumina la playa como si fuera un cielo estrellado."
+      },
+      "fr": {
+        "prompt": "Villas sur pilotis et atoll de Baa",
+        "hint": "Des villas sur pilotis reliées par des passerelles de bois s'étendent sur un lagon émeraude transparent.",
+        "fact": "La nuit, le plancton luminescent illumine parfois la plage comme des étoiles."
+      }
+    }
+  },
+  {
+    "id": "land_mng",
+    "category": "landmarks",
+    "emoji": "🏜️",
+    "prompt": "고비 사막 & 테를지 국립공원",
+    "promptEn": "Gobi Desert & Terelj",
+    "countryId": "MNG",
+    "lat": 47.7754,
+    "lng": 102.8995,
+    "continent": "아시아",
+    "hint": "끝없는 모래 언덕과 공룡 화석, 전통 가옥 게르가 펼쳐진 대자연이에요.",
+    "fact": "세계에서 가장 유명한 공룡 알 화석이 처음 발견된 곳이기도 합니다.",
+    "imageAsset": "assets/images/landmarks/land_mng.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "Endless sand dunes, dinosaur fossils, and traditional ger homes spread across a great wilderness.",
+        "fact": "It is also where the world's most famous dinosaur egg fossils were first discovered."
+      },
+      "ja": {
+        "prompt": "ゴビ砂漠＆テレルジ国立公園",
+        "hint": "果てしない砂丘と恐竜の化石、伝統的な住居ゲルが広がる大自然です。",
+        "fact": "世界で最も有名な恐竜の卵の化石が初めて発見された場所でもあります。"
+      },
+      "zh": {
+        "prompt": "戈壁沙漠与特列尔吉国家公园",
+        "hint": "无尽的沙丘、恐龙化石和传统民居蒙古包展开的大自然。",
+        "fact": "也是世界上最著名的恐龙蛋化石首次发现的地方。"
+      },
+      "es": {
+        "prompt": "Desierto de Gobi y parque nacional de Terelj",
+        "hint": "Es una gran naturaleza de dunas infinitas, fósiles de dinosaurio y gers, las casas tradicionales.",
+        "fact": "También es el lugar donde se descubrieron por primera vez los huevos de dinosaurio más famosos del mundo."
+      },
+      "fr": {
+        "prompt": "Désert de Gobi et parc national de Terelj",
+        "hint": "C'est une nature immense : des dunes de sable sans fin, des fossiles de dinosaures et des maisons traditionnelles, les gers.",
+        "fact": "C'est aussi là qu'ont été découverts les premiers fossiles d'œufs de dinosaures les plus célèbres au monde."
+      }
+    }
+  },
+  {
+    "id": "land_ken",
+    "category": "landmarks",
+    "emoji": "🦒",
+    "prompt": "마사이마라 국립보호구",
+    "promptEn": "Maasai Mara",
+    "countryId": "KEN",
+    "lat": 0.6669,
+    "lng": 37.5323,
+    "continent": "아프리카",
+    "hint": "매년 수백만 마리의 누와 얼룩말이 강을 건너는 야생 대이동이 펼쳐져요.",
+    "fact": "아프리카 사파리 '빅5' 야생동물을 만날 수 있는 대표 명소입니다.",
+    "imageAsset": "assets/images/landmarks/land_ken.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "The great wildlife migration, where millions of wildebeest and zebras cross a river every year.",
+        "fact": "It is the signature safari destination where you can meet Africa's 'Big Five' wild animals."
+      },
+      "ja": {
+        "prompt": "マサイマラ国立保護区",
+        "hint": "毎年数百万頭のヌーとシマウマが川を渡る野生の大移動が繰り広げられます。",
+        "fact": "アフリカサファリの「ビッグ5」の野生動物に出会える代表的な名所です。"
+      },
+      "zh": {
+        "prompt": "马赛马拉国家保护区",
+        "hint": "每年数百万头角马和斑马渡河的野生大迁徙上演。",
+        "fact": "是可以见到非洲狩猎游“五大”野生动物的代表名胜。"
+      },
+      "es": {
+        "prompt": "Masái Mara",
+        "hint": "Cada año, millones de ñus y cebras cruzan el río en la gran migración salvaje.",
+        "fact": "Es el lugar emblemático para ver los 'Cinco Grandes' del safari africano."
+      },
+      "fr": {
+        "prompt": "Masaï Mara",
+        "hint": "Chaque année, des millions de gnous et de zèbres traversent la rivière dans une grande migration sauvage.",
+        "fact": "C'est le lieu emblématique du safari africain, où l'on peut voir les « Big Five »."
+      }
+    }
+  },
+  {
+    "id": "land_eth",
+    "category": "landmarks",
+    "emoji": "⛪",
+    "prompt": "랄리벨라 암굴 교회",
+    "promptEn": "Rock-Hewn Churches of Lalibela",
+    "countryId": "ETH",
+    "lat": 9.1647,
+    "lng": 38.9352,
+    "continent": "아프리카",
+    "hint": "땅속 붉은 화산암을 위에서 아래로 통째로 파내어 만든 11개의 십자가 교회예요.",
+    "fact": "12세기에 지어진 놀라운 건축물로 '아프리카의 페트라'라 불립니다.",
+    "imageAsset": "assets/images/landmarks/land_eth.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "Eleven cross-shaped churches carved straight down into red volcanic rock underground.",
+        "fact": "Built in the 12th century, this astonishing architecture is called the 'Petra of Africa'."
+      },
+      "ja": {
+        "prompt": "ラリベラの岩窟教会",
+        "hint": "地中の赤い火山岩を上から下へ丸ごと掘り抜いて作った11の十字架の教会です。",
+        "fact": "12世紀に建てられた驚くべき建築物で、「アフリカのペトラ」と呼ばれます。"
+      },
+      "zh": {
+        "prompt": "拉利贝拉岩石教堂",
+        "hint": "在地下红色火山岩中自上而下整块凿出的11座十字架教堂。",
+        "fact": "建于12世纪的惊人建筑，被称为“非洲的佩特拉”。"
+      },
+      "es": {
+        "prompt": "Iglesias rupestres de Lalibela",
+        "hint": "Son 11 iglesias de la cruz excavadas de arriba abajo en la roca volcánica roja bajo tierra.",
+        "fact": "Son construcciones asombrosas del siglo XII, conocidas como 'la Petra de África'."
+      },
+      "fr": {
+        "prompt": "Églises rupestres de Lalibela",
+        "hint": "Ce sont 11 églises en croix, taillées de haut en bas dans la roche volcanique rouge souterraine.",
+        "fact": "Construites au XIIe siècle, ces œuvres étonnantes sont appelées la « Pétra d'Afrique »."
+      }
+    }
+  },
+  {
+    "id": "land_nam",
+    "category": "landmarks",
+    "emoji": "🏜️",
+    "prompt": "소수스블레이 붉은 모래 언덕",
+    "promptEn": "Sossusvlei & Deadvlei",
+    "countryId": "NAM",
+    "lat": -21.8193,
+    "lng": 18.1414,
+    "continent": "아프리카",
+    "hint": "높이 300m의 붉은 사구와 하얀 소금 평원 위 검은 고목들이 초현실적이에요.",
+    "fact": "지구에서 가장 오래된 사막인 나미브 사막의 하이라이트입니다.",
+    "imageAsset": "assets/images/landmarks/land_nam.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A surreal scene of 300-meter red dunes and black dead trees on a white salt plain.",
+        "fact": "It is the highlight of the Namib Desert, the oldest desert on Earth."
+      },
+      "ja": {
+        "prompt": "ソススフレイの赤い砂丘",
+        "hint": "高さ300mの赤い砂丘と白い塩原の上の黒い枯れ木が非現実的です。",
+        "fact": "地球で最も古い砂漠であるナミブ砂漠のハイライトです。"
+      },
+      "zh": {
+        "prompt": "索苏斯弗莱红色沙丘",
+        "hint": "高300米的红色沙丘与白色盐原上的黑色枯树超现实。",
+        "fact": "是地球上最古老的沙漠纳米布沙漠的精华。"
+      },
+      "es": {
+        "prompt": "Sossusvlei y Deadvlei",
+        "hint": "Son surreales las dunas rojas de 300 m y los árboles negros muertos sobre una llanura blanca de sal.",
+        "fact": "Es lo más destacado del desierto de Namibia, el desierto más antiguo de la Tierra."
+      },
+      "fr": {
+        "prompt": "Dunes rouges de Sossusvlei",
+        "hint": "Ses dunes rouges de 300 m et ses arbres morts noirs sur une plaine de sel blanche sont surréalistes.",
+        "fact": "C'est le point fort du désert du Namib, le plus ancien désert de la Terre."
+      }
+    }
+  },
+  {
+    "id": "land_bwa",
+    "category": "landmarks",
+    "emoji": "🐘",
+    "prompt": "오카방고 델타",
+    "promptEn": "Okavango Delta",
+    "countryId": "BWA",
+    "lat": -22.5231,
+    "lng": 24.5854,
+    "continent": "아프리카",
+    "hint": "바다로 흘러가지 않고 사막 한가운데 거대한 습지 오아시스를 이루는 강이에요.",
+    "fact": "아프리카에서 코끼리 개체 수가 가장 많은 생태 천국입니다.",
+    "imageAsset": "assets/images/landmarks/land_bwa.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A river that never reaches the sea, forming a huge wetland oasis in the middle of the desert.",
+        "fact": "It is an ecological paradise with the largest elephant population in Africa."
+      },
+      "ja": {
+        "prompt": "オカバンゴ・デルタ",
+        "hint": "海へ流れず、砂漠の真ん中に巨大な湿地のオアシスを作る川です。",
+        "fact": "アフリカでゾウの数が最も多い生態系の楽園です。"
+      },
+      "zh": {
+        "prompt": "奥卡万戈三角洲",
+        "hint": "不流入大海，而是在沙漠中央形成巨大湿地绿洲的河流。",
+        "fact": "是非洲大象数量最多的生态天堂。"
+      },
+      "es": {
+        "prompt": "Delta del Okavango",
+        "hint": "Es un río que no desemboca en el mar y forma un enorme humedal oasis en medio del desierto.",
+        "fact": "Es un paraíso ecológico con la mayor población de elefantes de África."
+      },
+      "fr": {
+        "prompt": "Delta de l'Okavango",
+        "hint": "C'est une rivière qui ne se jette pas dans la mer, mais forme un immense marais oasis au milieu du désert.",
+        "fact": "C'est un paradis écologique qui abrite la plus grande population d'éléphants d'Afrique."
+      }
+    }
+  },
+  {
+    "id": "land_tun",
+    "category": "landmarks",
+    "emoji": "🏟️",
+    "prompt": "엘젬 원형경기장 & 카르타고",
+    "promptEn": "Amphitheatre of El Jem",
+    "countryId": "TUN",
+    "lat": 34.2404,
+    "lng": 9.7664,
+    "continent": "아프리카",
+    "hint": "북아프리카에 완벽하게 남아 있는 고대 로마의 거대한 원형경기장이에요.",
+    "fact": "이탈리아 콜로세움 다음으로 보존 상태가 뛰어난 유적 중 하나입니다.",
+    "imageAsset": "assets/images/landmarks/land_tun.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A huge ancient Roman amphitheater perfectly preserved in North Africa.",
+        "fact": "It is one of the best-preserved ruins after the Colosseum in Italy."
+      },
+      "ja": {
+        "prompt": "エル・ジェムの円形闘技場＆カルタゴ",
+        "hint": "北アフリカに完璧な姿で残る古代ローマの巨大な円形闘技場です。",
+        "fact": "イタリアのコロッセオに次いで保存状態が優れた遺跡の一つです。"
+      },
+      "zh": {
+        "prompt": "埃尔杰姆圆形剧场与迦太基",
+        "hint": "北非保存完好的古代罗马巨大圆形剧场。",
+        "fact": "是仅次于意大利斗兽场、保存状态极佳的遗址之一。"
+      },
+      "es": {
+        "prompt": "Anfiteatro de El Jem y Cartago",
+        "hint": "Es el enorme anfiteatro romano mejor conservado del norte de África.",
+        "fact": "Es una de las ruinas mejor conservadas después del Coliseo de Italia."
+      },
+      "fr": {
+        "prompt": "Amphithéâtre d'El Jem et Carthage",
+        "hint": "C'est un immense amphithéâtre romain antique, parfaitement conservé, en Afrique du Nord.",
+        "fact": "C'est l'une des ruines les mieux conservées après le Colisée de Rome."
+      }
+    }
+  },
+  {
+    "id": "land_dza",
+    "category": "landmarks",
+    "emoji": "🏛️",
+    "prompt": "팀가드 로마 유적 & 타실리 나제르",
+    "promptEn": "Timgad & Tassili n'Ajjer",
+    "countryId": "DZA",
+    "lat": 29.2552,
+    "lng": 1.7861,
+    "continent": "아프리카",
+    "hint": "사하라 사막 바위에 새겨진 1만 년 전 암각화와 로마의 격자형 계획도시예요.",
+    "fact": "사하라가 한때 푸른 초원이었음을 보여주는 고대 동물 벽화가 남아 있습니다.",
+    "imageAsset": "assets/images/landmarks/land_dza.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "Rock carvings from 10,000 years ago in the Sahara Desert, and a Roman grid-planned city.",
+        "fact": "Ancient animal murals remain, showing that the Sahara was once a green grassland."
+      },
+      "ja": {
+        "prompt": "ティムガードのローマ遺跡＆タシリ・ナジェール",
+        "hint": "サハラ砂漠の岩に刻まれた1万年前の岩絵と、ローマの格子状の計画都市です。",
+        "fact": "サハラがかつて緑の草原だったことを示す古代の動物の壁画が残っています。"
+      },
+      "zh": {
+        "prompt": "廷加德罗马遗址与塔西利·恩阿耶尔",
+        "hint": "撒哈拉沙漠岩石上1万年前的岩画与罗马网格状规划城市。",
+        "fact": "留有古代动物壁画，显示撒哈拉曾是一片绿色草原。"
+      },
+      "es": {
+        "prompt": "Timgad y Tassili n’Ajjer",
+        "hint": "Son grabados rupestres de hace 10 000 años en las rocas del Sahara y una ciudad romana de trazado en cuadrícula.",
+        "fact": "Sus antiguas pinturas de animales muestran que el Sahara fue una vez una pradera verde."
+      },
+      "fr": {
+        "prompt": "Timgad et Tassili n'Ajjer",
+        "hint": "Ce sont des gravures rupestres vieilles de 10 000 ans et une ville romaine au plan en damier, dans le désert du Sahara.",
+        "fact": "Des peintures murales d'animaux antiques montrent que le Sahara était autrefois une prairie verte."
+      }
+    }
+  },
+  {
+    "id": "land_sen",
+    "category": "landmarks",
+    "emoji": "🩷",
+    "prompt": "레트바 호수 (핑크 호수)",
+    "promptEn": "Lake Retba (Pink Lake)",
+    "countryId": "SEN",
+    "lat": 14.0334,
+    "lng": -14.3803,
+    "continent": "아프리카",
+    "hint": "높은 염분과 미세조류 덕분에 호수 물이 딸기우유빛 핑크색으로 빛나요.",
+    "fact": "사해처럼 염도가 매우 높아 몸이 저절로 물에 뜹니다.",
+    "imageAsset": "assets/images/landmarks/land_sen.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "Thanks to high salt content and microalgae, the lake water glows a strawberry-milk pink.",
+        "fact": "Its salt content is so high, like the Dead Sea, that your body floats on its own."
+      },
+      "ja": {
+        "prompt": "レトバ湖（ピンクレイク）",
+        "hint": "高い塩分と微細藻類のおかげで、湖の水がイチゴミルク色のピンクに輝きます。",
+        "fact": "死海のように塩分濃度が非常に高く、体が自然に水に浮きます。"
+      },
+      "zh": {
+        "prompt": "雷特巴湖（粉红湖）",
+        "hint": "因高盐分和微藻，湖水呈现草莓牛奶般的粉红色。",
+        "fact": "像死海一样盐度极高，身体会自然漂浮。"
+      },
+      "es": {
+        "prompt": "Lago Retba (el lago rosa)",
+        "hint": "Gracias a su alta salinidad y a las microalgas, el agua del lago brilla de un rosa lechoso.",
+        "fact": "Su salinidad es tan alta, como la del mar Muerto, que el cuerpo flota solo."
+      },
+      "fr": {
+        "prompt": "Lac Retba (lac rose)",
+        "hint": "Grâce à sa forte salinité et à ses micro-algues, l'eau du lac brille d'une couleur rose, comme du lait à la fraise.",
+        "fact": "Comme la mer Morte, sa salinité est si élevée que le corps flotte tout seul."
+      }
+    }
+  },
+  {
+    "id": "land_col",
+    "category": "landmarks",
+    "emoji": "⛪",
+    "prompt": "라스 라하스 성당 & 카르타헤나",
+    "promptEn": "Las Lajas Sanctuary",
+    "countryId": "COL",
+    "lat": 3.4756,
+    "lng": -72.6848,
+    "continent": "남아메리카",
+    "hint": "깊은 협곡 강물 위에 다리처럼 지어진 동화 속 고딕 성당이에요.",
+    "fact": "카리브해의 알록달록한 성곽 도시 카르타헤나도 세계적인 명소입니다.",
+    "imageAsset": "assets/images/landmarks/land_col.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A fairy-tale Gothic cathedral built like a bridge over a deep canyon river.",
+        "fact": "The colorful walled city of Cartagena in the Caribbean is also a world-famous attraction."
+      },
+      "ja": {
+        "prompt": "ラス・ラハス教会＆カルタヘナ",
+        "hint": "深い渓谷の川の上に橋のように建てられた、おとぎ話に出てくるゴシック様式の教会です。",
+        "fact": "カリブ海の色とりどりの城壁都市カルタヘナも世界的な名所です。"
+      },
+      "zh": {
+        "prompt": "拉斯拉哈斯教堂与卡塔赫纳",
+        "hint": "在深峡谷河水上像桥一样建造的童话般哥特式教堂。",
+        "fact": "加勒比海色彩缤纷的城墙城市卡塔赫纳也是世界级名胜。"
+      },
+      "es": {
+        "prompt": "Santuario de Las Lajas y Cartagena",
+        "hint": "Es una iglesia gótica de cuento construida como un puente sobre el río de un profundo cañón.",
+        "fact": "La colorida ciudad amurallada caribeña de Cartagena también es un destino de fama mundial."
+      },
+      "fr": {
+        "prompt": "Sanctuaire de Las Lajas et Carthagène",
+        "hint": "C'est une cathédrale gothique de conte de fées, construite comme un pont au-dessus d'une rivière de canyon profond.",
+        "fact": "Carthagène, ville fortifiée colorée des Caraïbes, est aussi une destination de renommée mondiale."
+      }
+    }
+  },
+  {
+    "id": "land_ven",
+    "category": "landmarks",
+    "emoji": "💧",
+    "prompt": "앙헬 폭포 (Angel Falls)",
+    "promptEn": "Angel Falls",
+    "countryId": "VEN",
+    "lat": 7.1295,
+    "lng": -66.0909,
+    "continent": "남아메리카",
+    "hint": "테푸이 고원 절벽에서 979m 아래로 떨어지는 세계에서 가장 높은 폭포예요.",
+    "fact": "너무 높아서 물줄기가 바닥에 닿기 전에 안개로 흩어지기도 합니다.",
+    "imageAsset": "assets/images/landmarks/land_ven.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "The world's tallest waterfall, dropping 979 meters from a tepui plateau cliff.",
+        "fact": "It is so tall that the falling water sometimes disperses into mist before reaching the ground."
+      },
+      "ja": {
+        "prompt": "アンヘルの滝",
+        "hint": "テプイ高原の崖から979m下へ落ちる、世界で最も高い滝です。",
+        "fact": "あまりに高いため、水流が地面に届く前に霧になって散ることもあります。"
+      },
+      "zh": {
+        "prompt": "安赫尔瀑布",
+        "hint": "从特普伊高原悬崖落差979米的世界最高瀑布。",
+        "fact": "太高了，水流有时在落到地面之前就散成雾气。"
+      },
+      "es": {
+        "prompt": "Salto Ángel",
+        "hint": "Es la catarata más alta del mundo, que cae 979 m desde el acantilado de la meseta del tepuy.",
+        "fact": "Es tan alta que el agua a veces se dispersa en niebla antes de llegar al suelo."
+      },
+      "fr": {
+        "prompt": "Salto Ángel (chutes Angel)",
+        "hint": "C'est la plus haute chute du monde, qui tombe de 979 m depuis une falaise du plateau des tepuis.",
+        "fact": "Elle est si haute que l'eau se disperse parfois en brume avant d'atteindre le sol."
+      }
+    }
+  },
+  {
+    "id": "land_cri",
+    "category": "landmarks",
+    "emoji": "🌋",
+    "prompt": "아레날 화산 & 몬테베르데 운무림",
+    "promptEn": "Arenal Volcano & Monteverde",
+    "countryId": "CRI",
+    "lat": 9.7459,
+    "lng": -84.0311,
+    "continent": "북아메리카",
+    "hint": "구름이 감싸는 열대 우림 다리 위에서 나무늘보와 화려한 새들을 만나요.",
+    "fact": "전 세계 생물 다양성의 약 5%가 이 작은 나라에 모여 있습니다.",
+    "imageAsset": "assets/images/landmarks/land_cri.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "Sloths and colorful birds on bridges through cloud-covered tropical rainforest.",
+        "fact": "About 5% of the world's biodiversity is gathered in this small country."
+      },
+      "ja": {
+        "prompt": "アレナル火山＆モンテベルデの雲霧林",
+        "hint": "雲に包まれた熱帯雨林のつり橋の上から、ナマケモノや色鮮やかな鳥たちに出会います。",
+        "fact": "世界の生物多様性の約5%がこの小さな国に集まっています。"
+      },
+      "zh": {
+        "prompt": "阿雷纳火山与蒙特沃德云雾林",
+        "hint": "在云雾缭绕的热带雨林吊桥上遇见树懒和艳丽的鸟儿。",
+        "fact": "全世界约5%的生物多样性集中在这个小国。"
+      },
+      "es": {
+        "prompt": "Volcán Arenal y Monteverde",
+        "hint": "Sobre puentes de la selva tropical envuelta en nubes se ven perezosos y aves coloridas.",
+        "fact": "Alrededor del 5 % de la biodiversidad mundial se concentra en este pequeño país."
+      },
+      "fr": {
+        "prompt": "Volcan Arenal et Monteverde",
+        "hint": "Sur un pont suspendu dans la forêt tropicale nuageuse, on rencontre des paresseux et des oiseaux colorés.",
+        "fact": "Environ 5 % de la biodiversité mondiale se concentre dans ce petit pays."
+      }
+    }
+  },
+  {
+    "id": "land_gtm",
+    "category": "landmarks",
+    "emoji": "🔺",
+    "prompt": "티칼 마야 유적 (Tikal)",
+    "promptEn": "Tikal",
+    "countryId": "GTM",
+    "lat": 15.5576,
+    "lng": -90.2277,
+    "continent": "북아메리카",
+    "hint": "울창한 정글 나무 위로 70m 높이의 고대 마야 피라미드 신전이 솟아 있어요.",
+    "fact": "영화 스타워즈의 반란군 기지 야빈 4 촬영지로도 쓰였습니다.",
+    "imageAsset": "assets/images/landmarks/land_gtm.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "An ancient Maya pyramid temple, 70 meters tall, rising above the dense jungle trees.",
+        "fact": "It was also used as the filming location for the Rebel base Yavin 4 in Star Wars."
+      },
+      "ja": {
+        "prompt": "ティカル遺跡",
+        "hint": "鬱蒼としたジャングルの木々の上に70mの高さの古代マヤのピラミッド神殿がそびえています。",
+        "fact": "映画『スター・ウォーズ』の反乱軍基地ヤヴィン4の撮影地としても使われました。"
+      },
+      "zh": {
+        "prompt": "蒂卡尔玛雅遗址",
+        "hint": "茂密丛林树木之上耸立着70米高的古代玛雅金字塔神庙。",
+        "fact": "也是电影《星球大战》中反抗军基地雅文4号的拍摄地。"
+      },
+      "es": {
+        "prompt": "Ruinas mayas de Tikal",
+        "hint": "Sobre la espesa selva se eleva un templo piramidal maya de 70 m.",
+        "fact": "También se usó como la base rebelde Yavin 4 en la película Star Wars."
+      },
+      "fr": {
+        "prompt": "Tikal",
+        "hint": "Un temple-pyramide maya de 70 m de haut s'élève au-dessus des arbres de la jungle dense.",
+        "fact": "Il a aussi servi de décor pour Yavin 4, la base rebelle de Star Wars."
+      }
+    }
+  },
+  {
+    "id": "land_blz",
+    "category": "landmarks",
+    "emoji": "🔵",
+    "prompt": "그레이트 블루홀 (Great Blue Hole)",
+    "promptEn": "Great Blue Hole",
+    "countryId": "BLZ",
+    "lat": 17.3583,
+    "lng": -88.686,
+    "continent": "북아메리카",
+    "hint": "산호초 바다 한가운데 지름 300m, 깊이 124m의 완벽한 짙은 파란 원형 구멍이에요.",
+    "fact": "우주에서도 보일 만큼 선명한 세계 최고의 다이빙 명소입니다.",
+    "imageAsset": "assets/images/landmarks/land_blz.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A perfect dark-blue circular hole, 300 meters wide and 124 meters deep, in the middle of a coral reef sea.",
+        "fact": "It is one of the world's best diving spots, so clear it can be seen from space."
+      },
+      "ja": {
+        "prompt": "グレート・ブルーホール",
+        "hint": "サンゴ礁の海の真ん中にある直径300m、深さ124mの完璧な濃い青色の円形の穴です。",
+        "fact": "宇宙からも見えるほど鮮明な、世界最高のダイビングスポットです。"
+      },
+      "zh": {
+        "prompt": "大蓝洞",
+        "hint": "珊瑚礁大海中央直径300米、深124米的完美深蓝圆形洞穴。",
+        "fact": "清晰到从太空都能看到，是世界顶级潜水胜地。"
+      },
+      "es": {
+        "prompt": "Gran Agujero Azul",
+        "hint": "Es un agujero circular perfecto de color azul intenso, de 300 m de diámetro y 124 m de profundidad, en medio del mar de coral.",
+        "fact": "Es uno de los mejores lugares de buceo del mundo, tan visible que se ve desde el espacio."
+      },
+      "fr": {
+        "prompt": "Grand Trou bleu",
+        "hint": "C'est un trou bleu parfaitement circulaire, de 300 m de diamètre et 124 m de profondeur, au milieu d'une mer de corail.",
+        "fact": "C'est l'un des meilleurs sites de plongée au monde, si net qu'on le voit depuis l'espace."
+      }
+    }
+  },
+  {
+    "id": "land_cub",
+    "category": "landmarks",
+    "emoji": "🚗",
+    "prompt": "올드 아바나 & 말레콘 방파제",
+    "promptEn": "Old Havana",
+    "countryId": "CUB",
+    "lat": 21.6171,
+    "lng": -79.2647,
+    "continent": "북아메리카",
+    "hint": "1950년대 파스텔색 클래식카들이 식민지풍 광장을 달리는 낭만의 도시예요.",
+    "fact": "카리브해의 노을이 지는 8km 길이의 말레콘 해변 도로가 상징적입니다.",
+    "imageAsset": "assets/images/landmarks/land_cub.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A romantic city where pastel-colored 1950s classic cars drive around a colonial-style square.",
+        "fact": "The 8-km-long Malecón seaside road, where Caribbean sunsets fall, is its symbol."
+      },
+      "ja": {
+        "prompt": "旧市街ハバナ＆マレコン防波堤",
+        "hint": "1950年代のパステルカラーのクラシックカーが植民地風の広場を走るロマンチックな都市です。",
+        "fact": "カリブ海に沈む夕日が美しい、8kmのマレコン海岸通りが象徴的です。"
+      },
+      "zh": {
+        "prompt": "老哈瓦那与海滨大道",
+        "hint": "1950年代粉彩色老爷车行驶在殖民风格广场的浪漫城市。",
+        "fact": "加勒比海日落下8公里长的海滨大道是象征。"
+      },
+      "es": {
+        "prompt": "La Habana Vieja",
+        "hint": "Es una ciudad romántica donde los coches clásicos de colores pastel de los años 50 circulan por plazas de estilo colonial.",
+        "fact": "El malecón, un paseo marítimo de 8 km, es su símbolo al atardecer en el Caribe."
+      },
+      "fr": {
+        "prompt": "Vieille Havane et Malecón",
+        "hint": "C'est une ville romantique où des voitures classiques pastel des années 1950 roulent autour d'une place coloniale.",
+        "fact": "Le Malecón, route de bord de mer de 8 km au coucher du soleil des Caraïbes, en est le symbole."
+      }
+    }
+  },
+  {
+    "id": "land_lca",
+    "category": "landmarks",
+    "emoji": "⛰️",
+    "prompt": "피통 쌍둥이 화산봉 (The Pitons)",
+    "promptEn": "The Pitons",
+    "countryId": "LCA",
+    "lat": 13.914,
+    "lng": -60.968,
+    "continent": "북아메리카",
+    "hint": "푸른 카리브해에서 두 개의 뾰족한 녹색 화산 봉우리가 나란히 솟아 있어요.",
+    "fact": "이 나라 국기 한가운데에도 두 봉우리가 삼각형으로 그려져 있습니다.",
+    "imageAsset": "assets/images/landmarks/land_lca.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "Two pointed green volcanic peaks rising side by side from the blue Caribbean Sea.",
+        "fact": "The two peaks are also drawn as triangles in the center of this country's flag."
+      },
+      "ja": {
+        "prompt": "ピトン山（双子の火山峰）",
+        "hint": "青いカリブ海から2つの鋭い緑の火山の峰が並んでそびえています。",
+        "fact": "この国の国旗の真ん中にも、2つの峰が三角形で描かれています。"
+      },
+      "zh": {
+        "prompt": "皮通双子火山峰",
+        "hint": "碧蓝的加勒比海上两座尖尖的绿色火山峰并排耸立。",
+        "fact": "该国国旗中央也把两座山峰画成三角形。"
+      },
+      "es": {
+        "prompt": "Los Pitons",
+        "hint": "Dos picos volcánicos verdes y puntiagudos se alzan juntos desde el mar Caribe azul.",
+        "fact": "Los dos picos también aparecen como triángulos en el centro de la bandera de este país."
+      },
+      "fr": {
+        "prompt": "Pitons",
+        "hint": "Deux pics volcaniques verts et pointus s'élèvent côte à côte dans la mer bleue des Caraïbes.",
+        "fact": "Les deux pics figurent aussi en triangle au centre du drapeau du pays."
+      }
+    }
+  },
+  {
+    "id": "land_fji",
+    "category": "landmarks",
+    "emoji": "🏝️",
+    "prompt": "야사와 제도 & 산호 해안",
+    "promptEn": "Yasawa Islands",
+    "countryId": "FJI",
+    "lat": -17.8096,
+    "lng": 177.967,
+    "continent": "오세아니아",
+    "hint": "눈부신 백사장과 투명한 산호초 바다가 펼쳐진 남태평양의 낙원이에요.",
+    "fact": "영화 블루라군의 촬영지로 전 세계에 알려졌습니다.",
+    "imageAsset": "assets/images/landmarks/land_fji.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A South Pacific paradise of dazzling white beaches and clear coral seas.",
+        "fact": "It became known worldwide as the filming location for the movie The Blue Lagoon."
+      },
+      "ja": {
+        "prompt": "ヤサワ諸島＆サンゴ海岸",
+        "hint": "まぶしい白砂と透明なサンゴ礁の海が広がる南太平洋の楽園です。",
+        "fact": "映画『ブルーラグーン』の撮影地として世界中に知られています。"
+      },
+      "zh": {
+        "prompt": "亚萨瓦群岛与珊瑚海岸",
+        "hint": "耀眼的白沙滩和清澈的珊瑚礁大海展开的南太平洋乐园。",
+        "fact": "作为电影《蓝色珊瑚礁》的拍摄地闻名世界。"
+      },
+      "es": {
+        "prompt": "Islas Yasawa",
+        "hint": "Es un paraíso del Pacífico Sur de playas de arena blanca y mares transparentes de coral.",
+        "fact": "Se hizo famoso en todo el mundo como escenario de la película La laguna azul."
+      },
+      "fr": {
+        "prompt": "Îles Yasawa",
+        "hint": "C'est un paradis du Pacifique Sud, aux plages de sable blanc et à la mer de corail transparente.",
+        "fact": "Il est devenu célèbre dans le monde entier comme lieu de tournage du film Le Lagon bleu."
+      }
+    }
+  },
+  {
+    "id": "land_plw",
+    "category": "landmarks",
+    "emoji": "🪼",
+    "prompt": "젤리피시 호수 & 록 아일랜드",
+    "promptEn": "Jellyfish Lake & Rock Islands",
+    "countryId": "PLW",
+    "lat": 7.5109,
+    "lng": 134.5891,
+    "continent": "오세아니아",
+    "hint": "독침이 퇴화된 수백만 마리의 황금 해파리와 함께 수영할 수 있는 호수예요.",
+    "fact": "버섯 모양의 석회암 섬들이 에메랄드빛 바다에 떠 있습니다.",
+    "imageAsset": "assets/images/landmarks/land_plw.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A lake where you can swim with millions of golden jellyfish that have lost their sting.",
+        "fact": "Mushroom-shaped limestone islands float in the emerald sea."
+      },
+      "ja": {
+        "prompt": "クラゲの湖＆ロックアイランド",
+        "hint": "毒針が退化した数百万匹の黄金のクラゲと一緒に泳げる湖です。",
+        "fact": "キノコ形の石灰岩の島々がエメラルド色の海に浮かんでいます。"
+      },
+      "zh": {
+        "prompt": "水母湖与洛克群岛",
+        "hint": "可以和毒刺退化的数百万只金色水母一起游泳的湖泊。",
+        "fact": "蘑菇形的石灰岩岛屿漂浮在翡翠色大海上。"
+      },
+      "es": {
+        "prompt": "Lago de las Medusas y Rock Islands",
+        "hint": "Es un lago donde se puede nadar con millones de medusas doradas que han perdido su aguijón.",
+        "fact": "Islas de piedra caliza en forma de seta flotan en un mar esmeralda."
+      },
+      "fr": {
+        "prompt": "Lac aux méduses et îles Rock",
+        "hint": "C'est un lac où l'on peut nager avec des millions de méduses dorées dont le venin s'est atténué.",
+        "fact": "Des îles de calcaire en forme de champignon flottent sur une mer émeraude."
+      }
+    }
+  },
+  {
+    "id": "land_usa_2",
+    "category": "landmarks",
+    "emoji": "🏜️",
+    "prompt": "그랜드 캐니언 & 요세미티",
+    "promptEn": "Grand Canyon",
+    "countryId": "USA",
+    "lat": 37.9735,
+    "lng": -90.2382,
+    "continent": "북아메리카",
+    "hint": "콜로라도 강이 수백만 년 동안 깎아 만든 길이 446km의 거대한 붉은 협곡이에요.",
+    "fact": "지구의 지질 역사를 한눈에 볼 수 있는 세계자연유산입니다.",
+    "imageAsset": "assets/images/landmarks/land_usa_2.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A huge red canyon, 446 km long, carved by the Colorado River over millions of years.",
+        "fact": "It is a World Natural Heritage site where you can see the Earth's geological history at a glance."
+      },
+      "ja": {
+        "prompt": "グランドキャニオン＆ヨセミテ",
+        "hint": "コロラド川が数百万年かけて削った、全長446kmの巨大な赤い峡谷です。",
+        "fact": "地球の地質の歴史を一目で見られる世界自然遺産です。"
+      },
+      "zh": {
+        "prompt": "大峡谷与约塞米蒂",
+        "hint": "科罗拉多河历经数百万年切割而成的长446公里的巨大红色峡谷。",
+        "fact": "是一眼看尽地球地质历史的世界自然遗产。"
+      },
+      "es": {
+        "prompt": "Gran Cañón",
+        "hint": "Es un enorme cañón rojo de 446 km excavado por el río Colorado durante millones de años.",
+        "fact": "Es Patrimonio Natural Mundial donde se puede ver de un vistazo la historia geológica de la Tierra."
+      },
+      "fr": {
+        "prompt": "Grand Canyon",
+        "hint": "C'est un immense canyon rouge de 446 km de long, creusé par le fleuve Colorado pendant des millions d'années.",
+        "fact": "C'est un site du patrimoine naturel mondial, où l'on peut voir toute l'histoire géologique de la Terre."
+      }
+    }
+  },
+  {
+    "id": "land_fra_2",
+    "category": "landmarks",
+    "emoji": "🏰",
+    "prompt": "몽생미셸 (Mont-Saint-Michel)",
+    "promptEn": "Mont-Saint-Michel",
+    "countryId": "FRA",
+    "lat": 46.6136,
+    "lng": 2.6344,
+    "continent": "유럽",
+    "hint": "밀물이 들어오면 바다 위 외딴 섬이 되는 중세 수도원 요새예요.",
+    "fact": "노르망디 해안의 조수 간만의 차가 만들어내는 신비로운 명소입니다.",
+    "imageAsset": "assets/images/landmarks/land_fra_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A medieval monastery fortress that becomes an island when the tide comes in.",
+        "fact": "It is a mysterious place created by the huge tidal range of the Normandy coast."
+      },
+      "ja": {
+        "prompt": "モン・サン＝ミシェル",
+        "hint": "満潮になると海の上の孤島になる中世の修道院の要塞です。",
+        "fact": "ノルマンディー海岸の潮の干満が生み出す神秘的な名所です。"
+      },
+      "zh": {
+        "prompt": "圣米歇尔山",
+        "hint": "涨潮时成为海上孤岛的中世纪修道院要塞。",
+        "fact": "是诺曼底海岸潮汐涨落造就的神秘名胜。"
+      },
+      "es": {
+        "prompt": "Mont-Saint-Michel",
+        "hint": "Es una fortaleza monasterio medieval que se convierte en una isla solitaria cuando sube la marea.",
+        "fact": "Es un lugar misterioso de la costa de Normandía, creado por la gran diferencia de las mareas."
+      },
+      "fr": {
+        "prompt": "Mont-Saint-Michel",
+        "hint": "À marée haute, c'est une abbaye-forteresse médiévale qui devient une île isolée en mer.",
+        "fact": "C'est un lieu mystérieux de la côte normande, créé par l'amplitude des marées."
+      }
+    }
+  },
+  {
+    "id": "land_ita_2",
+    "category": "landmarks",
+    "emoji": "🚣",
+    "prompt": "베네치아 운하 & 피사의 사탑",
+    "promptEn": "Venice Canals & Leaning Tower",
+    "countryId": "ITA",
+    "lat": 43.8587,
+    "lng": 11.9016,
+    "continent": "유럽",
+    "hint": "118개의 작은 섬을 400개 넘는 다리로 이은 '물의 도시'예요.",
+    "fact": "자동차 없이 곤돌라와 수상버스로 이동하는 낭만의 도시입니다.",
+    "imageAsset": "assets/images/landmarks/land_ita_2.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "The 'City of Water', joining 118 small islands with more than 400 bridges.",
+        "fact": "A romantic city where people move by gondola and water bus, without cars."
+      },
+      "ja": {
+        "prompt": "ヴェネツィアの運河＆ピサの斜塔",
+        "hint": "118の小さな島々を400以上の橋でつないだ「水の都」です。",
+        "fact": "車はなく、ゴンドラや水上バスで移動するロマンチックな都市です。"
+      },
+      "zh": {
+        "prompt": "威尼斯运河与比萨斜塔",
+        "hint": "118座小岛由400多座桥连接的“水之城”。",
+        "fact": "没有汽车，靠贡多拉和水上巴士出行的浪漫城市。"
+      },
+      "es": {
+        "prompt": "Canales de Venecia y torre inclinada de Pisa",
+        "hint": "Es la 'ciudad del agua', con 118 islas pequeñas unidas por más de 400 puentes.",
+        "fact": "Es una ciudad romántica donde se viaja en góndola y vaporetto, sin coches."
+      },
+      "fr": {
+        "prompt": "Canaux de Venise et tour de Pise",
+        "hint": "C'est la « ville sur l'eau », 118 petites îles reliées par plus de 400 ponts.",
+        "fact": "C'est une ville romantique où l'on se déplace en gondole et en bateau-bus, sans voiture."
+      }
+    }
+  },
+  {
+    "id": "land_chn_2",
+    "category": "landmarks",
+    "emoji": "⛰️",
+    "prompt": "장자제 (무릉원) & 자금성",
+    "promptEn": "Zhangjiajie & Forbidden City",
+    "countryId": "CHN",
+    "lat": 36.2153,
+    "lng": 106.1484,
+    "continent": "아시아",
+    "hint": "구름 위로 수천 개의 석영 사암 기둥이 솟아 영화 아바타의 배경이 되었어요.",
+    "fact": "베이징의 자금성은 약 980채의 전각으로 이루어진 세계 최대 목조 궁전입니다.",
+    "imageAsset": "assets/images/landmarks/land_chn_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "Thousands of quartz sandstone pillars rising above the clouds, the backdrop of the film Avatar.",
+        "fact": "The Forbidden City in Beijing is the world's largest wooden palace, with about 980 halls."
+      },
+      "ja": {
+        "prompt": "張家界＆紫禁城",
+        "hint": "雲の上に数千本の石英砂岩の柱がそびえ、映画『アバター』の背景になりました。",
+        "fact": "北京の紫禁城は約980棟の建物からなる世界最大の木造宮殿です。"
+      },
+      "zh": {
+        "prompt": "张家界与紫禁城",
+        "hint": "云雾之上数千根石英砂岩柱耸立，成为电影《阿凡达》的背景。",
+        "fact": "北京的紫禁城由约980座殿宇组成，是世界最大的木结构宫殿。"
+      },
+      "es": {
+        "prompt": "Zhangjiajie y Ciudad Prohibida",
+        "hint": "Miles de pilares de arenisca de cuarzo se elevan sobre las nubes y fueron el escenario de la película Avatar.",
+        "fact": "La Ciudad Prohibida de Pekín tiene unos 980 palacios y es el palacio de madera más grande del mundo."
+      },
+      "fr": {
+        "prompt": "Zhangjiajie et Cité interdite",
+        "hint": "Des milliers de piliers de grès quartzite s'élèvent au-dessus des nuages et ont inspiré le film Avatar.",
+        "fact": "La Cité interdite de Pékin, avec environ 980 bâtiments, est le plus grand palais de bois du monde."
+      }
+    }
+  },
+  {
+    "id": "land_ind_2",
+    "category": "landmarks",
+    "emoji": "🏰",
+    "prompt": "하와 마할 (바람의 궁전)",
+    "promptEn": "Hawa Mahal",
+    "countryId": "IND",
+    "lat": 24.9132,
+    "lng": 82.6937,
+    "continent": "아시아",
+    "hint": "자이푸르 '핑크 시티'에 953개의 작은 격자 창문이 벌집처럼 뚫린 궁전이에요.",
+    "fact": "창문 사이로 시원한 바람이 통해 한여름에도 자연 냉방이 됩니다.",
+    "imageAsset": "assets/images/landmarks/land_ind_2.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A palace in the 'Pink City' of Jaipur with 953 small lattice windows like a beehive.",
+        "fact": "Cool breezes flow through the windows, providing natural air conditioning even in the height of summer."
+      },
+      "ja": {
+        "prompt": "ハワー・マハル（風の宮殿）",
+        "hint": "ジャイプル「ピンクシティ」にある953の小さな格子窓が蜂の巣のように開いた宮殿です。",
+        "fact": "窓の間を涼しい風が通り抜けるため、真夏でも自然の冷房になります。"
+      },
+      "zh": {
+        "prompt": "风之宫殿",
+        "hint": "在斋浦尔“粉红之城”，953扇小格窗像蜂巢一样开凿的宫殿。",
+        "fact": "凉风穿过窗户，盛夏也能自然降温。"
+      },
+      "es": {
+        "prompt": "Hawa Mahal (el Palacio de los Vientos)",
+        "hint": "Es un palacio de la 'ciudad rosa' de Jaipur, con 953 pequeñas ventanas de celosía como un panal.",
+        "fact": "El viento que pasa entre las ventanas refresca el interior de forma natural, incluso en pleno verano."
+      },
+      "fr": {
+        "prompt": "Hawa Mahal (palais des vents)",
+        "hint": "Dans la « ville rose » de Jaipur, un palais compte 953 petites fenêtres grillagées, comme une ruche.",
+        "fact": "Le vent qui passe entre les fenêtres rafraîchit naturellement le palais, même en plein été."
+      }
+    }
+  },
+  {
+    "id": "land_aus_2",
+    "category": "landmarks",
+    "emoji": "🪨",
+    "prompt": "울루루 (에어즈 록)",
+    "promptEn": "Uluru (Ayers Rock)",
+    "countryId": "AUS",
+    "lat": -23.2308,
+    "lng": 134.161,
+    "continent": "오세아니아",
+    "hint": "붉은 사막 한가운데 우뚝 솟은 둘레 9.4km의 거대한 단일 사암 바위예요.",
+    "fact": "햇빛의 각도에 따라 하루에도 몇 번씩 붉은색·보라색으로 빛깔이 변합니다.",
+    "imageAsset": "assets/images/landmarks/land_aus_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A giant single sandstone rock, 9.4 km around, standing in the middle of a red desert.",
+        "fact": "Its color changes between red and purple several times a day, depending on the angle of sunlight."
+      },
+      "ja": {
+        "prompt": "ウルル（エアーズロック）",
+        "hint": "赤い砂漠の真ん中にそびえる周囲9.4kmの巨大な単一の砂岩の岩です。",
+        "fact": "日差しの角度によって、1日に何度も赤色や紫色に色を変えます。"
+      },
+      "zh": {
+        "prompt": "乌鲁鲁（艾尔斯岩）",
+        "hint": "红色沙漠中央兀然耸立、周长9.4公里的巨大单一砂岩。",
+        "fact": "随阳光角度，一天之内会多次变成红色、紫色。"
+      },
+      "es": {
+        "prompt": "Uluru (Ayers Rock)",
+        "hint": "Es una enorme roca única de arenisca, de 9,4 km de perímetro, en medio del desierto rojo.",
+        "fact": "Según el ángulo del sol, cambia de color varias veces al día, del rojo al morado."
+      },
+      "fr": {
+        "prompt": "Uluru (Ayers Rock)",
+        "hint": "C'est un immense rocher unique de grès, de 9,4 km de circonférence, dressé au milieu d'un désert rouge.",
+        "fact": "Selon l'angle du soleil, sa couleur change plusieurs fois par jour, du rouge au violet."
+      }
+    }
+  },
+  {
+    "id": "land_bra_2",
+    "category": "landmarks",
+    "emoji": "🌴",
+    "prompt": "아마존 열대우림 & 코파카바나",
+    "promptEn": "Amazon Rainforest",
+    "countryId": "BRA",
+    "lat": -10.397,
+    "lng": -56.309,
+    "continent": "남아메리카",
+    "hint": "지구 산소와 생물 다양성의 보고로 '지구의 허파'라 불리는 대삼림이에요.",
+    "fact": "아마존 강은 유량 기준으로 세계에서 가장 거대한 강입니다.",
+    "imageAsset": "assets/images/landmarks/land_bra_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A vast forest called the 'lungs of the Earth', a treasure of oxygen and biodiversity.",
+        "fact": "The Amazon River is the largest river in the world by water volume."
+      },
+      "ja": {
+        "prompt": "アマゾン熱帯雨林＆コパカバーナ",
+        "hint": "地球の酸素と生物多様性の宝庫で「地球の肺」と呼ばれる大森林です。",
+        "fact": "アマゾン川は流量で世界最大の川です。"
+      },
+      "zh": {
+        "prompt": "亚马逊雨林与科帕卡巴纳",
+        "hint": "被称为地球氧气与生物多样性宝库、“地球之肺”的大森林。",
+        "fact": "亚马逊河按流量是世界上最大的河流。"
+      },
+      "es": {
+        "prompt": "Selva amazónica y Copacabana",
+        "hint": "Es la gran selva llamada el 'pulmón de la Tierra', tesoro de oxígeno y biodiversidad.",
+        "fact": "El río Amazonas es el río más caudaloso del mundo."
+      },
+      "fr": {
+        "prompt": "Forêt amazonienne et Copacabana",
+        "hint": "C'est une immense forêt, appelée le « poumon de la Terre », trésor d'oxygène et de biodiversité.",
+        "fact": "L'Amazone est le plus grand fleuve du monde par son débit."
+      }
+    }
+  },
+  {
+    "id": "land_kor_2",
+    "category": "landmarks",
+    "emoji": "🌋",
+    "prompt": "제주 한라산 & 성산일출봉",
+    "promptEn": "Jeju Hallasan & Seongsan",
+    "countryId": "KOR",
+    "lat": 36.0915,
+    "lng": 127.3718,
+    "continent": "아시아",
+    "hint": "바다 위로 솟은 거대한 분화구 성산일출봉과 화산섬의 아름다운 자연이에요.",
+    "fact": "제주 화산섬과 용암동굴은 유네스코 세계자연유산에 등재돼 있습니다.",
+    "imageAsset": "assets/images/landmarks/land_kor_2.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A giant volcanic crater (Seongsan Ilchulbong) rising above the sea, and the beautiful nature of a volcanic island.",
+        "fact": "Jeju Volcanic Island and its lava tubes are listed as a UNESCO World Natural Heritage site."
+      },
+      "ja": {
+        "prompt": "済州島ハルラ山＆城山日出峰",
+        "hint": "海の上にそびえる巨大な噴火口、城山日出峰と火山島の美しい自然です。",
+        "fact": "済州の火山島と溶岩洞窟はユネスコの世界自然遺産に登録されています。"
+      },
+      "zh": {
+        "prompt": "济州汉拿山与城山日出峰",
+        "hint": "海面上耸立的巨大火山口城山日出峰和火山岛的美丽自然。",
+        "fact": "济州火山岛和熔岩洞已列入联合国教科文组织世界自然遗产。"
+      },
+      "es": {
+        "prompt": "Monte Hallasan y Seongsan Ilchulbong de Jeju",
+        "hint": "Son el gran cráter volcánico de Seongsan Ilchulbong sobre el mar y la hermosa naturaleza de la isla volcánica.",
+        "fact": "La isla volcánica de Jeju y sus tubos de lava son Patrimonio Natural Mundial de la UNESCO."
+      },
+      "fr": {
+        "prompt": "Hallasan et Seongsan Ilchulbong (Jeju)",
+        "hint": "C'est un grand cratère volcanique qui s'élève au-dessus de la mer, et la belle nature d'une île volcanique.",
+        "fact": "L'île volcanique de Jeju et ses tunnels de lave sont inscrits au patrimoine naturel mondial de l'UNESCO."
+      }
+    }
+  },
+  {
+    "id": "land_jpn_2",
+    "category": "landmarks",
+    "emoji": "⛩️",
+    "prompt": "교토 후시미 이나리 신사",
+    "promptEn": "Fushimi Inari Shrine",
+    "countryId": "JPN",
+    "lat": 36.7208,
+    "lng": 137.8266,
+    "continent": "아시아",
+    "hint": "수천 개의 주황색 도리이(문)가 산길을 따라 끝없이 터널을 이루고 있어요.",
+    "fact": "교토의 대표적인 명소로 산 정상까지 약 4km에 걸쳐 문이 이어집니다.",
+    "imageAsset": "assets/images/landmarks/land_jpn_2.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "Thousands of orange torii gates forming an endless tunnel along a mountain path.",
+        "fact": "A signature spot in Kyoto, the gates stretch about 4 km all the way to the mountain summit."
+      },
+      "ja": {
+        "prompt": "京都・伏見稲荷大社",
+        "hint": "数千の朱色の鳥居（門）が山道に沿って果てしなくトンネルを作っています。",
+        "fact": "京都を代表する名所で、山頂まで約4kmにわたって門が続きます。"
+      },
+      "zh": {
+        "prompt": "京都伏见稻荷大社",
+        "hint": "数千座橙色鸟居沿山路绵延成无尽隧道。",
+        "fact": "作为京都的代表名胜，鸟居绵延约4公里直达山顶。"
+      },
+      "es": {
+        "prompt": "Santuario de Fushimi Inari en Kioto",
+        "hint": "Miles de puertas torii naranjas forman un túnel interminable por el camino de la montaña.",
+        "fact": "Es un lugar emblemático de Kioto, con puertas que se extienden unos 4 km hasta la cima."
+      },
+      "fr": {
+        "prompt": "Sanctuaire Fushimi Inari (Kyoto)",
+        "hint": "Des milliers de torii orange forment un tunnel sans fin le long du chemin de montagne.",
+        "fact": "C'est un lieu emblématique de Kyoto, où les portes s'étendent sur environ 4 km jusqu'au sommet de la montagne."
+      }
+    }
+  },
+  {
+    "id": "land_egy_2",
+    "category": "landmarks",
+    "emoji": "🏛️",
+    "prompt": "아부 심벨 신전",
+    "promptEn": "Abu Simbel Temples",
+    "countryId": "EGY",
+    "lat": 27.6401,
+    "lng": 30.8034,
+    "continent": "아프리카",
+    "hint": "람세스 2세의 높이 20m 거대 좌상 4개가 절벽을 깎아 세워져 있어요.",
+    "fact": "아스완 댐 건설 당시 유네스코 국제 협력으로 통째로 높은 지대로 옮겼습니다.",
+    "imageAsset": "assets/images/landmarks/land_egy_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "Four giant seated statues of Ramses II, 20 meters tall, carved from a cliff.",
+        "fact": "During the construction of the Aswan Dam, UNESCO helped move the whole site to higher ground."
+      },
+      "ja": {
+        "prompt": "アブ・シンベル神殿",
+        "hint": "ラムセス2世の高さ20mの巨大な座像4体が崖を削って建てられています。",
+        "fact": "アスワン・ダム建設の際、ユネスコの国際協力で丸ごと高台へ移されました。"
+      },
+      "zh": {
+        "prompt": "阿布辛贝神庙",
+        "hint": "拉美西斯二世高20米的4座巨大坐像在悬崖上开凿而成。",
+        "fact": "修建阿斯旺大坝时，联合国教科文组织国际合作将其整体搬到高地。"
+      },
+      "es": {
+        "prompt": "Templos de Abu Simbel",
+        "hint": "Son cuatro colosales estatuas sedentes de Ramsés II, de 20 m, talladas en el acantilado.",
+        "fact": "Durante la construcción de la presa de Asuán, la UNESCO las trasladó enteras a un terreno más alto."
+      },
+      "fr": {
+        "prompt": "Temples d'Abou Simbel",
+        "hint": "Quatre statues colossales assises de Ramsès II, hautes de 20 m, ont été taillées dans la falaise.",
+        "fact": "Lors de la construction du barrage d'Assouan, elles ont été déplacées en bloc vers un terrain plus élevé, grâce à une coopération internationale de l'UNESCO."
+      }
+    }
+  }
+]

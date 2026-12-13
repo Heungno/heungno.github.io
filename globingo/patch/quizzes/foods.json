@@ -1,0 +1,4102 @@
+[
+  {
+    "id": "food_kor",
+    "category": "foods",
+    "emoji": "🥬",
+    "prompt": "김치 & 비빔밥",
+    "promptEn": "Kimchi & Bibimbap",
+    "countryId": "KOR",
+    "lat": 35.8242,
+    "lng": 127.148,
+    "continent": "아시아",
+    "hint": "발효 음식 문화가 발달한 동아시아 나라예요.",
+    "fact": "김장 문화는 유네스코 인류무형문화유산에 등재되어 있습니다.",
+    "imageAsset": "assets/images/foods/food_kor.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "An East Asian country with a well-developed fermented food culture.",
+        "fact": "Kimjang culture is listed as a UNESCO Intangible Cultural Heritage."
+      },
+      "ja": {
+        "prompt": "キムチ＆ビビンバ",
+        "hint": "発酵食文化が発達した東アジアの国です。",
+        "fact": "キムジャン文化はユネスコの無形文化遺産に登録されています。"
+      },
+      "zh": {
+        "prompt": "泡菜与拌饭",
+        "hint": "发酵饮食文化发达的东亚国家。",
+        "fact": "泡菜腌制文化已列入联合国教科文组织人类非物质文化遗产。"
+      },
+      "es": {
+        "prompt": "Kimchi y bibimbap",
+        "hint": "Es un país de Asia Oriental con una cultura muy desarrollada de alimentos fermentados.",
+        "fact": "La cultura del kimjang está inscrita en el Patrimonio Cultural Inmaterial de la UNESCO."
+      },
+      "fr": {
+        "prompt": "Kimchi et bibimbap",
+        "hint": "C'est un pays d'Asie de l'Est à la grande culture des aliments fermentés.",
+        "fact": "La culture du kimjang est inscrite au patrimoine culturel immatériel de l'UNESCO."
+      }
+    }
+  },
+  {
+    "id": "food_jpn",
+    "category": "foods",
+    "emoji": "🍣",
+    "prompt": "스시 & 라멘",
+    "promptEn": "Sushi & Ramen",
+    "countryId": "JPN",
+    "lat": 35.6762,
+    "lng": 139.6503,
+    "continent": "아시아",
+    "hint": "식초 밥 위에 생선을 올려 먹는 요리가 유명해요.",
+    "fact": "원래 스시는 생선을 오래 보관하기 위한 발효 방식에서 시작됐습니다.",
+    "imageAsset": "assets/images/foods/food_jpn.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "It is famous for a dish of raw fish served on vinegared rice.",
+        "fact": "Sushi originally began as a fermentation method for preserving fish for a long time."
+      },
+      "ja": {
+        "prompt": "寿司＆ラーメン",
+        "hint": "酢飯の上に魚をのせて食べる料理が有名です。",
+        "fact": "もともと寿司は、魚を長く保存するための発酵法から始まりました。"
+      },
+      "zh": {
+        "prompt": "寿司与拉面",
+        "hint": "以醋饭上放生鱼片的料理闻名。",
+        "fact": "寿司最初源于为长期保存鱼肉的发酵方式。"
+      },
+      "es": {
+        "prompt": "Sushi y ramen",
+        "hint": "Es famoso por el plato de pescado crudo sobre arroz con vinagre.",
+        "fact": "El sushi nació como un método de fermentación para conservar el pescado durante mucho tiempo."
+      },
+      "fr": {
+        "prompt": "Sushi et ramen",
+        "hint": "Il est célèbre pour son plat de poisson cru sur riz vinaigré.",
+        "fact": "À l'origine, le sushi était une méthode de fermentation pour conserver le poisson longtemps."
+      }
+    }
+  },
+  {
+    "id": "food_ita",
+    "category": "foods",
+    "emoji": "🍕",
+    "prompt": "나폴리 피자 & 파스타",
+    "promptEn": "Neapolitan Pizza & Pasta",
+    "countryId": "ITA",
+    "lat": 40.8518,
+    "lng": 14.2681,
+    "continent": "유럽",
+    "hint": "토마토·모짜렐라·바질이 어우러진 지중해 미식 강국이에요.",
+    "fact": "마르게리타 피자는 1889년 여왕을 위해 국기 색으로 만들었습니다.",
+    "imageAsset": "assets/images/foods/food_ita.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A Mediterranean food powerhouse where tomato, mozzarella, and basil come together.",
+        "fact": "The Margherita pizza was made in 1889 for the queen, using the colors of the flag."
+      },
+      "ja": {
+        "prompt": "ナポリピザ＆パスタ",
+        "hint": "トマト・モッツァレラ・バジルが調和する地中海の美食大国です。",
+        "fact": "マルゲリータピザは1889年に女王のために国旗の色で作られました。"
+      },
+      "zh": {
+        "prompt": "那不勒斯披萨与意面",
+        "hint": "番茄、马苏里拉奶酪与罗勒相融的地中海美食强国。",
+        "fact": "玛格丽特披萨是1889年为王后以国旗颜色制作的。"
+      },
+      "es": {
+        "prompt": "Pizza napolitana y pasta",
+        "hint": "Es una gran potencia gastronómica mediterránea donde se combinan el tomate, la mozzarella y la albahaca.",
+        "fact": "La pizza margarita se creó en 1889 con los colores de la bandera para la reina."
+      },
+      "fr": {
+        "prompt": "Pizza napolitaine et pâtes",
+        "hint": "C'est une grande puissance gastronomique méditerranéenne, celle de la tomate, de la mozzarella et du basilic.",
+        "fact": "La pizza Margherita a été créée en 1889 pour la reine, aux couleurs du drapeau."
+      }
+    }
+  },
+  {
+    "id": "food_mex",
+    "category": "foods",
+    "emoji": "🌮",
+    "prompt": "타코 & 과카몰리",
+    "promptEn": "Tacos & Guacamole",
+    "countryId": "MEX",
+    "lat": 19.4326,
+    "lng": -99.1332,
+    "continent": "북아메리카",
+    "hint": "옥수수 토르티야와 아보카도가 주식이에요.",
+    "fact": "아보카도와 초콜릿의 원산지가 바로 이 나라입니다.",
+    "imageAsset": "assets/images/foods/food_mex.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "Corn tortillas and avocados are staples here.",
+        "fact": "Avocados and chocolate both originated in this country."
+      },
+      "ja": {
+        "prompt": "タコス＆ワカモレ",
+        "hint": "トウモロコシのトルティーヤとアボカドが主食です。",
+        "fact": "アボカドとチョコレートの原産地はまさにこの国です。"
+      },
+      "zh": {
+        "prompt": "塔可与牛油果酱",
+        "hint": "玉米饼和牛油果是主食。",
+        "fact": "牛油果和巧克力的原产地正是这个国家。"
+      },
+      "es": {
+        "prompt": "Tacos y guacamole",
+        "hint": "Sus alimentos básicos son la tortilla de maíz y el aguacate.",
+        "fact": "El aguacate y el chocolate son originarios de este país."
+      },
+      "fr": {
+        "prompt": "Tacos et guacamole",
+        "hint": "Les tortillas de maïs et l'avocat sont des aliments de base.",
+        "fact": "Ce pays est le berceau de l'avocat et du chocolat."
+      }
+    }
+  },
+  {
+    "id": "food_tha",
+    "category": "foods",
+    "emoji": "🍜",
+    "prompt": "팟타이 & 똠얌꿍",
+    "promptEn": "Pad Thai & Tom Yum",
+    "countryId": "THA",
+    "lat": 13.7563,
+    "lng": 100.5018,
+    "continent": "아시아",
+    "hint": "새콤·달콤·매콤·짭짤한 4가지 맛의 조화가 특징이에요.",
+    "fact": "팟타이는 1930년대 국민 음식 캠페인으로 탄생한 요리입니다.",
+    "imageAsset": "assets/images/foods/food_tha.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "It is known for the harmony of four flavors: sour, sweet, spicy, and salty.",
+        "fact": "Pad Thai was created in the 1930s through a national food campaign."
+      },
+      "ja": {
+        "prompt": "パッタイ＆トムヤムクン",
+        "hint": "酸っぱい・甘い・辛い・しょっぱいの4つの味の調和が特徴です。",
+        "fact": "パッタイは1930年代の国民食キャンペーンで生まれた料理です。"
+      },
+      "zh": {
+        "prompt": "泰式炒河粉与冬阴功汤",
+        "hint": "酸、甜、辣、咸四味调和是特色。",
+        "fact": "泰式炒河粉是1930年代国民美食运动中诞生的料理。"
+      },
+      "es": {
+        "prompt": "Pad thai y tom yum",
+        "hint": "Se caracteriza por la armonía de cuatro sabores: ácido, dulce, picante y salado.",
+        "fact": "El pad thai nació en los años 30 con una campaña nacional para crear un plato típico."
+      },
+      "fr": {
+        "prompt": "Pad thaï et tom yum",
+        "hint": "Sa cuisine se caractérise par l'harmonie de quatre saveurs : acide, sucré, piquant et salé.",
+        "fact": "Le pad thaï est né d'une campagne nationale pour un plat national dans les années 1930."
+      }
+    }
+  },
+  {
+    "id": "food_vnm",
+    "category": "foods",
+    "emoji": "🍲",
+    "prompt": "쌀국수(포) & 반미",
+    "promptEn": "Pho & Banh Mi",
+    "countryId": "VNM",
+    "lat": 21.0285,
+    "lng": 105.8542,
+    "continent": "아시아",
+    "hint": "깊은 육수의 쌀국수와 바삭한 바게트 샌드위치가 유명해요.",
+    "fact": "반미는 프랑스 식민지 시절 바게트와 현지 식재료가 만나 탄생했습니다.",
+    "imageAsset": "assets/images/foods/food_vnm.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "It is famous for deep-broth rice noodles and crispy baguette sandwiches.",
+        "fact": "Banh mi was born when French colonial baguettes met local ingredients."
+      },
+      "ja": {
+        "prompt": "フォー＆バインミー",
+        "hint": "深い味わいの出汁の米麺と、サクサクのバゲットサンドが有名です。",
+        "fact": "バインミーはフランス植民地時代にバゲットと現地の食材が出会って生まれました。"
+      },
+      "zh": {
+        "prompt": "河粉与越南法棍三明治",
+        "hint": "以浓郁汤底的河粉和酥脆法棍三明治闻名。",
+        "fact": "越南法棍三明治是法国殖民时期法棍与当地食材结合诞生的。"
+      },
+      "es": {
+        "prompt": "Pho y banh mi",
+        "hint": "Es famoso por su sopa de fideos de arroz de caldo profundo y su sándwich crujiente de baguette.",
+        "fact": "El banh mi nació del encuentro entre la baguette francesa y los ingredientes locales durante la época colonial."
+      },
+      "fr": {
+        "prompt": "Phở et bánh mì",
+        "hint": "Il est célèbre pour sa soupe de nouilles au bouillon profond et son sandwich baguette croustillant.",
+        "fact": "Le banh mi est né de la rencontre entre la baguette et les ingrédients locaux pendant la colonisation française."
+      }
+    }
+  },
+  {
+    "id": "food_fra",
+    "category": "foods",
+    "emoji": "🥐",
+    "prompt": "크루아상 & 마카롱",
+    "promptEn": "Croissant & Macaron",
+    "countryId": "FRA",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "continent": "유럽",
+    "hint": "미슐랭 가이드가 탄생한 미식의 나라예요.",
+    "fact": "프랑스에서는 법으로 전통 바게트의 재료(밀가루·물·이스트·소금)를 규정합니다.",
+    "imageAsset": "assets/images/foods/food_fra.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "The country of fine dining where the Michelin Guide was born.",
+        "fact": "In France, the ingredients of a traditional baguette (flour, water, yeast, salt) are defined by law."
+      },
+      "ja": {
+        "prompt": "クロワッサン＆マカロン",
+        "hint": "ミシュランガイドが生まれた美食の国です。",
+        "fact": "フランスでは法律で伝統的なバゲットの材料（小麦粉・水・イースト・塩）が定められています。"
+      },
+      "zh": {
+        "prompt": "羊角面包与马卡龙",
+        "hint": "米其林指南诞生的美食之国。",
+        "fact": "法国以法律规定传统法棍的原料（面粉、水、酵母、盐）。"
+      },
+      "es": {
+        "prompt": "Croissant y macaron",
+        "hint": "Es el país de la gastronomía donde nació la Guía Michelin.",
+        "fact": "En Francia, una ley regula los ingredientes del pan tradicional: harina, agua, levadura y sal."
+      },
+      "fr": {
+        "prompt": "Croissant et macaron",
+        "hint": "C'est le pays de la gastronomie où est né le guide Michelin.",
+        "fact": "En France, la loi fixe les ingrédients de la baguette traditionnelle : farine, eau, levure et sel."
+      }
+    }
+  },
+  {
+    "id": "food_esp",
+    "category": "foods",
+    "emoji": "🥘",
+    "prompt": "빠에야 & 감바스",
+    "promptEn": "Paella & Gambas",
+    "countryId": "ESP",
+    "lat": 39.4699,
+    "lng": -0.3763,
+    "continent": "유럽",
+    "hint": "사프란을 넣어 넓은 팬에 짓는 해산물 쌀요리예요.",
+    "fact": "빠에야의 본고장은 지중해 연안 도시 발렌시아입니다.",
+    "imageAsset": "assets/images/foods/food_esp.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A seafood rice dish cooked with saffron in a wide pan.",
+        "fact": "The home of paella is the Mediterranean coastal city of Valencia."
+      },
+      "ja": {
+        "prompt": "パエリア＆ガンバス",
+        "hint": "サフランを入れて広いフライパンで炊く海鮮の米料理です。",
+        "fact": "パエリアの本場は地中海沿岸の都市バレンシアです。"
+      },
+      "zh": {
+        "prompt": "西班牙海鲜饭与蒜香虾",
+        "hint": "用藏红花在大平底锅中烹制的海鲜饭。",
+        "fact": "海鲜饭的故乡是地中海沿岸城市瓦伦西亚。"
+      },
+      "es": {
+        "prompt": "Paella y gambas",
+        "hint": "Es un plato de arroz con marisco y azafrán que se cocina en una paellera ancha.",
+        "fact": "La cuna de la paella es Valencia, una ciudad de la costa mediterránea."
+      },
+      "fr": {
+        "prompt": "Paella et gambas",
+        "hint": "C'est un plat de riz aux fruits de mer, au safran, cuit dans une large poêle.",
+        "fact": "La paella vient de Valence, ville de la côte méditerranéenne."
+      }
+    }
+  },
+  {
+    "id": "food_ind",
+    "category": "foods",
+    "emoji": "🍛",
+    "prompt": "버터 치킨 커리 & 난",
+    "promptEn": "Butter Chicken & Naan",
+    "countryId": "IND",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "continent": "아시아",
+    "hint": "수십 가지 향신료(마살라)를 조합해 요리해요.",
+    "fact": "세계 향신료 생산량의 상당 부분이 이 나라에서 나옵니다.",
+    "imageAsset": "assets/images/foods/food_ind.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "Dishes are made by blending dozens of spices (masala).",
+        "fact": "A large share of the world's spice production comes from this country."
+      },
+      "ja": {
+        "prompt": "バターチキンカレー＆ナン",
+        "hint": "数十種類の香辛料（マサラ）を組み合わせて料理します。",
+        "fact": "世界の香辛料生産量の相当部分がこの国から出ています。"
+      },
+      "zh": {
+        "prompt": "黄油鸡肉咖喱与馕饼",
+        "hint": "将数十种香料（玛萨拉）组合烹调。",
+        "fact": "世界香料产量中相当大的一部分产自这个国家。"
+      },
+      "es": {
+        "prompt": "Pollo a la mantequilla y naan",
+        "hint": "Cocina combinando decenas de especias (masala).",
+        "fact": "Una gran parte de la producción mundial de especias procede de este país."
+      },
+      "fr": {
+        "prompt": "Poulet au beurre et naan",
+        "hint": "On y cuisine en combinant des dizaines d'épices, les masalas.",
+        "fact": "Une grande partie de la production mondiale d'épices vient de ce pays."
+      }
+    }
+  },
+  {
+    "id": "food_tur",
+    "category": "foods",
+    "emoji": "🥙",
+    "prompt": "케밥 & 바클라바",
+    "promptEn": "Kebab & Baklava",
+    "countryId": "TUR",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "continent": "아시아/유럽",
+    "hint": "세로로 돌려 굽는 도네르 고기와 쫀득한 아이스크림이 유명해요.",
+    "fact": "세계 3대 요리 중 하나로 꼽히는 풍부한 궁중 요리 역사를 가졌습니다.",
+    "imageAsset": "assets/images/foods/food_tur.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "It is famous for doner meat roasted on a vertical spit and chewy ice cream.",
+        "fact": "It has a rich royal court cuisine, counted among the world's three great cuisines."
+      },
+      "ja": {
+        "prompt": "ケバブ＆バクラヴァ",
+        "hint": "縦に回して焼くドネル肉と、もちもちのアイスクリームが有名です。",
+        "fact": "世界三大料理の一つに数えられる豊かな宮廷料理の歴史を持っています。"
+      },
+      "zh": {
+        "prompt": "烤肉串与果仁蜜饼",
+        "hint": "以竖着旋转烤制的旋转烤肉和黏糯冰淇淋闻名。",
+        "fact": "拥有被列为世界三大菜系之一的丰富宫廷料理历史。"
+      },
+      "es": {
+        "prompt": "Kebab y baklava",
+        "hint": "Es famoso por la carne asada en espeto vertical y su helado elástico.",
+        "fact": "Tiene una rica historia de cocina cortesana, considerada una de las tres grandes cocinas del mundo."
+      },
+      "fr": {
+        "prompt": "Kebab et baklava",
+        "hint": "Il est célèbre pour le döner, viande rôtie verticalement, et sa glace élastique.",
+        "fact": "Sa cuisine de cour, très riche, est considérée comme l'une des trois grandes cuisines du monde."
+      }
+    }
+  },
+  {
+    "id": "food_can",
+    "category": "foods",
+    "emoji": "🥞",
+    "prompt": "푸틴(Poutine) & 메이플 시럽",
+    "promptEn": "Poutine & Maple Syrup",
+    "countryId": "CAN",
+    "lat": 45.5017,
+    "lng": -73.5673,
+    "continent": "북아메리카",
+    "hint": "감자튀김에 치즈 커드와 그레이비 소스를 부어 먹어요.",
+    "fact": "전 세계 메이플 시럽의 약 70% 이상이 퀘벡 주에서 생산됩니다.",
+    "imageAsset": "assets/images/foods/food_can.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "French fries topped with cheese curds and gravy.",
+        "fact": "More than 70% of the world's maple syrup is produced in Quebec."
+      },
+      "ja": {
+        "prompt": "プーティン＆メープルシロップ",
+        "hint": "フライドポテトにチーズカードとグレイビーソースをかけて食べます。",
+        "fact": "世界のメープルシロップの約70%以上がケベック州で生産されています。"
+      },
+      "zh": {
+        "prompt": "肉汁奶酪薯条与枫糖浆",
+        "hint": "薯条上浇上奶酪凝块和肉汁一起吃。",
+        "fact": "全世界70%以上的枫糖浆产自魁北克省。"
+      },
+      "es": {
+        "prompt": "Poutine y jarabe de arce",
+        "hint": "Se come patatas fritas con cuajada de queso y salsa gravy.",
+        "fact": "Más del 70 % del jarabe de arce del mundo se produce en Quebec."
+      },
+      "fr": {
+        "prompt": "Poutine et sirop d'érable",
+        "hint": "On y mange des frites nappées de fromage en grains et de sauce brune.",
+        "fact": "Plus de 70 % du sirop d'érable mondial est produit au Québec."
+      }
+    }
+  },
+  {
+    "id": "food_per",
+    "category": "foods",
+    "emoji": "🐟",
+    "prompt": "세비체 (Ceviche)",
+    "promptEn": "Ceviche",
+    "countryId": "PER",
+    "lat": -12.0464,
+    "lng": -77.0428,
+    "continent": "남아메리카",
+    "hint": "신선한 해산물을 라임즙에 절여 먹는 안데스·태평양 요리예요.",
+    "fact": "매년 6월 28일은 '세비체의 날'로 지정되어 있을 만큼 사랑받습니다.",
+    "imageAsset": "assets/images/foods/food_per.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "An Andean-Pacific dish of fresh seafood cured in lime juice.",
+        "fact": "June 28 is officially 'Ceviche Day', so beloved is the dish."
+      },
+      "ja": {
+        "prompt": "セビーチェ",
+        "hint": "新鮮な魚介をライム汁でしめて食べるアンデス・太平洋の料理です。",
+        "fact": "毎年6月28日は「セビーチェの日」に定められているほど愛されています。"
+      },
+      "zh": {
+        "prompt": "酸橘汁腌鱼",
+        "hint": "用青柠汁腌制新鲜海鲜的安第斯—太平洋料理。",
+        "fact": "每年6月28日被定为“酸橘汁腌鱼日”，可见其受欢迎程度。"
+      },
+      "es": {
+        "prompt": "Ceviche",
+        "hint": "Es una cocina andina y del Pacífico de marisco fresco marinado en zumo de lima.",
+        "fact": "El 28 de junio es el 'Día del Ceviche', tan querido es este plato."
+      },
+      "fr": {
+        "prompt": "Ceviche",
+        "hint": "C'est une cuisine des Andes et du Pacifique, de fruits de mer frais marinés au jus de citron vert.",
+        "fact": "Le ceviche est tellement aimé que le 28 juin est le « Jour du ceviche »."
+      }
+    }
+  },
+  {
+    "id": "food_eth",
+    "category": "foods",
+    "emoji": "☕",
+    "prompt": "인제라 & 커피의 고향",
+    "promptEn": "Injera & Birthplace of Coffee",
+    "countryId": "ETH",
+    "lat": 9.032,
+    "lng": 38.7469,
+    "continent": "아프리카",
+    "hint": "아라비카 커피가 처음 발견된 동아프리카 나라예요.",
+    "fact": "양치기 칼디가 붉은 열매를 먹고 춤추는 염소를 보고 커피를 발견했다는 전설이 있습니다.",
+    "imageAsset": "assets/images/foods/food_eth.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "An East African country where Arabica coffee was first discovered.",
+        "fact": "Legend says a goatherd named Kaldi discovered coffee after seeing his goats dance after eating the red berries."
+      },
+      "ja": {
+        "prompt": "インジェラ＆コーヒーの故郷",
+        "hint": "アラビカコーヒーが最初に発見された東アフリカの国です。",
+        "fact": "羊飼いのカルディが赤い実を食べて踊るヤギを見てコーヒーを発見したという伝説があります。"
+      },
+      "zh": {
+        "prompt": "英吉拉与咖啡的故乡",
+        "hint": "阿拉比卡咖啡最初发现的东非国家。",
+        "fact": "传说牧羊人卡尔迪看到山羊吃了红色果实后跳舞，才发现了咖啡。"
+      },
+      "es": {
+        "prompt": "Injera y cuna del café",
+        "hint": "Es el país de África Oriental donde se descubrió el café arábica.",
+        "fact": "Cuenta la leyenda que el pastor Kaldi descubrió el café al ver a sus cabras bailar tras comer las bayas rojas."
+      },
+      "fr": {
+        "prompt": "Injera et berceau du café",
+        "hint": "C'est un pays d'Afrique de l'Est où le café arabica a été découvert.",
+        "fact": "La légende dit que le berger Kaldi a découvert le café en voyant ses chèvres danser après avoir mangé des baies rouges."
+      }
+    }
+  },
+  {
+    "id": "food_bel",
+    "category": "foods",
+    "emoji": "🧇",
+    "prompt": "와플 & 프랄린 초콜릿",
+    "promptEn": "Waffles & Praline Chocolate",
+    "countryId": "BEL",
+    "lat": 50.8503,
+    "lng": 4.3517,
+    "continent": "유럽",
+    "hint": "감자튀김(프리츠)의 원조로도 자부심이 강한 서유럽 나라예요.",
+    "fact": "브뤼셀 공항은 세계에서 초콜릿이 가장 많이 팔리는 단일 장소로 유명합니다.",
+    "imageAsset": "assets/images/foods/food_bel.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A Western European country proud to be the origin of French fries (frites).",
+        "fact": "Brussels Airport is famous as the single place in the world that sells the most chocolate."
+      },
+      "ja": {
+        "prompt": "ワッフル＆プラリネチョコレート",
+        "hint": "フライドポテト（フリッツ）の元祖としても誇り高い西欧の国です。",
+        "fact": "ブリュッセル空港は、世界でチョコレートが最も多く売れる場所として有名です。"
+      },
+      "zh": {
+        "prompt": "华夫饼与夹心巧克力",
+        "hint": "也以薯条（弗里茨）的发源地自豪的西欧国家。",
+        "fact": "布鲁塞尔机场以世界上巧克力销量最大的单一地点而闻名。"
+      },
+      "es": {
+        "prompt": "Gofres y chocolate praliné",
+        "hint": "Es un país de Europa Occidental muy orgulloso de ser la cuna de las patatas fritas.",
+        "fact": "El aeropuerto de Bruselas es famoso por ser el lugar donde más chocolate se vende del mundo."
+      },
+      "fr": {
+        "prompt": "Gaufres et chocolat praliné",
+        "hint": "C'est un pays d'Europe de l'Ouest fier d'être l'inventeur des frites.",
+        "fact": "L'aéroport de Bruxelles est le lieu au monde où l'on vend le plus de chocolat."
+      }
+    }
+  },
+  {
+    "id": "food_usa",
+    "category": "foods",
+    "emoji": "🍔",
+    "prompt": "바비큐 립 & 애플파이",
+    "promptEn": "BBQ Ribs & Apple Pie",
+    "countryId": "USA",
+    "lat": 39.8283,
+    "lng": -98.5795,
+    "continent": "북아메리카",
+    "hint": "다이너 문화와 버거·텍사스 바비큐가 상징적이에요.",
+    "fact": "'애플파이만큼 미국적이다'라는 관용 표현이 있을 정도입니다.",
+    "imageAsset": "assets/images/foods/food_usa.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "Diner culture, burgers, and Texas barbecue are iconic here.",
+        "fact": "There is even an idiom: 'as American as apple pie'."
+      },
+      "ja": {
+        "prompt": "バーベキューリブ＆アップルパイ",
+        "hint": "ダイナー文化とバーガー、テキサスバーベキューが象徴的です。",
+        "fact": "「アップルパイのようにアメリカ的だ」という慣用表現があるほどです。"
+      },
+      "zh": {
+        "prompt": "烤肉排与苹果派",
+        "hint": "小餐馆文化、汉堡与得州烧烤是象征。",
+        "fact": "甚至有“像苹果派一样美国”这样的惯用表达。"
+      },
+      "es": {
+        "prompt": "Costillas a la barbacoa y tarta de manzana",
+        "hint": "Son emblemáticos la cultura de los diners, las hamburguesas y la barbacoa de Texas.",
+        "fact": "Existe incluso la expresión 'tan americano como la tarta de manzana'."
+      },
+      "fr": {
+        "prompt": "Travers de porc barbecue et tarte aux pommes",
+        "hint": "La culture des diners, des burgers et du barbecue texan y est emblématique.",
+        "fact": "Il existe même l'expression « aussi américain que la tarte aux pommes »."
+      }
+    }
+  },
+  {
+    "id": "food_chn",
+    "category": "foods",
+    "emoji": "🥟",
+    "prompt": "베이징덕 & 딤섬",
+    "promptEn": "Peking Duck & Dim Sum",
+    "countryId": "CHN",
+    "lat": 36.2153,
+    "lng": 106.1484,
+    "continent": "아시아",
+    "hint": "바삭한 오리 껍질 요리와 다채로운 만두 문화가 유명해요.",
+    "fact": "광둥 지방의 딤섬은 차(얌차)와 함께 즐기는 전통 아침 식사입니다.",
+    "imageAsset": "assets/images/foods/food_chn.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "It is famous for crispy duck skin dishes and a colorful dumpling culture.",
+        "fact": "Dim sum from Guangdong is a traditional breakfast enjoyed with tea (yum cha)."
+      },
+      "ja": {
+        "prompt": "北京ダック＆点心",
+        "hint": "パリパリの鴨の皮の料理と多彩な餃子文化で有名です。",
+        "fact": "広東地方の点心はお茶（飲茶）とともに楽しむ伝統の朝食です。"
+      },
+      "zh": {
+        "prompt": "北京烤鸭与点心",
+        "hint": "以酥脆鸭皮料理和多样的包子饺子文化闻名。",
+        "fact": "广东的点心是配茶（饮茶）享用的传统早餐。"
+      },
+      "es": {
+        "prompt": "Pato de Pekín y dim sum",
+        "hint": "Es famoso por el pato de piel crujiente y su variada cultura de empanadillas.",
+        "fact": "El dim sum de Cantón es un desayuno tradicional que se disfruta con té (yum cha)."
+      },
+      "fr": {
+        "prompt": "Canard laqué et dim sum",
+        "hint": "Il est célèbre pour son canard laqué croustillant et sa grande variété de raviolis.",
+        "fact": "À Canton, les dim sum sont un petit-déjeuner traditionnel dégusté avec du thé, le yum cha."
+      }
+    }
+  },
+  {
+    "id": "food_deu",
+    "category": "foods",
+    "emoji": "🥨",
+    "prompt": "프레첼 & 슈바인스학세",
+    "promptEn": "Pretzel & Schweinshaxe",
+    "countryId": "DEU",
+    "lat": 50.7024,
+    "lng": 10.2732,
+    "continent": "유럽",
+    "hint": "수백 종류의 소시지와 맥주 축제 옥토버페스트로 유명해요.",
+    "fact": "독일에는 1,500종이 넘는 전통 소시지와 300종 이상의 빵이 있습니다.",
+    "imageAsset": "assets/images/foods/food_deu.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "It is famous for hundreds of kinds of sausage and the Oktoberfest beer festival.",
+        "fact": "Germany has more than 1,500 kinds of traditional sausage and over 300 kinds of bread."
+      },
+      "ja": {
+        "prompt": "プレッツェル＆シュバイネスハクセ",
+        "hint": "数百種類のソーセージとビール祭りオクトーバーフェストで有名です。",
+        "fact": "ドイツには1,500種類以上の伝統ソーセージと300種類以上のパンがあります。"
+      },
+      "zh": {
+        "prompt": "椒盐卷饼与烤猪肘",
+        "hint": "以数百种香肠和啤酒节慕尼黑啤酒节闻名。",
+        "fact": "德国有1500多种传统香肠和300多种面包。"
+      },
+      "es": {
+        "prompt": "Pretzel y codillo de cerdo",
+        "hint": "Es famoso por sus cientos de tipos de salchicha y por el Oktoberfest, la fiesta de la cerveza.",
+        "fact": "En Alemania hay más de 1 500 tipos de salchichas tradicionales y más de 300 tipos de pan."
+      },
+      "fr": {
+        "prompt": "Bretzel et jarret de porc",
+        "hint": "Il est célèbre pour ses centaines de saucisses et la fête de la bière, l'Oktoberfest.",
+        "fact": "L'Allemagne compte plus de 1 500 saucisses traditionnelles et plus de 300 sortes de pain."
+      }
+    }
+  },
+  {
+    "id": "food_gbr",
+    "category": "foods",
+    "emoji": "🐟",
+    "prompt": "피시 앤 칩스 & 애프터눈 티",
+    "promptEn": "Fish and Chips & Afternoon Tea",
+    "countryId": "GBR",
+    "lat": 54.219,
+    "lng": -3.2056,
+    "continent": "유럽",
+    "hint": "바삭한 흰살생선 튀김에 식초를 뿌려 먹는 전통 음식이 유명해요.",
+    "fact": "피시 앤 칩스는 19세기 산업혁명 시기 노동자들의 인기 식사였습니다.",
+    "imageAsset": "assets/images/foods/food_gbr.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "It is famous for a traditional dish of crispy battered white fish with vinegar.",
+        "fact": "Fish and chips was a popular meal for workers during the Industrial Revolution in the 19th century."
+      },
+      "ja": {
+        "prompt": "フィッシュ・アンド・チップス＆アフタヌーンティー",
+        "hint": "サクサクの白身魚のフライに酢をかけて食べる伝統料理が有名です。",
+        "fact": "フィッシュ・アンド・チップスは19世紀の産業革命期に労働者の人気の食事でした。"
+      },
+      "zh": {
+        "prompt": "炸鱼薯条与下午茶",
+        "hint": "以撒上醋的酥脆白肉炸鱼传统美食闻名。",
+        "fact": "炸鱼薯条是19世纪工业革命时期工人们喜爱的餐食。"
+      },
+      "es": {
+        "prompt": "Fish and chips y té de la tarde",
+        "hint": "Es famoso por su plato tradicional de filete de pescado blanco crujiente con vinagre.",
+        "fact": "El fish and chips era la comida popular de los trabajadores durante la Revolución Industrial del siglo XIX."
+      },
+      "fr": {
+        "prompt": "Fish and chips et thé de l'après-midi",
+        "hint": "Il est célèbre pour son plat traditionnel de poisson blanc frit croustillant, arrosé de vinaigre.",
+        "fact": "Le fish and chips était le repas préféré des ouvriers pendant la révolution industrielle du XIXe siècle."
+      }
+    }
+  },
+  {
+    "id": "food_bra",
+    "category": "foods",
+    "emoji": "🥩",
+    "prompt": "슈하스코 & 페이조아다",
+    "promptEn": "Churrasco & Feijoada",
+    "countryId": "BRA",
+    "lat": -10.397,
+    "lng": -56.309,
+    "continent": "남아메리카",
+    "hint": "긴 꼬치에 고기를 끼워 숯불에 구워 잘라주는 요리가 유명해요.",
+    "fact": "검은콩과 돼지고기를 푹 끓인 페이조아다는 토요일 점심의 대표 요리입니다.",
+    "imageAsset": "assets/images/foods/food_bra.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A dish of meat on long skewers, grilled over charcoal and sliced off to serve.",
+        "fact": "Feijoada, black beans and pork slow-cooked together, is the signature Saturday lunch dish."
+      },
+      "ja": {
+        "prompt": "シュラスコ＆フェイジョアーダ",
+        "hint": "長い串に肉を刺して炭火で焼き、切り分けてくれる料理が有名です。",
+        "fact": "黒豆と豚肉をじっくり煮込んだフェイジョアーダは土曜のランチの代表料理です。"
+      },
+      "zh": {
+        "prompt": "巴西烤肉与黑豆炖肉",
+        "hint": "把肉串在长签子上用炭火烤好再切着吃的料理闻名。",
+        "fact": "黑豆与猪肉慢炖的费若阿达是周六午餐的代表菜。"
+      },
+      "es": {
+        "prompt": "Churrasco y feijoada",
+        "hint": "Es famoso por la carne asada en largas brochetas sobre carbón que se corta al momento.",
+        "fact": "La feijoada, de judías negras y cerdo cocidos a fuego lento, es el plato típico del almuerzo de los sábados."
+      },
+      "fr": {
+        "prompt": "Churrasco et feijoada",
+        "hint": "Il est célèbre pour sa viande grillée au charbon sur de longues broches, puis tranchée.",
+        "fact": "La feijoada, haricots noirs et porc mijotés, est le plat emblématique du déjeuner du samedi."
+      }
+    }
+  },
+  {
+    "id": "food_arg",
+    "category": "foods",
+    "emoji": "🥟",
+    "prompt": "아사도 & 엠파나다",
+    "promptEn": "Asado & Empanada",
+    "countryId": "ARG",
+    "lat": -36.2463,
+    "lng": -65.3933,
+    "continent": "남아메리카",
+    "hint": "남미 최고급 소고기를 천천히 굽는 바비큐 문화가 발달했어요.",
+    "fact": "아사도는 단순한 식사를 넘어 가족과 친구가 모이는 주말 의식입니다.",
+    "imageAsset": "assets/images/foods/food_arg.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A barbecue culture of slowly grilling South America's finest beef.",
+        "fact": "The asado is more than a meal: it is a weekend ritual where family and friends gather."
+      },
+      "ja": {
+        "prompt": "アサード＆エンパナーダ",
+        "hint": "南米最高級の牛肉をゆっくり焼くバーベキュー文化が発達しています。",
+        "fact": "アサードは単なる食事を超え、家族や友人が集まる週末の儀式です。"
+      },
+      "zh": {
+        "prompt": "阿根廷烤肉与肉馅饼",
+        "hint": "南美顶级牛肉慢烤的烧烤文化发达。",
+        "fact": "阿根廷烤肉不仅是一餐饭，更是家人朋友相聚的周末仪式。"
+      },
+      "es": {
+        "prompt": "Asado y empanada",
+        "hint": "Tiene una cultura de barbacoa muy desarrollada con la mejor carne de vacuno de Sudamérica, asada lentamente.",
+        "fact": "El asado es más que una comida: es un ritual de fin de semana para reunirse con familia y amigos."
+      },
+      "fr": {
+        "prompt": "Asado et empanada",
+        "hint": "La culture du barbecue y est développée, avec le meilleur bœuf d'Amérique du Sud grillé lentement.",
+        "fact": "L'asado est plus qu'un repas : c'est un rituel du week-end qui réunit famille et amis."
+      }
+    }
+  },
+  {
+    "id": "food_grc",
+    "category": "foods",
+    "emoji": "🥗",
+    "prompt": "무사카 & 수블라키",
+    "promptEn": "Moussaka & Souvlaki",
+    "countryId": "GRC",
+    "lat": 39.4318,
+    "lng": 22.9946,
+    "continent": "유럽",
+    "hint": "올리브오일·페타 치즈·가지를 겹겹이 구워내는 지중해 요리예요.",
+    "fact": "그리스의 1인당 올리브오일 소비량은 세계 최고 수준입니다.",
+    "imageAsset": "assets/images/foods/food_grc.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A Mediterranean dish of olive oil, feta cheese, and eggplant baked in layers.",
+        "fact": "Greece's per capita olive oil consumption is the highest in the world."
+      },
+      "ja": {
+        "prompt": "ムサカ＆スブラキ",
+        "hint": "オリーブオイル・フェタチーズ・ナスを重ねて焼く地中海料理です。",
+        "fact": "ギリシャの1人当たりのオリーブオイル消費量は世界最高水準です。"
+      },
+      "zh": {
+        "prompt": "穆萨卡与烤肉串",
+        "hint": "用橄榄油、菲达奶酪、茄子层层叠叠烤制的地中海料理。",
+        "fact": "希腊人均橄榄油消费量居世界最高水平。"
+      },
+      "es": {
+        "prompt": "Moussaka y souvlaki",
+        "hint": "Es una cocina mediterránea de aceite de oliva, queso feta y berenjena en capas al horno.",
+        "fact": "El consumo de aceite de oliva por persona en Grecia es de los más altos del mundo."
+      },
+      "fr": {
+        "prompt": "Moussaka et souvlaki",
+        "hint": "C'est une cuisine méditerranéenne à l'huile d'olive, à la feta et aux aubergines gratinées en couches.",
+        "fact": "La consommation d'huile d'olive par habitant en Grèce est parmi les plus élevées au monde."
+      }
+    }
+  },
+  {
+    "id": "food_mar",
+    "category": "foods",
+    "emoji": "🍲",
+    "prompt": "타진 & 쿠스쿠스",
+    "promptEn": "Tagine & Couscous",
+    "countryId": "MAR",
+    "lat": 28.5174,
+    "lng": -8.9883,
+    "continent": "아프리카",
+    "hint": "원뿔 모양 토기에 고기와 향신료를 천천히 쪄내는 북아프리카 요리예요.",
+    "fact": "원뿔형 뚜껑이 수증기를 다시 모아 물을 아끼는 사막의 지혜가 담겼습니다.",
+    "imageAsset": "assets/images/foods/food_mar.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A North African dish of meat and spices slowly steamed in a cone-shaped clay pot.",
+        "fact": "The cone-shaped lid collects steam back into the pot, a desert wisdom for saving water."
+      },
+      "ja": {
+        "prompt": "タジン＆クスクス",
+        "hint": "円すい形の土鍋で肉と香辛料をゆっくり蒸す北アフリカの料理です。",
+        "fact": "円すい形の蓋が蒸気を再び集めて水を節約する、砂漠の知恵が詰まっています。"
+      },
+      "zh": {
+        "prompt": "塔吉锅与库斯库斯",
+        "hint": "用锥形陶锅把肉和香料慢慢蒸熟的北非料理。",
+        "fact": "锥形锅盖能把蒸汽重新聚回，是节约用水的沙漠智慧。"
+      },
+      "es": {
+        "prompt": "Tajín y cuscús",
+        "hint": "Es una cocina del norte de África que cuece lentamente carne y especias en una olla cónica de barro.",
+        "fact": "La tapa cónica recoge el vapor y ahorra agua, una sabiduría del desierto."
+      },
+      "fr": {
+        "prompt": "Tajine et couscous",
+        "hint": "C'est une cuisine d'Afrique du Nord où viande et épices mijotent lentement dans un plat en terre cuite conique.",
+        "fact": "Le couvercle conique recueille la vapeur et économise l'eau : une sagesse du désert."
+      }
+    }
+  },
+  {
+    "id": "food_idn",
+    "category": "foods",
+    "emoji": "🍚",
+    "prompt": "나시고렝 & 사테",
+    "promptEn": "Nasi Goreng & Satay",
+    "countryId": "IDN",
+    "lat": 0.0564,
+    "lng": 101.4396,
+    "continent": "아시아",
+    "hint": "달콤한 간장(케찹 마니스)으로 볶은 밥과 땅콩소스 꼬치가 유명해요.",
+    "fact": "나시고렝은 세계에서 가장 맛있는 음식 투표에서 자주 1위에 오릅니다.",
+    "imageAsset": "assets/images/foods/food_idn.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "Fried rice with sweet soy sauce (kecap manis) and peanut-sauce skewers are famous here.",
+        "fact": "Nasi goreng often ranks first in votes for the world's most delicious food."
+      },
+      "ja": {
+        "prompt": "ナシゴレン＆サテ",
+        "hint": "甘い醤油（ケチャップマニス）で炒めたご飯とピーナッツソースの串焼きが有名です。",
+        "fact": "ナシゴレンは世界で最もおいしい食べ物投票でしばしば1位に選ばれます。"
+      },
+      "zh": {
+        "prompt": "印尼炒饭与沙爹",
+        "hint": "用甜酱油（甜酱油）炒饭和花生酱肉串闻名。",
+        "fact": "印尼炒饭常在世界最美味食物投票中名列第一。"
+      },
+      "es": {
+        "prompt": "Nasi goreng y satay",
+        "hint": "Es famoso por el arroz frito con salsa de soja dulce (kecap manis) y las brochetas con salsa de cacahuete.",
+        "fact": "El nasi goreng suele ocupar el primer puesto en las votaciones de la comida más sabrosa del mundo."
+      },
+      "fr": {
+        "prompt": "Nasi goreng et satay",
+        "hint": "Il est célèbre pour son riz sauté à la sauce soja sucrée, le kecap manis, et ses brochettes à la sauce cacahuète.",
+        "fact": "Le nasi goreng arrive souvent en tête des votes du plat le plus délicieux du monde."
+      }
+    }
+  },
+  {
+    "id": "food_mys",
+    "category": "foods",
+    "emoji": "🍛",
+    "prompt": "나시르막 & 락사",
+    "promptEn": "Nasi Lemak & Laksa",
+    "countryId": "MYS",
+    "lat": 3.6917,
+    "lng": 114.7798,
+    "continent": "아시아",
+    "hint": "코코넛 밀크로 지은 밥에 매콤한 삼발 소스를 곁들여 먹어요.",
+    "fact": "말레이·중국·인도 식문화가 어우러진 다문화 미식 천국입니다.",
+    "imageAsset": "assets/images/foods/food_mys.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "Rice cooked in coconut milk with spicy sambal sauce on the side.",
+        "fact": "It is a multicultural food paradise where Malay, Chinese, and Indian food cultures come together."
+      },
+      "ja": {
+        "prompt": "ナシレマッ＆ラクサ",
+        "hint": "ココナッツミルクで炊いたご飯に辛いサンバルソースを添えて食べます。",
+        "fact": "マレー・中国・インドの食文化が融合した多文化の美食天国です。"
+      },
+      "zh": {
+        "prompt": "椰浆饭与叻沙",
+        "hint": "用椰奶煮饭，配上香辣参巴酱一起吃。",
+        "fact": "马来、中国、印度饮食文化交融的多元美食天堂。"
+      },
+      "es": {
+        "prompt": "Nasi lemak y laksa",
+        "hint": "Se come arroz cocido en leche de coco con salsa picante de sambal.",
+        "fact": "Es un paraíso gastronómico multicultural donde se mezclan las cocinas malaya, china e india."
+      },
+      "fr": {
+        "prompt": "Nasi lemak et laksa",
+        "hint": "On y mange du riz cuit au lait de coco, accompagné d'une sauce sambal épicée.",
+        "fact": "C'est un paradis gastronomique multiculturel où se mêlent les cuisines malaise, chinoise et indienne."
+      }
+    }
+  },
+  {
+    "id": "food_sgp",
+    "category": "foods",
+    "emoji": "🦀",
+    "prompt": "칠리 크랩 & 치킨 라이스",
+    "promptEn": "Chili Crab & Chicken Rice",
+    "countryId": "SGP",
+    "lat": 1.3667,
+    "lng": 103.8644,
+    "continent": "아시아",
+    "hint": "매콤달콤한 소스의 게 요리와 호커 센터 미식이 유명해요.",
+    "fact": "호커 센터(노점 푸드코트) 문화는 유네스코 무형문화유산입니다.",
+    "imageAsset": "assets/images/foods/food_sgp.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "It is famous for spicy-sweet crab dishes and hawker center food.",
+        "fact": "Hawker center (street food court) culture is a UNESCO Intangible Cultural Heritage."
+      },
+      "ja": {
+        "prompt": "チリクラブ＆チキンライス",
+        "hint": "甘辛いソースのカニ料理とホーカーセンターの美食で有名です。",
+        "fact": "ホーカーセンター（屋台フードコート）文化はユネスコの無形文化遺産です。"
+      },
+      "zh": {
+        "prompt": "辣椒蟹与海南鸡饭",
+        "hint": "以香辣甜酱螃蟹料理和小贩中心美食闻名。",
+        "fact": "小贩中心（露天美食广场）文化是联合国教科文组织非物质文化遗产。"
+      },
+      "es": {
+        "prompt": "Cangrejo al chile y arroz con pollo",
+        "hint": "Es famoso por el cangrejo en salsa agridulce y picante y por la gastronomía de los hawker centres.",
+        "fact": "La cultura de los hawker centres (patios de comida callejera) es Patrimonio Cultural Inmaterial de la UNESCO."
+      },
+      "fr": {
+        "prompt": "Crabe au piment et riz au poulet",
+        "hint": "Il est célèbre pour son crabe à la sauce aigre-douce et épicée, et sa cuisine des hawker centres.",
+        "fact": "La culture des hawker centres, ces cours de cuisine de rue, est inscrite au patrimoine immatériel de l'UNESCO."
+      }
+    }
+  },
+  {
+    "id": "food_phl",
+    "category": "foods",
+    "emoji": "🍖",
+    "prompt": "아도보 & 할로할로",
+    "promptEn": "Adobo & Halo-Halo",
+    "countryId": "PHL",
+    "lat": 15.0797,
+    "lng": 121.8625,
+    "continent": "아시아",
+    "hint": "간장·식초·마늘에 고기를 졸인 국민 요리와 화려한 빙수가 유명해요.",
+    "fact": "할로할로는 타갈로그어로 '섞다'라는 뜻의 시원한 디저트입니다.",
+    "imageAsset": "assets/images/foods/food_phl.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A national dish of meat braised in soy sauce, vinegar, and garlic, plus a colorful shaved-ice dessert.",
+        "fact": "Halo-halo means 'mix' in Tagalog, a refreshing dessert."
+      },
+      "ja": {
+        "prompt": "アドボ＆ハロハロ",
+        "hint": "醤油・酢・ニンニクで肉を煮込んだ国民料理と、華やかなかき氷が有名です。",
+        "fact": "ハロハロはタガログ語で「混ぜる」という意味の冷たいデザートです。"
+      },
+      "zh": {
+        "prompt": "阿多波与哈洛哈洛",
+        "hint": "用酱油、醋、大蒜炖肉的国民料理和华丽的刨冰闻名。",
+        "fact": "哈洛哈洛在塔加洛语中意为“混合”，是一道清凉甜品。"
+      },
+      "es": {
+        "prompt": "Adobo y halo-halo",
+        "hint": "Es famoso por su plato nacional de carne guisada en salsa de soja, vinagre y ajo, y por su colorido granizado.",
+        "fact": "Halo-halo significa 'mezclar' en tagalo y es un postre refrescante."
+      },
+      "fr": {
+        "prompt": "Adobo et halo-halo",
+        "hint": "Son plat national, la viande mijotée à la sauce soja, au vinaigre et à l'ail, et son dessert glacé coloré sont célèbres.",
+        "fact": "Le halo-halo, dont le nom signifie « mélanger » en tagalog, est un dessert frais."
+      }
+    }
+  },
+  {
+    "id": "food_che",
+    "category": "foods",
+    "emoji": "🧀",
+    "prompt": "치즈 퐁듀 & 라클렛",
+    "promptEn": "Cheese Fondue & Raclette",
+    "countryId": "CHE",
+    "lat": 46.7318,
+    "lng": 8.3082,
+    "continent": "유럽",
+    "hint": "알프스 산악 지대에서 녹인 치즈에 빵을 찍어 먹는 겨울 별미예요.",
+    "fact": "에멘탈·그뤼예르 등 수백 가지 전통 알프스 치즈를 생산합니다.",
+    "imageAsset": "assets/images/foods/food_che.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A winter specialty from the Alps: dipping bread into melted cheese.",
+        "fact": "It produces hundreds of traditional Alpine cheeses, including Emmental and Gruyère."
+      },
+      "ja": {
+        "prompt": "チーズフォンデュ＆ラクレット",
+        "hint": "アルプスの山岳地帯で溶かしたチーズにパンをつけて食べる冬のごちそうです。",
+        "fact": "エメンタールやグリュイエールなど数百種類の伝統的なアルプスのチーズを生産しています。"
+      },
+      "zh": {
+        "prompt": "芝士火锅与拉可雷特芝士",
+        "hint": "阿尔卑斯山区的冬季美味，把面包蘸进融化的芝士里吃。",
+        "fact": "生产埃门塔尔、格鲁耶尔等数百种传统阿尔卑斯芝士。"
+      },
+      "es": {
+        "prompt": "Fondue de queso y raclette",
+        "hint": "Es un manjar de invierno de los Alpes: pan mojado en queso fundido.",
+        "fact": "Produce cientos de quesos alpinos tradicionales, como el emmental y el gruyer."
+      },
+      "fr": {
+        "prompt": "Fondue au fromage et raclette",
+        "hint": "C'est une spécialité d'hiver des Alpes : du fromage fondu dans lequel on trempe du pain.",
+        "fact": "On y produit des centaines de fromages alpins traditionnels, comme l'emmental et le gruyère."
+      }
+    }
+  },
+  {
+    "id": "food_aut",
+    "category": "foods",
+    "emoji": "🍰",
+    "prompt": "비너 슈니첼 & 자허토르테",
+    "promptEn": "Wiener Schnitzel & Sachertorte",
+    "countryId": "AUT",
+    "lat": 47.5774,
+    "lng": 13.4278,
+    "continent": "유럽",
+    "hint": "얇게 펴 튀긴 커틀릿과 진한 살구잼 초콜릿 케이크가 유명해요.",
+    "fact": "빈의 전통 커피하우스 문화는 유네스코 무형문화유산으로 지정됐습니다.",
+    "imageAsset": "assets/images/foods/food_aut.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "It is famous for a thinly pounded cutlet and a rich apricot-jam chocolate cake.",
+        "fact": "Vienna's traditional coffee house culture is a UNESCO Intangible Cultural Heritage."
+      },
+      "ja": {
+        "prompt": "ウィーナーシュニッツェル＆ザッハトルテ",
+        "hint": "薄く伸ばして揚げたカツレツと、濃厚なアプリコットジャムのチョコレートケーキが有名です。",
+        "fact": "ウィーンの伝統的なコーヒーハウス文化はユネスコの無形文化遺産に指定されました。"
+      },
+      "zh": {
+        "prompt": "维也纳炸牛排与萨赫蛋糕",
+        "hint": "以摊薄炸制的肉排和浓郁杏酱巧克力蛋糕闻名。",
+        "fact": "维也纳传统咖啡馆文化已被列入联合国教科文组织非物质文化遗产。"
+      },
+      "es": {
+        "prompt": "Wiener schnitzel y tarta Sacher",
+        "hint": "Es famoso por el escalope fino y frito y por la tarta de chocolate con mermelada de albaricoque.",
+        "fact": "La cultura de los cafés tradicionales de Viena está inscrita en el Patrimonio Cultural Inmaterial de la UNESCO."
+      },
+      "fr": {
+        "prompt": "Wiener Schnitzel et Sachertorte",
+        "hint": "Il est célèbre pour son escalope panée croustillante et son gâteau au chocolat à la confiture d'abricot.",
+        "fact": "La culture des cafés traditionnels de Vienne est inscrite au patrimoine immatériel de l'UNESCO."
+      }
+    }
+  },
+  {
+    "id": "food_prt",
+    "category": "foods",
+    "emoji": "🥧",
+    "prompt": "파스텔 드 나타 (에그타르트)",
+    "promptEn": "Pastel de Nata",
+    "countryId": "PRT",
+    "lat": 39.9566,
+    "lng": -7.8954,
+    "continent": "유럽",
+    "hint": "바삭한 페이스트리 속에 달콤한 커스터드를 채워 구운 디저트예요.",
+    "fact": "리스본 벨렝의 수도원 수녀님들이 달걀노른자를 활용하며 탄생했습니다.",
+    "imageAsset": "assets/images/foods/food_prt.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A dessert of crispy pastry filled with sweet custard, baked until golden.",
+        "fact": "It was created by nuns at the Belém monastery in Lisbon, making use of egg yolks."
+      },
+      "ja": {
+        "prompt": "パステル・デ・ナタ（エッグタルト）",
+        "hint": "サクサクのパイ生地の中に甘いカスタードを入れて焼いたデザートです。",
+        "fact": "リスボンのベレンにある修道院の尼僧たちが卵黄を活用して生まれました。"
+      },
+      "zh": {
+        "prompt": "葡式蛋挞",
+        "hint": "酥脆酥皮里填满香甜蛋奶冻烤制的甜点。",
+        "fact": "里斯本贝伦修道院的修女们利用蛋黄而创造了它。"
+      },
+      "es": {
+        "prompt": "Pastel de nata",
+        "hint": "Es un postre de hojaldre crujiente relleno de crema dulce.",
+        "fact": "Nació cuando las monjas de un monasterio de Belém, en Lisboa, aprovecharon las yemas de huevo."
+      },
+      "fr": {
+        "prompt": "Pastel de nata",
+        "hint": "C'est un dessert de pâte feuilletée croustillante fourrée à la crème pâtissière sucrée.",
+        "fact": "Il est né à Belém, à Lisbonne, quand les religieuses du couvent utilisaient les jaunes d'œufs."
+      }
+    }
+  },
+  {
+    "id": "food_swe",
+    "category": "foods",
+    "emoji": "🧆",
+    "prompt": "미트볼(셰트불라르) & 시나몬롤",
+    "promptEn": "Swedish Meatballs & Kanelbullar",
+    "countryId": "SWE",
+    "lat": 62.5455,
+    "lng": 17.4724,
+    "continent": "유럽",
+    "hint": "링곤베리 잼을 곁들인 미트볼과 커피 타임 '피카(Fika)'가 유명해요.",
+    "fact": "10월 4일은 스웨덴 공식 '시나몬롤의 날'로 기념합니다.",
+    "imageAsset": "assets/images/foods/food_swe.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "Meatballs with lingonberry jam and the coffee break 'fika' are famous here.",
+        "fact": "October 4 is officially 'Cinnamon Roll Day' in Sweden."
+      },
+      "ja": {
+        "prompt": "ミートボール（シェットブラル）＆シナモンロール",
+        "hint": "リンゴンベリージャムを添えたミートボールと、コーヒータイム「フィーカ」が有名です。",
+        "fact": "10月4日はスウェーデン公式の「シナモンロールの日」です。"
+      },
+      "zh": {
+        "prompt": "肉丸与肉桂卷",
+        "hint": "配越橘果酱的肉丸和咖啡时间“菲卡”闻名。",
+        "fact": "10月4日是瑞典官方的“肉桂卷日”。"
+      },
+      "es": {
+        "prompt": "Albóndigas suecas y rollo de canela",
+        "hint": "Es famoso por las albóndigas con mermelada de arándanos rojos y por el 'fika', la pausa para el café.",
+        "fact": "El 4 de octubre se celebra en Suecia el Día oficial del rollo de canela."
+      },
+      "fr": {
+        "prompt": "Boulettes de viande suédoises et kanelbullar",
+        "hint": "Il est célèbre pour ses boulettes de viande à la confiture d'airelles et le « fika », la pause-café.",
+        "fact": "Le 4 octobre est le « Jour du roulé à la cannelle » officiel en Suède."
+      }
+    }
+  },
+  {
+    "id": "food_pol",
+    "category": "foods",
+    "emoji": "🥟",
+    "prompt": "피에로기 & 주레크",
+    "promptEn": "Pierogi & Żurek",
+    "countryId": "POL",
+    "lat": 51.4036,
+    "lng": 19.1075,
+    "continent": "유럽",
+    "hint": "감자·치즈·고기를 채워 삶거나 구운 동유럽식 만두가 대표 음식이에요.",
+    "fact": "피에로기는 폴란드 크리스마스 이브 식탁에 빠지지 않는 전통 요리입니다.",
+    "imageAsset": "assets/images/foods/food_pol.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "Dumplings stuffed with potato, cheese, and meat, boiled or baked, are the signature dish of Eastern Europe.",
+        "fact": "Pierogi is a traditional dish that never misses the Polish Christmas Eve table."
+      },
+      "ja": {
+        "prompt": "ピエロギ＆ジュレック",
+        "hint": "ジャガイモ・チーズ・肉を詰めて茹でたり焼いたりする東欧式の餃子が代表料理です。",
+        "fact": "ピエロギはポーランドのクリスマスイブの食卓に欠かせない伝統料理です。"
+      },
+      "zh": {
+        "prompt": "波兰饺子与酸汤",
+        "hint": "把土豆、奶酪、肉包起来煮或烤的东欧式饺子是代表美食。",
+        "fact": "波兰饺子是波兰圣诞夜餐桌上不可或缺的传统料理。"
+      },
+      "es": {
+        "prompt": "Pierogi y żurek",
+        "hint": "Su plato típico son las empanadillas de Europa del Este rellenas de patata, queso o carne, hervidas o al horno.",
+        "fact": "El pierogi es un plato tradicional imprescindible en la cena de Nochebuena en Polonia."
+      },
+      "fr": {
+        "prompt": "Pierogi et żurek",
+        "hint": "Son plat emblématique est le ravioli d'Europe de l'Est, farci de pommes de terre, de fromage ou de viande, bouilli ou rôti.",
+        "fact": "Les pierogi sont un plat traditionnel incontournable du réveillon de Noël en Pologne."
+      }
+    }
+  },
+  {
+    "id": "food_hun",
+    "category": "foods",
+    "emoji": "🍲",
+    "prompt": "굴라시 (Goulash)",
+    "promptEn": "Goulash",
+    "countryId": "HUN",
+    "lat": 47.2339,
+    "lng": 19.4114,
+    "continent": "유럽",
+    "hint": "파프리카 가루를 듬뿍 넣어 붉게 끓인 소고기 스튜예요.",
+    "fact": "원래 대초원의 목동들이 야외 가마솥에서 끓여 먹던 음식에서 유래했습니다.",
+    "imageAsset": "assets/images/foods/food_hun.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A beef stew simmered red with plenty of paprika powder.",
+        "fact": "It originated as a dish herdsmen on the great plains cooked outdoors in cauldrons."
+      },
+      "ja": {
+        "prompt": "グラーシュ",
+        "hint": "パプリカパウダーをたっぷり入れて赤く煮込んだ牛肉のシチューです。",
+        "fact": "もともとは大草原の牧童たちが野外の大釜で煮て食べた料理に由来します。"
+      },
+      "zh": {
+        "prompt": "匈牙利炖牛肉",
+        "hint": "加入大量红椒粉煮得红亮的牛肉炖菜。",
+        "fact": "最初源于大草原牧人在户外大锅中煮食的食物。"
+      },
+      "es": {
+        "prompt": "Goulash",
+        "hint": "Es un estofado de ternera muy rojo, con abundante pimentón.",
+        "fact": "Procede de la comida que los pastores de la estepa cocinaban al aire libre en grandes calderos."
+      },
+      "fr": {
+        "prompt": "Goulash",
+        "hint": "C'est un ragoût de bœuf rouge, mijoté avec beaucoup de paprika.",
+        "fact": "Il vient des bergers de la steppe, qui le préparaient en plein air dans des chaudrons."
+      }
+    }
+  },
+  {
+    "id": "food_rus",
+    "category": "foods",
+    "emoji": "🥣",
+    "prompt": "보르시 & 블리니",
+    "promptEn": "Borscht & Blini",
+    "countryId": "RUS",
+    "lat": 59.6423,
+    "lng": 94.1291,
+    "continent": "유럽/아시아",
+    "hint": "얇은 팬케이크에 캐비아나 사워크림을 곁들여 먹는 별미가 유명해요.",
+    "fact": "블리니는 봄을 맞이하는 축제 '마슬레니차'의 상징 음식입니다.",
+    "imageAsset": "assets/images/foods/food_rus.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A delicacy of thin pancakes served with caviar or sour cream.",
+        "fact": "Blini is the signature food of the spring festival 'Maslenitsa'."
+      },
+      "ja": {
+        "prompt": "ボルシチ＆ブリヌイ",
+        "hint": "薄いパンケーキにキャビアやサワークリームを添えて食べるごちそうです。",
+        "fact": "ブリヌイは春を迎える祭り「マースレニツァ」の象徴的な食べ物です。"
+      },
+      "zh": {
+        "prompt": "红菜汤与薄饼",
+        "hint": "薄煎饼配鱼子酱或酸奶油的美味闻名。",
+        "fact": "薄饼是迎接春天的节日“谢肉节”的象征食物。"
+      },
+      "es": {
+        "prompt": "Borscht y blini",
+        "hint": "Es famoso por las tortitas finas con caviar o crema agria.",
+        "fact": "El blini es la comida símbolo de la Maslenitsa, la fiesta que da la bienvenida a la primavera."
+      },
+      "fr": {
+        "prompt": "Bortsch et blinis",
+        "hint": "Sa spécialité est la fine crêpe servie avec du caviar ou de la crème aigre.",
+        "fact": "Les blinis sont le plat symbole de la fête du printemps, la Maslenitsa."
+      }
+    }
+  },
+  {
+    "id": "food_ukr",
+    "category": "foods",
+    "emoji": "🥣",
+    "prompt": "비트 보르시 & 바레니키",
+    "promptEn": "Beet Borscht & Varenyky",
+    "countryId": "UKR",
+    "lat": 48.7613,
+    "lng": 31.0072,
+    "continent": "유럽",
+    "hint": "붉은 비트와 양배추를 푹 끓여 사워크림을 올려 먹는 수프가 유명해요.",
+    "fact": "우크라이나 보르시 요리 문화는 유네스코 무형문화유산에 등재됐습니다.",
+    "imageAsset": "assets/images/foods/food_ukr.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A soup of red beets and cabbage simmered and topped with sour cream.",
+        "fact": "Ukrainian borscht cooking culture is listed as a UNESCO Intangible Cultural Heritage."
+      },
+      "ja": {
+        "prompt": "ビーツのボルシチ＆ヴァレーニキ",
+        "hint": "赤いビーツとキャベツをじっくり煮込み、サワークリームをのせて食べるスープが有名です。",
+        "fact": "ウクライナのボルシチ料理文化はユネスコの無形文化遺産に登録されました。"
+      },
+      "zh": {
+        "prompt": "红菜汤与瓦列尼基饺子",
+        "hint": "把红甜菜和卷心菜炖烂、放上酸奶油的汤闻名。",
+        "fact": "乌克兰红菜汤烹饪文化已列入联合国教科文组织非物质文化遗产。"
+      },
+      "es": {
+        "prompt": "Borscht de remolacha y vareniki",
+        "hint": "Es famosa por la sopa de remolacha roja y repollo, bien cocida, con crema agria.",
+        "fact": "La cultura de la cocina del borscht ucraniano está inscrita en el Patrimonio Cultural Inmaterial de la UNESCO."
+      },
+      "fr": {
+        "prompt": "Bortsch à la betterave et vareniki",
+        "hint": "Sa soupe célèbre est mijotée avec de la betterave rouge et du chou, servie avec de la crème aigre.",
+        "fact": "La culture du bortsch ukrainien est inscrite au patrimoine immatériel de l'UNESCO."
+      }
+    }
+  },
+  {
+    "id": "food_egy",
+    "category": "foods",
+    "emoji": "🥙",
+    "prompt": "코샤리 & 팔라펠",
+    "promptEn": "Koshari & Falafel",
+    "countryId": "EGY",
+    "lat": 27.6401,
+    "lng": 30.8034,
+    "continent": "아프리카",
+    "hint": "쌀·렌틸콩·파스타·튀긴 양파를 섞어 토마토 소스를 붓는 국민 음식이에요.",
+    "fact": "코샤리는 카이로 거리 어디서나 만날 수 있는 대표 서민 음식입니다.",
+    "imageAsset": "assets/images/foods/food_egy.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A national dish of rice, lentils, pasta, and fried onions with tomato sauce.",
+        "fact": "Koshari is the signature street food of the common people, found everywhere in Cairo."
+      },
+      "ja": {
+        "prompt": "コシャリ＆ファラフェル",
+        "hint": "米・レンズ豆・パスタ・揚げ玉ねぎを混ぜてトマトソースをかける国民食です。",
+        "fact": "コシャリはカイロの街のどこでも出会える代表的な庶民の食べ物です。"
+      },
+      "zh": {
+        "prompt": "科沙里与法拉费",
+        "hint": "把米饭、扁豆、意面、炸洋葱拌在一起浇上番茄酱的国民美食。",
+        "fact": "科沙里是开罗街头随处可见的代表性平民美食。"
+      },
+      "es": {
+        "prompt": "Koshari y falafel",
+        "hint": "Es un plato nacional que mezcla arroz, lentejas, pasta y cebolla frita con salsa de tomate.",
+        "fact": "El koshari es la comida popular que se encuentra en todas las calles de El Cairo."
+      },
+      "fr": {
+        "prompt": "Koshari et falafel",
+        "hint": "Son plat national mélange riz, lentilles, pâtes et oignons frits, nappé de sauce tomate.",
+        "fact": "Le koshari est le plat populaire emblématique que l'on trouve partout dans les rues du Caire."
+      }
+    }
+  },
+  {
+    "id": "food_lbn",
+    "category": "foods",
+    "emoji": "🥙",
+    "prompt": "후무스 & 타불레",
+    "promptEn": "Hummus & Tabbouleh",
+    "countryId": "LBN",
+    "lat": 33.8616,
+    "lng": 35.9703,
+    "continent": "아시아",
+    "hint": "병아리콩 딥과 파슬리 샐러드, 메제(전채) 문화가 발달했어요.",
+    "fact": "지중해 동부 레반트 요리의 중심으로 꼽히는 미식 국가입니다.",
+    "imageAsset": "assets/images/foods/food_lbn.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A chickpea dip, parsley salad, and meze (appetizer) culture are well developed here.",
+        "fact": "It is regarded as a center of Levantine cuisine in the eastern Mediterranean."
+      },
+      "ja": {
+        "prompt": "フムス＆タブーレ",
+        "hint": "ひよこ豆のディップとパセリのサラダ、メゼ（前菜）文化が発達しています。",
+        "fact": "地中海東部のレバント料理の中心とされる美食の国です。"
+      },
+      "zh": {
+        "prompt": "鹰嘴豆泥与塔布勒沙拉",
+        "hint": "鹰嘴豆蘸酱、欧芹沙拉和梅泽（前菜）文化发达。",
+        "fact": "被视为地中海东部黎凡特料理中心的美食品国。"
+      },
+      "es": {
+        "prompt": "Hummus y tabulé",
+        "hint": "Tiene una cultura de mezze (entrantes) muy desarrollada, con hummus y ensalada de perejil.",
+        "fact": "Es un país gastronómico considerado el centro de la cocina del Levante, en el Mediterráneo oriental."
+      },
+      "fr": {
+        "prompt": "Houmous et taboulé",
+        "hint": "La culture des mezze, avec le houmous et la salade de persil, y est très développée.",
+        "fact": "C'est un pays gastronomique considéré comme le centre de la cuisine levantine de Méditerranée orientale."
+      }
+    }
+  },
+  {
+    "id": "food_aus",
+    "category": "foods",
+    "emoji": "🥧",
+    "prompt": "미트파이 & 베지마이트",
+    "promptEn": "Meat Pie & Vegemite",
+    "countryId": "AUS",
+    "lat": -23.2308,
+    "lng": 134.161,
+    "continent": "오세아니아",
+    "hint": "손에 들고 먹는 따뜻한 고기 파이와 짭짤한 효모 스프레드가 유명해요.",
+    "fact": "파블로바 머랭 케이크 역시 오세아니아의 대표적인 디저트입니다.",
+    "imageAsset": "assets/images/foods/food_aus.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "Warm handheld meat pies and a salty yeast spread are famous here.",
+        "fact": "The pavlova meringue cake is also one of Oceania's signature desserts."
+      },
+      "ja": {
+        "prompt": "ミートパイ＆ベジマイト",
+        "hint": "手に持って食べる温かいミートパイと、しょっぱい酵母のスプレッドが有名です。",
+        "fact": "パブロバのメレンゲケーキもオセアニアを代表するデザートです。"
+      },
+      "zh": {
+        "prompt": "肉派与维吉麦",
+        "hint": "手拿着吃的热乎肉派和咸味酵母酱闻名。",
+        "fact": "帕夫洛娃蛋白蛋糕也是大洋洲的代表性甜点。"
+      },
+      "es": {
+        "prompt": "Pastel de carne y vegemite",
+        "hint": "Es famoso por el pastel de carne caliente que se come con la mano y por la pasta de levadura salada.",
+        "fact": "La tarta de merengue pavlova también es un postre emblemático de Oceanía."
+      },
+      "fr": {
+        "prompt": "Tourte à la viande et Vegemite",
+        "hint": "Il est célèbre pour ses tourtes à la viande à emporter et sa pâte à tartiner salée à la levure.",
+        "fact": "La pavlova, gâteau meringué, est aussi un dessert emblématique de l'Océanie."
+      }
+    }
+  },
+  {
+    "id": "food_nzl",
+    "category": "foods",
+    "emoji": "🥝",
+    "prompt": "항이(Hāngī) & 키위",
+    "promptEn": "Hāngī & Kiwifruit",
+    "countryId": "NZL",
+    "lat": -43.6514,
+    "lng": 170.7786,
+    "continent": "오세아니아",
+    "hint": "땅속 뜨겁게 달군 돌로 음식을 익히는 마오리 전통 조리법이 유명해요.",
+    "fact": "새콤달콤한 키위 과일의 이름은 이 나라의 국조 키위새에서 따왔습니다.",
+    "imageAsset": "assets/images/foods/food_nzl.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A Maori cooking method of steaming food with stones heated underground is famous here.",
+        "fact": "The kiwifruit got its name from this country's national bird, the kiwi."
+      },
+      "ja": {
+        "prompt": "ハンギ＆キウイ",
+        "hint": "地中に熱くした石で料理を蒸すマオリの伝統的な調理法が有名です。",
+        "fact": "甘酸っぱいキウイフルーツの名前は、この国の国鳥キーウィに由来します。"
+      },
+      "zh": {
+        "prompt": "地炉烤餐与奇异果",
+        "hint": "用地底烧热的石头烹制食物的毛利传统烹饪法闻名。",
+        "fact": "酸甜的奇异果之名取自该国的国鸟几维鸟。"
+      },
+      "es": {
+        "prompt": "Hāngī y kiwi",
+        "hint": "Es famoso por la técnica de cocina tradicional maorí que cuece los alimentos con piedras calientes bajo tierra.",
+        "fact": "El kiwi, la fruta agridulce, toma su nombre del ave kiwi, símbolo nacional de este país."
+      },
+      "fr": {
+        "prompt": "Hāngī et kiwi",
+        "hint": "Il est célèbre pour la cuisine traditionnelle maorie, qui cuit les aliments sur des pierres chauffées sous terre.",
+        "fact": "Le kiwi, fruit aigre-doux, doit son nom à l'oiseau kiwi, emblème du pays."
+      }
+    }
+  },
+  {
+    "id": "food_twn",
+    "category": "foods",
+    "emoji": "🧋",
+    "prompt": "버블티 & 우육면",
+    "promptEn": "Bubble Tea & Beef Noodle Soup",
+    "countryId": "TWN",
+    "lat": 23.6597,
+    "lng": 121.0053,
+    "continent": "아시아",
+    "hint": "쫀득한 타피오카 펄이 들어간 밀크티와 야시장 길거리 음식이 유명해요.",
+    "fact": "1980년대 타이중의 한 찻집에서 세계 최초의 버블티가 탄생했습니다.",
+    "imageAsset": "assets/images/foods/food_twn.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "Chewy tapioca pearls in milk tea and night-market street food are famous here.",
+        "fact": "The world's first bubble tea was created in the 1980s at a tea shop in Taichung."
+      },
+      "ja": {
+        "prompt": "タピオカミルクティー＆牛肉麺",
+        "hint": "もちもちのタピオカパールが入ったミルクティーと、夜市の屋台グルメが有名です。",
+        "fact": "1980年代に台中の茶館で世界初のタピオカミルクティーが生まれました。"
+      },
+      "zh": {
+        "prompt": "珍珠奶茶与牛肉面",
+        "hint": "以嚼劲十足的木薯珍珠奶茶和夜市街头美食闻名。",
+        "fact": "1980年代台中的一家茶馆诞生了世界第一杯珍珠奶茶。"
+      },
+      "es": {
+        "prompt": "Bubble tea y sopa de fideos con ternera",
+        "hint": "Es famoso por el té con leche con perlas de tapioca y por la comida callejera de los mercados nocturnos.",
+        "fact": "El primer bubble tea del mundo nació en los años 80 en una casa de té de Taichung."
+      },
+      "fr": {
+        "prompt": "Bubble tea et soupe de nouilles au bœuf",
+        "hint": "Il est célèbre pour son thé au lait aux perles de tapioca moelleuses et la cuisine de rue des marchés de nuit.",
+        "fact": "Le premier bubble tea au monde est né dans les années 1980 dans un salon de thé de Taichung."
+      }
+    }
+  },
+  {
+    "id": "food_nld",
+    "category": "foods",
+    "emoji": "🍪",
+    "prompt": "스트룹와플 & 하링",
+    "promptEn": "Stroopwafel & Haring",
+    "countryId": "NLD",
+    "lat": 51.8173,
+    "lng": 5.5851,
+    "continent": "유럽",
+    "hint": "얇은 와플 두 장 사이에 카라멜 시럽을 샌드한 달콤한 간식이 유명해요.",
+    "fact": "따뜻한 커피잔 위에 스트룹와플을 올려 시럽을 녹여 먹는 것이 정석입니다.",
+    "imageAsset": "assets/images/foods/food_nld.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A sweet snack of caramel syrup sandwiched between two thin waffles.",
+        "fact": "The proper way to eat it is to place a stroopwafel on top of a warm cup of coffee to melt the syrup."
+      },
+      "ja": {
+        "prompt": "ストロープワッフル＆ハーリング",
+        "hint": "薄いワッフル2枚の間にキャラメルシロップをはさんだ甘いお菓子が有名です。",
+        "fact": "温かいコーヒーカップの上にストロープワッフルをのせてシロップを溶かすのが正統な食べ方です。"
+      },
+      "zh": {
+        "prompt": "焦糖煎饼与生鲱鱼",
+        "hint": "两片薄华夫夹着焦糖糖浆的甜点闻名。",
+        "fact": "把焦糖煎饼放在温热的咖啡杯上融化糖浆吃才是正宗吃法。"
+      },
+      "es": {
+        "prompt": "Stroopwafel y arenque",
+        "hint": "Es famoso por el dulce de dos gofres finos con sirope de caramelo en medio.",
+        "fact": "Lo tradicional es poner el stroopwafel sobre una taza de café caliente para que se derrita el sirope."
+      },
+      "fr": {
+        "prompt": "Stroopwafel et hareng",
+        "hint": "Son en-cas sucré célèbre est une gaufre fine au sirop de caramel entre deux gaufrettes.",
+        "fact": "La bonne façon de le manger est de le poser sur une tasse de café chaud pour faire fondre le sirop."
+      }
+    }
+  },
+  {
+    "id": "food_irl",
+    "category": "foods",
+    "emoji": "🍲",
+    "prompt": "아이리시 스튜 & 기네스",
+    "promptEn": "Irish Stew & Guinness",
+    "countryId": "IRL",
+    "lat": 53.4824,
+    "lng": -8.3901,
+    "continent": "유럽",
+    "hint": "양고기와 감자를 푹 끓인 스튜와 흑맥주가 상징적이에요.",
+    "fact": "아일랜드의 흑맥주 기네스는 1759년 더블린에서 양조를 시작했습니다.",
+    "imageAsset": "assets/images/foods/food_irl.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A stew of lamb and potatoes, with stout beer, is iconic here.",
+        "fact": "Guinness stout began brewing in Dublin in 1759."
+      },
+      "ja": {
+        "prompt": "アイリッシュシチュー＆ギネス",
+        "hint": "羊肉とジャガイモをじっくり煮込んだシチューと黒ビールが象徴的です。",
+        "fact": "アイルランドの黒ビール、ギネスは1759年にダブリンで醸造を始めました。"
+      },
+      "zh": {
+        "prompt": "爱尔兰炖菜与健力士黑啤",
+        "hint": "羊肉土豆慢炖的炖菜和黑啤酒是象征。",
+        "fact": "爱尔兰黑啤健力士自1759年起在都柏林酿造。"
+      },
+      "es": {
+        "prompt": "Estofado irlandés y Guinness",
+        "hint": "Son emblemáticos el estofado de cordero y patata, bien cocido, y la cerveza negra.",
+        "fact": "La cerveza negra Guinness de Irlanda empezó a elaborarse en Dublín en 1759."
+      },
+      "fr": {
+        "prompt": "Ragoût irlandais et Guinness",
+        "hint": "Le ragoût d'agneau et de pommes de terre et la bière brune y sont emblématiques.",
+        "fact": "La Guinness, bière brune irlandaise, est brassée à Dublin depuis 1759."
+      }
+    }
+  },
+  {
+    "id": "food_geo",
+    "category": "foods",
+    "emoji": "🧀",
+    "prompt": "하차푸리 & 힌칼리",
+    "promptEn": "Khachapuri & Khinkali",
+    "countryId": "GEO",
+    "lat": 42.0716,
+    "lng": 43.8223,
+    "continent": "아시아/유럽",
+    "hint": "배 모양 빵에 치즈와 달걀노른자를 올려 먹는 요리가 유명해요.",
+    "fact": "8,000년 역사의 세계에서 가장 오래된 와인 양조 전통을 간직하고 있습니다.",
+    "imageAsset": "assets/images/foods/food_geo.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A boat-shaped bread topped with cheese and an egg yolk.",
+        "fact": "It preserves the world's oldest winemaking tradition, 8,000 years old."
+      },
+      "ja": {
+        "prompt": "ハチャプリ＆ヒンカリ",
+        "hint": "船形のパンにチーズと卵黄をのせて食べる料理が有名です。",
+        "fact": "8,000年の歴史を持つ、世界最古のワイン醸造の伝統を守っています。"
+      },
+      "zh": {
+        "prompt": "卡查普里与欣卡利",
+        "hint": "船形面包上放芝士和蛋黄的料理闻名。",
+        "fact": "拥有8000年历史、世界上最古老的葡萄酒酿造传统。"
+      },
+      "es": {
+        "prompt": "Khachapuri y khinkali",
+        "hint": "Es famoso por el pan en forma de barca con queso y yema de huevo.",
+        "fact": "Conserva la tradición vinícola más antigua del mundo, con 8 000 años de historia."
+      },
+      "fr": {
+        "prompt": "Khachapuri et khinkali",
+        "hint": "Son plat célèbre est un pain en forme de bateau garni de fromage et d'un jaune d'œuf.",
+        "fact": "Le pays garde la plus ancienne tradition vinicole du monde, vieille de 8 000 ans."
+      }
+    }
+  },
+  {
+    "id": "food_uzb",
+    "category": "foods",
+    "emoji": "🍚",
+    "prompt": "플로프 (Plov) & 삼사",
+    "promptEn": "Plov & Samsa",
+    "countryId": "UZB",
+    "lat": 41.2627,
+    "lng": 65.7191,
+    "continent": "아시아",
+    "hint": "큰 솥에 양고기·당근·향신료를 넣고 볶아 지은 중앙아시아 대표 쌀요리예요.",
+    "fact": "우즈베키스탄의 플로프 문화는 유네스코 무형문화유산에 등재됐습니다.",
+    "imageAsset": "assets/images/foods/food_uzb.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "The signature Central Asian rice dish, fried in a big pot with lamb, carrots, and spices.",
+        "fact": "Uzbekistan's plov culture is listed as a UNESCO Intangible Cultural Heritage."
+      },
+      "ja": {
+        "prompt": "プロフ＆サムサ",
+        "hint": "大きな釜に羊肉・ニンジン・香辛料を入れて炒めて炊く中央アジアを代表する米料理です。",
+        "fact": "ウズベキスタンのプロフ文化はユネスコの無形文化遺産に登録されています。"
+      },
+      "zh": {
+        "prompt": "抓饭与萨姆萨",
+        "hint": "大锅里放入羊肉、胡萝卜、香料炒制而成的中亚代表米饭。",
+        "fact": "乌兹别克斯坦的抓饭文化已列入联合国教科文组织非物质文化遗产。"
+      },
+      "es": {
+        "prompt": "Plov y samsa",
+        "hint": "Es el plato de arroz más representativo de Asia Central, cocinado en una gran olla con cordero, zanahoria y especias.",
+        "fact": "La cultura del plov de Uzbekistán está inscrita en el Patrimonio Cultural Inmaterial de la UNESCO."
+      },
+      "fr": {
+        "prompt": "Plov et samsa",
+        "hint": "Son plat de riz emblématique d'Asie centrale est cuit dans une grande marmite avec de l'agneau, des carottes et des épices.",
+        "fact": "La culture du plov ouzbek est inscrite au patrimoine immatériel de l'UNESCO."
+      }
+    }
+  },
+  {
+    "id": "food_nga",
+    "category": "foods",
+    "emoji": "🍚",
+    "prompt": "졸로프 라이스 (Jollof Rice)",
+    "promptEn": "Jollof Rice",
+    "countryId": "NGA",
+    "lat": 8.6341,
+    "lng": 7.762,
+    "continent": "아프리카",
+    "hint": "토마토·고추·향신료로 붉게 지은 서아프리카 대표 볶음밥이에요.",
+    "fact": "서아프리카 이웃 나라들과 누가 원조인지 유쾌한 '졸로프 전쟁'을 벌입니다.",
+    "imageAsset": "assets/images/foods/food_nga.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A signature West African fried rice cooked red with tomato, pepper, and spices.",
+        "fact": "It playfully competes with neighboring West African countries over who invented it, in the 'Jollof Wars'."
+      },
+      "ja": {
+        "prompt": "ジョロフライス",
+        "hint": "トマト・唐辛子・香辛料で赤く炊く西アフリカを代表する炒めご飯です。",
+        "fact": "西アフリカの隣国同士で、誰が元祖かと楽しい「ジョロフ戦争」を繰り広げています。"
+      },
+      "zh": {
+        "prompt": "乔洛夫饭",
+        "hint": "用番茄、辣椒、香料煮得红亮的西非代表炒饭。",
+        "fact": "与西非邻国为谁是正宗而展开愉快的“乔洛夫之战”。"
+      },
+      "es": {
+        "prompt": "Arroz jollof",
+        "hint": "Es el arroz frito más representativo de África Occidental, rojo por el tomate, el chile y las especias.",
+        "fact": "Con sus países vecinos mantiene una divertida 'guerra del jollof' sobre quién es el creador original."
+      },
+      "fr": {
+        "prompt": "Riz jollof",
+        "hint": "Son riz sauté emblématique d'Afrique de l'Ouest est rouge, à la tomate, au piment et aux épices.",
+        "fact": "Les pays voisins d'Afrique de l'Ouest se disputent joyeusement son origine dans la « guerre du jollof »."
+      }
+    }
+  },
+  {
+    "id": "food_zaf",
+    "category": "foods",
+    "emoji": "🥩",
+    "prompt": "브라이(Braai) & 빌통",
+    "promptEn": "Braai & Biltong",
+    "countryId": "ZAF",
+    "lat": -28.1576,
+    "lng": 24.3143,
+    "continent": "아프리카",
+    "hint": "향신료에 절여 말린 육포 빌통과 야외 숯불 바비큐 문화가 유명해요.",
+    "fact": "매년 9월 24일은 '내셔널 브라이 데이'로 온 국민이 바비큐를 즐깁니다.",
+    "imageAsset": "assets/images/foods/food_zaf.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "Spice-cured dried meat (biltong) and outdoor charcoal barbecue culture are famous here.",
+        "fact": "Every year on September 24, 'National Braai Day', the whole nation enjoys barbecue."
+      },
+      "ja": {
+        "prompt": "ブラーイ＆ビルトン",
+        "hint": "香辛料に漬けて干した干し肉ビルトンと、野外の炭火バーベキュー文化が有名です。",
+        "fact": "毎年9月24日は「ナショナル・ブラーイ・デー」で、国民みんながバーベキューを楽しみます。"
+      },
+      "zh": {
+        "prompt": "南非烧烤与肉干",
+        "hint": "以香料腌制晾干的肉干和户外炭火烧烤文化闻名。",
+        "fact": "每年9月24日是“全国烧烤日”，全国人民都享受烧烤。"
+      },
+      "es": {
+        "prompt": "Braai y biltong",
+        "hint": "Son famosos el biltong, carne curada con especias y secada, y la barbacoa al aire libre sobre carbón.",
+        "fact": "Cada 24 de septiembre, el 'Día Nacional del Braai', todo el país disfruta de la barbacoa."
+      },
+      "fr": {
+        "prompt": "Braai et biltong",
+        "hint": "Il est célèbre pour le biltong, viande séchée marinée aux épices, et la culture du barbecue au charbon de bois en plein air.",
+        "fact": "Chaque année, le 24 septembre, le « National Braai Day » réunit tout le pays autour du barbecue."
+      }
+    }
+  },
+  {
+    "id": "food_col",
+    "category": "foods",
+    "emoji": "🫓",
+    "prompt": "아레파 & 반데하 파이사",
+    "promptEn": "Arepa & Bandeja Paisa",
+    "countryId": "COL",
+    "lat": 3.4756,
+    "lng": -72.6848,
+    "continent": "남아메리카",
+    "hint": "옥수수 반죽을 구워 치즈·고기를 넣는 빵과 세계 최고급 아라비카 커피가 유명해요.",
+    "fact": "안데스 고산 지대의 기후 덕분에 부드러운 커피가 생산됩니다.",
+    "imageAsset": "assets/images/foods/food_col.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A bread of corn dough baked with cheese and meat, plus world-class Arabica coffee.",
+        "fact": "Thanks to the climate of the Andean highlands, smooth coffee is produced here."
+      },
+      "ja": {
+        "prompt": "アレパ＆バンデハ・パイサ",
+        "hint": "トウモロコシの生地を焼いてチーズや肉を入れるパンと、世界最高級のアラビカコーヒーが有名です。",
+        "fact": "アンデスの高地の気候のおかげで、まろやかなコーヒーが生産されます。"
+      },
+      "zh": {
+        "prompt": "阿雷帕玉米饼与大拼盘",
+        "hint": "用玉米面烤制、夹入芝士和肉的面包，以及世界顶级阿拉比卡咖啡闻名。",
+        "fact": "得益于安第斯高山气候，出产口感柔和的咖啡。"
+      },
+      "es": {
+        "prompt": "Arepa y bandeja paisa",
+        "hint": "Es famoso por el pan de masa de maíz con queso y carne y por el café arábica de la mejor calidad.",
+        "fact": "Gracias al clima de las tierras altas andinas se produce un café suave."
+      },
+      "fr": {
+        "prompt": "Arepa et bandeja paisa",
+        "hint": "Il est célèbre pour son pain de pâte de maïs garni de fromage et de viande, et son café arabica de la plus haute qualité.",
+        "fact": "Le climat des hauts plateaux andins y produit un café doux."
+      }
+    }
+  },
+  {
+    "id": "food_cub",
+    "category": "foods",
+    "emoji": "🥪",
+    "prompt": "쿠바노 샌드위치 & 모히토",
+    "promptEn": "Cubano Sandwich & Mojito",
+    "countryId": "CUB",
+    "lat": 21.6171,
+    "lng": -79.2647,
+    "continent": "북아메리카",
+    "hint": "로스트 포크와 치즈를 눌러 구운 샌드위치와 민트 칵테일이 유명해요.",
+    "fact": "작가 헤밍웨이가 아바나에서 즐겨 마시던 칵테일이 모히토입니다.",
+    "imageAsset": "assets/images/foods/food_cub.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A sandwich of roast pork and cheese pressed and grilled, with a mint cocktail.",
+        "fact": "The mojito is the cocktail writer Ernest Hemingway loved to drink in Havana."
+      },
+      "ja": {
+        "prompt": "キューバサンド＆モヒート",
+        "hint": "ローストポークとチーズを挟んで焼いたサンドイッチとミントのカクテルが有名です。",
+        "fact": "作家ヘミングウェイがハバナで好んで飲んだカクテルがモヒートです。"
+      },
+      "zh": {
+        "prompt": "古巴三明治与莫吉托",
+        "hint": "以烤猪肉和芝士压烤的三明治与薄荷鸡尾酒闻名。",
+        "fact": "作家海明威在哈瓦那常喝的鸡尾酒就是莫吉托。"
+      },
+      "es": {
+        "prompt": "Sándwich cubano y mojito",
+        "hint": "Son famosos el sándwich prensado de cerdo asado y queso y el cóctel de menta.",
+        "fact": "El mojito es el cóctel que el escritor Hemingway disfrutaba en La Habana."
+      },
+      "fr": {
+        "prompt": "Sandwich cubain et mojito",
+        "hint": "Il est célèbre pour son sandwich de porc rôti et de fromage grillé, et son cocktail à la menthe.",
+        "fact": "Le mojito est le cocktail que l'écrivain Hemingway aimait boire à La Havane."
+      }
+    }
+  },
+  {
+    "id": "food_jam",
+    "category": "foods",
+    "emoji": "🍗",
+    "prompt": "저크 치킨 (Jerk Chicken)",
+    "promptEn": "Jerk Chicken",
+    "countryId": "JAM",
+    "lat": 18.1158,
+    "lng": -77.2804,
+    "continent": "북아메리카",
+    "hint": "올스파이스와 매운 고추 양념을 발라 훈연해 굽는 카리브해 요리예요.",
+    "fact": "피멘토 나무 장작 위에서 천천히 구워 특유의 스모키한 향을 냅니다.",
+    "imageAsset": "assets/images/foods/food_jam.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A Caribbean dish of meat rubbed with allspice and hot pepper, then smoked and grilled.",
+        "fact": "It is slowly grilled over pimento wood, giving it a distinctive smoky aroma."
+      },
+      "ja": {
+        "prompt": "ジャークチキン",
+        "hint": "オールスパイスと辛い唐辛子の調味料を塗って燻製にして焼くカリブ海の料理です。",
+        "fact": "ピメントの木の薪の上でゆっくり焼くことで、独特のスモーキーな香りが生まれます。"
+      },
+      "zh": {
+        "prompt": "牙买加辣味烤鸡",
+        "hint": "抹上多香果和辣辣椒调料、烟熏烤制的加勒比料理。",
+        "fact": "在多香果木柴上慢慢烤制，带有独特的烟熏香气。"
+      },
+      "es": {
+        "prompt": "Pollo jerk",
+        "hint": "Es una cocina caribeña de carne untada con pimienta de Jamaica y chile picante, ahumada y asada.",
+        "fact": "Se asa lentamente sobre leña de pimentero, lo que le da su característico aroma ahumado."
+      },
+      "fr": {
+        "prompt": "Poulet jerk",
+        "hint": "C'est une cuisine des Caraïbes où la viande est marinée au piment de la Jamaïque et au piment fort, puis fumée lentement.",
+        "fact": "Elle est grillée lentement sur du bois de pimentier, ce qui lui donne son parfum fumé caractéristique."
+      }
+    }
+  },
+  {
+    "id": "food_nor",
+    "category": "foods",
+    "emoji": "🐟",
+    "prompt": "연어 그라브락스 & 브라운 치즈",
+    "promptEn": "Salmon Gravlax & Brunost",
+    "countryId": "NOR",
+    "lat": 65.2495,
+    "lng": 15.107,
+    "continent": "유럽",
+    "hint": "차가운 북해의 신선한 연어와 달콤짭짤한 갈색 카라멜 치즈가 유명해요.",
+    "fact": "세계 연어 양식 수출의 선두 주자인 북유럽 해양 국가입니다.",
+    "imageAsset": "assets/images/foods/food_nor.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "Fresh salmon from the cold North Sea and sweet-salty brown caramel cheese are famous here.",
+        "fact": "It is a leading exporter of farmed salmon and a Northern European maritime nation."
+      },
+      "ja": {
+        "prompt": "サーモンのグラブラックス＆ブラウンチーズ",
+        "hint": "冷たい北海の新鮮なサーモンと、甘じょっぱい茶色のキャラメルチーズが有名です。",
+        "fact": "世界有数のサーモン養殖輸出国である北欧の海洋国家です。"
+      },
+      "zh": {
+        "prompt": "腌三文鱼与棕色奶酪",
+        "hint": "冰冷北海的新鲜三文鱼和香甜咸香的棕色焦糖芝士闻名。",
+        "fact": "是世界三文鱼养殖出口领先的北欧海洋国家。"
+      },
+      "es": {
+        "prompt": "Salmón gravlax y brunost",
+        "hint": "Son famosos el salmón fresco del frío mar del Norte y el queso de caramelo marrón, dulce y salado.",
+        "fact": "Es un país marítimo nórdico líder en la exportación mundial de salmón de piscifactoría."
+      },
+      "fr": {
+        "prompt": "Gravlax de saumon et brunost",
+        "hint": "Il est célèbre pour son saumon frais de la mer du Nord et son fromage caramélisé brun, sucré-salé.",
+        "fact": "C'est un pays maritime nordique, premier exportateur mondial de saumon d'élevage."
+      }
+    }
+  },
+  {
+    "id": "food_dnk",
+    "category": "foods",
+    "emoji": "🥪",
+    "prompt": "스뫼레브뢰 & 데니시 페이스트리",
+    "promptEn": "Smørrebrød & Danish Pastry",
+    "countryId": "DNK",
+    "lat": 56.2012,
+    "lng": 9.4784,
+    "continent": "유럽",
+    "hint": "호밀빵 위에 연어·새우·계란을 푸짐하게 올린 오픈 샌드위치가 유명해요.",
+    "fact": "코펜하겐은 미슐랭 스타 레스토랑이 밀집한 북유럽 미식 도시입니다.",
+    "imageAsset": "assets/images/foods/food_dnk.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "An open sandwich piled with salmon, shrimp, and eggs on rye bread.",
+        "fact": "Copenhagen is a Nordic food city packed with Michelin-starred restaurants."
+      },
+      "ja": {
+        "prompt": "スモーブロー＆デニッシュペストリー",
+        "hint": "ライ麦パンにサーモン・エビ・卵をたっぷりのせたオープンサンドが有名です。",
+        "fact": "コペンハーゲンはミシュランの星付きレストランが密集する北欧の美食都市です。"
+      },
+      "zh": {
+        "prompt": "开放式三明治与丹麦酥皮",
+        "hint": "黑麦面包上丰盛地放上三文鱼、虾、鸡蛋的开放式三明治闻名。",
+        "fact": "哥本哈根是米其林星级餐厅云集的北欧美食城市。"
+      },
+      "es": {
+        "prompt": "Smørrebrød y bollo danés",
+        "hint": "Es famoso por el smørrebrød, pan de centeno con salmón, gambas y huevo.",
+        "fact": "Copenhague es una ciudad gastronómica nórdica con muchos restaurantes con estrellas Michelin."
+      },
+      "fr": {
+        "prompt": "Smørrebrød et pâtisserie danoise",
+        "hint": "Son plat célèbre est le sandwich ouvert, généreusement garni de saumon, de crevettes et d'œufs sur du pain de seigle.",
+        "fact": "Copenhague est une ville gastronomique nordique où se concentrent les restaurants étoilés Michelin."
+      }
+    }
+  },
+  {
+    "id": "food_fin",
+    "category": "foods",
+    "emoji": "🐟",
+    "prompt": "로히케이토 (연어 수프)",
+    "promptEn": "Lohikeitto (Salmon Soup)",
+    "countryId": "FIN",
+    "lat": 64.8286,
+    "lng": 25.3526,
+    "continent": "유럽",
+    "hint": "크림 육수에 연어·감자·딜을 넣어 따뜻하게 끓인 북유럽 수프예요.",
+    "fact": "추운 겨울철 사우나 후에 즐겨 먹는 국민 보양 수프입니다.",
+    "imageAsset": "assets/images/foods/food_fin.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A warming Nordic soup of salmon, potatoes, and dill in a creamy broth.",
+        "fact": "It is the national comfort soup, enjoyed after a sauna on cold winter days."
+      },
+      "ja": {
+        "prompt": "ロヒケイット（サーモンスープ）",
+        "hint": "クリームの出汁にサーモン・ジャガイモ・ディルを入れて温かく煮込む北欧のスープです。",
+        "fact": "寒い冬にサウナの後で楽しむ国民的な滋養スープです。"
+      },
+      "zh": {
+        "prompt": "三文鱼汤",
+        "hint": "用奶油汤底加入三文鱼、土豆、莳萝温热煮制的北欧汤。",
+        "fact": "寒冷冬季桑拿后常喝的国民滋补汤。"
+      },
+      "es": {
+        "prompt": "Lohikeitto (sopa de salmón)",
+        "hint": "Es una sopa nórdica calentita de salmón, patata y eneldo en caldo cremoso.",
+        "fact": "Es la sopa reconfortante que se disfruta después de la sauna en el frío invierno."
+      },
+      "fr": {
+        "prompt": "Lohikeitto (soupe au saumon)",
+        "hint": "C'est une soupe nordique chaude, au bouillon crémeux, avec du saumon, des pommes de terre et de l'aneth.",
+        "fact": "C'est la soupe nationale réconfortante que l'on déguste après le sauna pendant les froids hivers."
+      }
+    }
+  },
+  {
+    "id": "food_isl",
+    "category": "foods",
+    "emoji": "🥛",
+    "prompt": "스키르 (Skyr) & 양고기 수프",
+    "promptEn": "Skyr & Lamb Soup",
+    "countryId": "ISL",
+    "lat": 65.3204,
+    "lng": -19.874,
+    "continent": "유럽",
+    "hint": "바이킹 시대부터 내려온 꾸덕한 고단백 유제품이 유명해요.",
+    "fact": "스키르는 요거트처럼 먹지만 실제로는 부드러운 치즈에 가깝습니다.",
+    "imageAsset": "assets/images/foods/food_isl.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A thick, high-protein dairy product handed down since Viking times.",
+        "fact": "Skyr is eaten like yogurt, but it is actually closer to a soft cheese."
+      },
+      "ja": {
+        "prompt": "スキール＆ラムスープ",
+        "hint": "バイキング時代から伝わる、濃厚で高たんぱくの乳製品が有名です。",
+        "fact": "スキールはヨーグルトのように食べますが、実際は柔らかいチーズに近いです。"
+      },
+      "zh": {
+        "prompt": "斯基尔酸奶与羊肉汤",
+        "hint": "自维京时代流传下来的浓稠高蛋白乳制品闻名。",
+        "fact": "斯基尔吃起来像酸奶，实际上更接近柔软的芝士。"
+      },
+      "es": {
+        "prompt": "Skyr y sopa de cordero",
+        "hint": "Es famoso por el lácteo espeso y rico en proteínas que viene de la época vikinga.",
+        "fact": "El skyr se come como un yogur, pero en realidad es más parecido a un queso blando."
+      },
+      "fr": {
+        "prompt": "Skyr et soupe à l'agneau",
+        "hint": "Il est célèbre pour son produit laitier épais et riche en protéines, hérité de l'époque viking.",
+        "fact": "Le skyr se mange comme un yaourt, mais c'est en fait un fromage frais."
+      }
+    }
+  },
+  {
+    "id": "food_cze",
+    "category": "foods",
+    "emoji": "🍖",
+    "prompt": "꼴레뇨 & 뜨르들로 (굴뚝빵)",
+    "promptEn": "Koleno & Trdelník",
+    "countryId": "CZE",
+    "lat": 49.8761,
+    "lng": 15.4362,
+    "continent": "유럽",
+    "hint": "바삭하게 구운 돼지 무릎 요리와 시나몬 설탕을 묻힌 굴뚝빵이 유명해요.",
+    "fact": "체코는 1인당 맥주 소비량 세계 1위 국가로도 잘 알려져 있습니다.",
+    "imageAsset": "assets/images/foods/food_cze.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "Crispy roast pork knuckle and chimney cake coated in cinnamon sugar.",
+        "fact": "The Czech Republic is also well known as the world's number one country for beer consumption per capita."
+      },
+      "ja": {
+        "prompt": "コリェノ＆トルデルニーク",
+        "hint": "カリカリに焼いた豚のすね肉料理と、シナモンシュガーをまぶした煙突パンが有名です。",
+        "fact": "チェコは1人当たりのビール消費量が世界1位の国としても知られています。"
+      },
+      "zh": {
+        "prompt": "烤猪膝与烟囱卷",
+        "hint": "酥脆烤制的猪膝料理和裹着肉桂糖的烟囱卷闻名。",
+        "fact": "捷克也是人均啤酒消费量世界第一的国家。"
+      },
+      "es": {
+        "prompt": "Koleno y trdelník",
+        "hint": "Son famosas la rodilla de cerdo asada y crujiente y el pan de chimenea con azúcar y canela.",
+        "fact": "Chequia también es conocida por ser el país con mayor consumo de cerveza por persona del mundo."
+      },
+      "fr": {
+        "prompt": "Koleno et trdelník",
+        "hint": "Il est célèbre pour son jarret de porc rôti croustillant et son pain en forme de cheminée saupoudré de sucre à la cannelle.",
+        "fact": "La Tchéquie est aussi connue comme le premier pays au monde pour la consommation de bière par habitant."
+      }
+    }
+  },
+  {
+    "id": "food_hrv",
+    "category": "foods",
+    "emoji": "🦑",
+    "prompt": "검은 리조또 & 체바피",
+    "promptEn": "Black Risotto & Ćevapi",
+    "countryId": "HRV",
+    "lat": 45.1198,
+    "lng": 16.5781,
+    "continent": "유럽",
+    "hint": "아드리아해 갑오징어 먹물로 지은 진한 해산물 리조또가 별미예요.",
+    "fact": "달마티아 해안 도시 어디서나 신선한 해산물 요리를 만날 수 있습니다.",
+    "imageAsset": "assets/images/foods/food_hrv.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A rich seafood risotto cooked with Adriatic cuttlefish ink is a specialty.",
+        "fact": "Fresh seafood dishes can be found in every coastal city along the Dalmatian coast."
+      },
+      "ja": {
+        "prompt": "黒いリゾット＆チェヴァピ",
+        "hint": "アドリア海のコウイカの墨で炊いた濃厚なシーフードリゾットが絶品です。",
+        "fact": "ダルマチア沿岸の街のどこでも新鮮なシーフード料理に出会えます。"
+      },
+      "zh": {
+        "prompt": "墨鱼汁烩饭与切瓦皮",
+        "hint": "用亚得里亚海乌贼墨汁煮制的浓郁海鲜烩饭是美味。",
+        "fact": "在达尔马提亚海岸城市随处可见新鲜海鲜料理。"
+      },
+      "es": {
+        "prompt": "Risotto negro y ćevapi",
+        "hint": "Es una delicia el risotto de marisco con tinta de sepia del Adriático.",
+        "fact": "En cualquier ciudad de la costa dálmata se encuentran platos de marisco fresco."
+      },
+      "fr": {
+        "prompt": "Risotto noir et ćevapi",
+        "hint": "Sa spécialité est un risotto de fruits de mer à l'encre de seiche de l'Adriatique.",
+        "fact": "Partout sur la côte dalmate, on trouve des plats de fruits de mer frais."
+      }
+    }
+  },
+  {
+    "id": "food_rou",
+    "category": "foods",
+    "emoji": "🥬",
+    "prompt": "사르말레 & 미치",
+    "promptEn": "Sarmale & Mici",
+    "countryId": "ROU",
+    "lat": 45.8475,
+    "lng": 24.5412,
+    "continent": "유럽",
+    "hint": "절인 양배추 잎에 다진 고기와 쌀을 말아 푹 끓인 동유럽 전통 요리예요.",
+    "fact": "축제와 명절 식탁에 빠지지 않고 옥수수죽 마말리가와 함께 먹습니다.",
+    "imageAsset": "assets/images/foods/food_rou.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A traditional Eastern European dish of minced meat and rice rolled in pickled cabbage leaves and simmered.",
+        "fact": "It never misses a festival or holiday table, served with mamaliga, a cornmeal porridge."
+      },
+      "ja": {
+        "prompt": "サルマーレ＆ミチ",
+        "hint": "酢漬けのキャベツの葉にひき肉と米を巻いてじっくり煮込む東欧の伝統料理です。",
+        "fact": "祭りや祝日の食卓に欠かせず、トウモロコシのおかゆママリガとともに食べます。"
+      },
+      "zh": {
+        "prompt": "卷心菜卷与烤肉肠",
+        "hint": "用腌卷心菜叶卷入碎肉和米饭慢炖的东欧传统料理。",
+        "fact": "节日餐桌上必不可少，常与玉米粥一起吃。"
+      },
+      "es": {
+        "prompt": "Sarmale y mici",
+        "hint": "Es un plato tradicional de Europa del Este: carne picada y arroz envueltos en hojas de col encurtidas y bien cocidos.",
+        "fact": "No falta en las mesas de fiestas y celebraciones, acompañado de mamaliga, la polenta de maíz."
+      },
+      "fr": {
+        "prompt": "Sarmale et mici",
+        "hint": "C'est un plat traditionnel d'Europe de l'Est : des feuilles de chou mariné farcies de viande hachée et de riz, mijotées longuement.",
+        "fact": "Il est incontournable sur les tables de fête, servi avec la mămăligă, la polenta de maïs."
+      }
+    }
+  },
+  {
+    "id": "food_bgr",
+    "category": "foods",
+    "emoji": "🥛",
+    "prompt": "바니차 & 불가리아 요거트",
+    "promptEn": "Banitsa & Bulgarian Yogurt",
+    "countryId": "BGR",
+    "lat": 42.6142,
+    "lng": 24.9604,
+    "continent": "유럽",
+    "hint": "겹겹이 쌓은 페이스트리에 치즈를 넣어 구운 빵과 유산균 요거트가 유명해요.",
+    "fact": "장수 마을의 비결로 알려진 락토바실러스 불가리쿠스 균이 유명합니다.",
+    "imageAsset": "assets/images/foods/food_bgr.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A baked bread of layered pastry with cheese, and probiotic yogurt, are famous here.",
+        "fact": "The Lactobacillus bulgaricus bacteria, known as the secret of the longevity villages, is famous here."
+      },
+      "ja": {
+        "prompt": "バニツァ＆ブルガリアヨーグルト",
+        "hint": "重ねたパイ生地にチーズを入れて焼いたパンと、乳酸菌ヨーグルトが有名です。",
+        "fact": "長寿の村の秘訣として知られるラクトバチルス・ブルガリクス菌が有名です。"
+      },
+      "zh": {
+        "prompt": "奶酪酥皮卷与保加利亚酸奶",
+        "hint": "层层酥皮夹入芝士烤制的面包和乳酸菌酸奶闻名。",
+        "fact": "以长寿村的秘诀闻名的保加利亚乳杆菌很出名。"
+      },
+      "es": {
+        "prompt": "Banitsa y yogur búlgaro",
+        "hint": "Son famosos el pan de hojaldre en capas con queso y el yogur con bacterias lácticas.",
+        "fact": "Es famoso el Lactobacillus bulgaricus, la bacteria conocida como el secreto de los pueblos longevos."
+      },
+      "fr": {
+        "prompt": "Banitsa et yaourt bulgare",
+        "hint": "Il est célèbre pour son pain feuilleté au fromage et son yaourt aux ferments lactiques.",
+        "fact": "Le lactobacille bulgare, réputé être le secret des villages de centenaires, est célèbre."
+      }
+    }
+  },
+  {
+    "id": "food_irn",
+    "category": "foods",
+    "emoji": "🍢",
+    "prompt": "첼로 케밥 & 페센잔",
+    "promptEn": "Chelow Kabab & Fesenjan",
+    "countryId": "IRN",
+    "lat": 33.5925,
+    "lng": 53.0235,
+    "continent": "아시아",
+    "hint": "사프란을 얹은 바스마티 쌀밥과 숯불 양고기·소고기 꼬치가 대표예요.",
+    "fact": "석류 시럽과 호두로 끓인 스튜 페센잔은 고대 페르시아 궁중 요리입니다.",
+    "imageAsset": "assets/images/foods/food_irn.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "Saffron-topped basmati rice with charcoal-grilled lamb and beef skewers is the signature dish.",
+        "fact": "Fesenjan, a stew simmered with pomegranate syrup and walnuts, is an ancient Persian royal court dish."
+      },
+      "ja": {
+        "prompt": "チェローケバブ＆フェセンジャン",
+        "hint": "サフランをのせたバスマティライスと炭火の羊肉・牛肉の串焼きが代表です。",
+        "fact": "ザクロシロップとクルミで煮込んだシチュー、フェセンジャンは古代ペルシャの宮廷料理です。"
+      },
+      "zh": {
+        "prompt": "波斯烤肉饭与石榴核桃炖肉",
+        "hint": "以撒上藏红花的印度香米饭和炭火羊肉、牛肉串为代表。",
+        "fact": "用石榴糖浆和核桃炖制的费森詹是古波斯宫廷料理。"
+      },
+      "es": {
+        "prompt": "Chelow kabab y fesenjan",
+        "hint": "Sus platos representativos son el arroz basmati con azafrán y las brochetas de cordero y ternera a la brasa.",
+        "fact": "El estofado fesenjan, con jarabe de granada y nueces, es una cocina cortesana del antiguo Imperio persa."
+      },
+      "fr": {
+        "prompt": "Chelow kabab et fesenjan",
+        "hint": "Son plat emblématique est le riz basmati au safran, avec des brochettes d'agneau ou de bœuf au charbon de bois.",
+        "fact": "Le fessenjan, ragoût au sirop de grenade et aux noix, est un plat de l'ancienne cour perse."
+      }
+    }
+  },
+  {
+    "id": "food_sau",
+    "category": "foods",
+    "emoji": "🍛",
+    "prompt": "캅사 (Kabsa)",
+    "promptEn": "Kabsa",
+    "countryId": "SAU",
+    "lat": 23.4299,
+    "lng": 45.529,
+    "continent": "아시아",
+    "hint": "카다멈·정향 등 향신료로 지은 쌀밥 위에 구운 양고기나 닭고기를 올려요.",
+    "fact": "아라비아 반도 전역에서 손님을 대접할 때 큰 쟁반에 담아 함께 먹습니다.",
+    "imageAsset": "assets/images/foods/food_sau.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "Rice cooked with cardamom, cloves, and other spices, topped with roasted lamb or chicken.",
+        "fact": "Across the Arabian Peninsula, it is served on a large tray to share when welcoming guests."
+      },
+      "ja": {
+        "prompt": "カブサ",
+        "hint": "カルダモン・クローブなどの香辛料で炊いたご飯に焼いた羊肉や鶏肉をのせます。",
+        "fact": "アラビア半島全域で、お客様をもてなす際に大きな盆に盛って一緒に食べます。"
+      },
+      "zh": {
+        "prompt": "卡布萨饭",
+        "hint": "用豆蔻、丁香等香料煮饭，上面放烤羊肉或鸡肉。",
+        "fact": "在整个阿拉伯半岛，招待客人时都用大盘盛着一起吃。"
+      },
+      "es": {
+        "prompt": "Kabsa",
+        "hint": "Es arroz cocinado con especias como cardamomo y clavo, coronado con cordero o pollo asado.",
+        "fact": "En toda la península arábiga se sirve en grandes bandejas para agasajar a los invitados."
+      },
+      "fr": {
+        "prompt": "Kabsa",
+        "hint": "On y sert du riz aux épices comme la cardamome et le clou de girofle, surmonté d'agneau ou de poulet rôti.",
+        "fact": "Dans toute la péninsule arabique, on l'apporte sur un grand plateau pour accueillir les invités."
+      }
+    }
+  },
+  {
+    "id": "food_jor",
+    "category": "foods",
+    "emoji": "🍖",
+    "prompt": "만사프 (Mansaf)",
+    "promptEn": "Mansaf",
+    "countryId": "JOR",
+    "lat": 31.3366,
+    "lng": 36.7263,
+    "continent": "아시아",
+    "hint": "발효 건조 요거트(자미드) 소스에 양고기를 끓여 밥 위에 올려 먹는 국민 요리예요.",
+    "fact": "유네스코 인류무형문화유산으로 등재된 환대의 음식입니다.",
+    "imageAsset": "assets/images/foods/food_jor.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A national dish of lamb simmered in a fermented dried yogurt (jameed) sauce and served over rice.",
+        "fact": "It is a food of hospitality, listed as a UNESCO Intangible Cultural Heritage."
+      },
+      "ja": {
+        "prompt": "マンサフ",
+        "hint": "発酵乾燥ヨーグルト（ジャミード）のソースで羊肉を煮込み、ご飯にのせて食べる国民料理です。",
+        "fact": "ユネスコの無形文化遺産に登録された、おもてなしの料理です。"
+      },
+      "zh": {
+        "prompt": "曼萨夫",
+        "hint": "用发酵干酸奶酱煮羊肉、浇在饭上的国民料理。",
+        "fact": "是列入联合国教科文组织人类非物质文化遗产的待客美食。"
+      },
+      "es": {
+        "prompt": "Mansaf",
+        "hint": "Es el plato nacional: cordero cocido en salsa de yogur fermentado y seco (jameed), servido sobre arroz.",
+        "fact": "Es la comida de la hospitalidad, inscrita en el Patrimonio Cultural Inmaterial de la UNESCO."
+      },
+      "fr": {
+        "prompt": "Mansaf",
+        "hint": "Son plat national est l'agneau mijoté dans une sauce au yaourt fermenté séché, le jameed, servi sur du riz.",
+        "fact": "C'est un plat de l'hospitalité, inscrit au patrimoine culturel immatériel de l'UNESCO."
+      }
+    }
+  },
+  {
+    "id": "food_isr",
+    "category": "foods",
+    "emoji": "🍳",
+    "prompt": "샤크슈카 & 샥슈카 피타",
+    "promptEn": "Shakshuka & Pita",
+    "countryId": "ISR",
+    "lat": 31.9002,
+    "lng": 35.2095,
+    "continent": "아시아",
+    "hint": "매콤한 토마토·파프리카 소스에 달걀을 톡 깨 넣어 먹는 아침 요리예요.",
+    "fact": "지중해와 중동 식문화가 어우러져 브런치 메뉴로 전 세계에 퍼졌습니다.",
+    "imageAsset": "assets/images/foods/food_isr.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A breakfast dish of eggs cracked into a spicy tomato and paprika sauce.",
+        "fact": "Mediterranean and Middle Eastern food cultures blend in this dish, which has spread worldwide as a brunch menu item."
+      },
+      "ja": {
+        "prompt": "シャクシュカ＆ピタ",
+        "hint": "辛いトマト・パプリカソースに卵を割り入れて食べる朝の料理です。",
+        "fact": "地中海と中東の食文化が融合し、ブランチメニューとして世界中に広がりました。"
+      },
+      "zh": {
+        "prompt": "番茄鸡蛋与皮塔饼",
+        "hint": "在香辣番茄、甜椒酱里打入鸡蛋的早餐料理。",
+        "fact": "地中海与中东饮食文化交融，如今作为早午餐菜单风靡全球。"
+      },
+      "es": {
+        "prompt": "Shakshuka y pita",
+        "hint": "Es un plato de desayuno con huevos escalfados en una salsa picante de tomate y pimentón.",
+        "fact": "La mezcla de las culturas mediterránea y de Oriente Medio lo ha convertido en un plato de brunch en todo el mundo."
+      },
+      "fr": {
+        "prompt": "Shakshuka et pita",
+        "hint": "C'est un plat du matin : des œufs cassés dans une sauce épicée à la tomate et au paprika.",
+        "fact": "Mêlant les cultures culinaires de la Méditerranée et du Moyen-Orient, elle s'est répandue dans le monde comme plat de brunch."
+      }
+    }
+  },
+  {
+    "id": "food_pak",
+    "category": "foods",
+    "emoji": "🍛",
+    "prompt": "비리야니 & 니하리",
+    "promptEn": "Biryani & Nihari",
+    "countryId": "PAK",
+    "lat": 30.1948,
+    "lng": 69.8436,
+    "continent": "아시아",
+    "hint": "향신료에 재운 고기와 길쭉한 바스마티 쌀을 층층이 쪄낸 향긋한 밥요리예요.",
+    "fact": "라호르와 카라치의 야시장 음식 문화는 남아시아 최고로 꼽힙니다.",
+    "imageAsset": "assets/images/foods/food_pak.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A fragrant rice dish of spiced meat and long-grain basmati rice steamed in layers.",
+        "fact": "The night market food culture of Lahore and Karachi is counted among the best in South Asia."
+      },
+      "ja": {
+        "prompt": "ビリヤニ＆ニハリ",
+        "hint": "香辛料に漬けた肉と細長いバスマティライスを層にして蒸した香り高いご飯料理です。",
+        "fact": "ラホールとカラチの夜市の食文化は南アジア最高とされています。"
+      },
+      "zh": {
+        "prompt": "印度香饭与尼哈里炖肉",
+        "hint": "把香料腌制的肉和细长印度香米层层蒸制的香饭。",
+        "fact": "拉合尔和卡拉奇的夜市美食文化被誉为南亚之最。"
+      },
+      "es": {
+        "prompt": "Biryani y nihari",
+        "hint": "Es un aromático plato de arroz con carne marinada en especias y arroz basmati largo, cocido en capas al vapor.",
+        "fact": "La cultura de la comida callejera nocturna de Lahore y Karachi es de las mejores del sur de Asia."
+      },
+      "fr": {
+        "prompt": "Biryani et nihari",
+        "hint": "C'est un plat de riz parfumé, cuit en couches avec de la viande marinée aux épices et du riz basmati long.",
+        "fact": "La cuisine de rue des marchés de nuit de Lahore et de Karachi est considérée comme la meilleure d'Asie du Sud."
+      }
+    }
+  },
+  {
+    "id": "food_bgd",
+    "category": "foods",
+    "emoji": "🐟",
+    "prompt": "일리스 카레 & 비리야니",
+    "promptEn": "Hilsa Fish Curry",
+    "countryId": "BGD",
+    "lat": 23.7388,
+    "lng": 90.3693,
+    "continent": "아시아",
+    "hint": "국어(國魚)인 일리스 생선을 겨자 소스에 끓여 먹는 벵골식 요리예요.",
+    "fact": "강이 많은 지형 덕분에 담수어와 쌀을 활용한 요리가 매우 발달했습니다.",
+    "imageAsset": "assets/images/foods/food_bgd.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A Bengali dish of the national fish (hilsa) simmered in a mustard sauce.",
+        "fact": "Thanks to its many rivers, dishes using freshwater fish and rice are highly developed here."
+      },
+      "ja": {
+        "prompt": "イリッシュカレー＆ビリヤニ",
+        "hint": "国魚であるイリッシュ（ヒルサ）をマスタードソースで煮込むベンガル式の料理です。",
+        "fact": "川が多い地形のおかげで、淡水魚と米を使った料理が非常に発達しています。"
+      },
+      "zh": {
+        "prompt": "希尔萨鱼咖喱与印度香饭",
+        "hint": "用芥末酱炖煮国鱼希尔萨鱼的孟加拉式料理。",
+        "fact": "得益于河流众多的地形，善用淡水鱼和大米的料理非常发达。"
+      },
+      "es": {
+        "prompt": "Curry de hilsa",
+        "hint": "Es una cocina bengalí de pescado ilish, el pez nacional, cocido en salsa de mostaza.",
+        "fact": "Gracias a su territorio lleno de ríos, su cocina de pescado de agua dulce y arroz está muy desarrollada."
+      },
+      "fr": {
+        "prompt": "Curry d'hilsa et biryani",
+        "hint": "C'est une cuisine bengalie : le poisson national, l'ilish, mijoté dans une sauce à la moutarde.",
+        "fact": "Grâce à son relief riche en rivières, sa cuisine de poissons d'eau douce et de riz est très développée."
+      }
+    }
+  },
+  {
+    "id": "food_lka",
+    "category": "foods",
+    "emoji": "🍛",
+    "prompt": "코투 로티 & 실론 티",
+    "promptEn": "Kottu Roti & Ceylon Tea",
+    "countryId": "LKA",
+    "lat": 8.2711,
+    "lng": 80.6476,
+    "continent": "아시아",
+    "hint": "철판 위에서 얇은 빵과 채소·카레를 칼로 잘게 두드려 볶는 길거리 요리예요.",
+    "fact": "세계 최고급 홍차인 실론 티의 본고장이기도 합니다.",
+    "imageAsset": "assets/images/foods/food_lka.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A street dish of thin bread and vegetables with curry, chopped finely with a knife on a hot griddle.",
+        "fact": "It is also the home of Ceylon tea, the world's finest black tea."
+      },
+      "ja": {
+        "prompt": "コットゥ・ロティ＆セイロンティー",
+        "hint": "鉄板の上で薄いパンと野菜・カレーをナイフで細かく刻みながら炒める屋台料理です。",
+        "fact": "世界最高級の紅茶、セイロンティーの本場でもあります。"
+      },
+      "zh": {
+        "prompt": "科图罗蒂与锡兰茶",
+        "hint": "在铁板上用刀把薄饼、蔬菜、咖喱切碎翻炒的街头料理。",
+        "fact": "也是世界顶级红茶锡兰茶的故乡。"
+      },
+      "es": {
+        "prompt": "Kottu roti y té de Ceilán",
+        "hint": "Es una comida callejera que se pica con cuchillos sobre una plancha: pan fino, verduras y curry salteados.",
+        "fact": "También es la cuna del té de Ceilán, uno de los mejores tés negros del mundo."
+      },
+      "fr": {
+        "prompt": "Kottu roti et thé de Ceylan",
+        "hint": "C'est un plat de rue où une fine crêpe, des légumes et du curry sont hachés au couteau sur une plaque chauffante.",
+        "fact": "C'est aussi le berceau du thé de Ceylan, le plus prestigieux des thés noirs."
+      }
+    }
+  },
+  {
+    "id": "food_npl",
+    "category": "foods",
+    "emoji": "🥟",
+    "prompt": "달밧 & 모모 만두",
+    "promptEn": "Dal Bhat & Momo",
+    "countryId": "NPL",
+    "lat": 28.0971,
+    "lng": 84.3227,
+    "continent": "아시아",
+    "hint": "렌틸콩 수프(달)와 밥(밧), 히말라야식 찐만두 모모가 국민 식사예요.",
+    "fact": "히말라야 트레커들 사이에서 '달밧 파워 24시간'이라는 별명이 있습니다.",
+    "imageAsset": "assets/images/foods/food_npl.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A national meal of lentil soup (dal) with rice (bhat) and Himalayan steamed dumplings (momo).",
+        "fact": "Among Himalayan trekkers, it has the nickname 'Dal Bhat Power 24 Hours'."
+      },
+      "ja": {
+        "prompt": "ダルバート＆モモ",
+        "hint": "レンズ豆のスープ（ダル）とご飯（バート）、ヒマラヤ式の蒸し餃子モモが国民食です。",
+        "fact": "ヒマラヤのトレッカーたちの間で「ダルバート・パワー24時間」という愛称があります。"
+      },
+      "zh": {
+        "prompt": "豆汤饭与莫莫饺子",
+        "hint": "扁豆汤、米饭和喜马拉雅式蒸饺莫莫是国民餐食。",
+        "fact": "在喜马拉雅徒步者之间有“豆汤饭能量24小时”的别名。"
+      },
+      "es": {
+        "prompt": "Dal bhat y momo",
+        "hint": "Su comida nacional es el dal bhat: sopa de lentejas (dal) con arroz (bhat) y los momos, empanadillas himalayas al vapor.",
+        "fact": "Entre los senderistas del Himalaya tiene el apodo de 'el poder del dal bhat, 24 horas'."
+      },
+      "fr": {
+        "prompt": "Dal bhat et momo",
+        "hint": "La soupe de lentilles, le dal, le riz, le bhat, et le momo, ravioli himalayen, sont le repas national.",
+        "fact": "Chez les randonneurs de l'Himalaya, on le surnomme « dal bhat power 24 heures »."
+      }
+    }
+  },
+  {
+    "id": "food_khm",
+    "category": "foods",
+    "emoji": "🍛",
+    "prompt": "아목 트레이 (Amok Trey)",
+    "promptEn": "Fish Amok",
+    "countryId": "KHM",
+    "lat": 12.7114,
+    "lng": 105.2582,
+    "continent": "아시아",
+    "hint": "바나나 잎 그릇에 생선과 코코넛 커리 무스를 담아 쪄낸 궁중 요리예요.",
+    "fact": "크메르 제국 시대부터 이어져 온 부드럽고 향긋한 대표 음식입니다.",
+    "imageAsset": "assets/images/foods/food_khm.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A royal dish of fish and coconut curry mousse steamed in a banana leaf bowl.",
+        "fact": "A soft, fragrant signature dish handed down since the Khmer Empire era."
+      },
+      "ja": {
+        "prompt": "アモック・トレイ",
+        "hint": "バナナの葉の器に魚とココナッツカレーのムースを入れて蒸した宮廷料理です。",
+        "fact": "クメール帝国時代から続く、まろやかで香り高い代表料理です。"
+      },
+      "zh": {
+        "prompt": "阿莫克鱼",
+        "hint": "把鱼和椰子咖喱慕斯放在香蕉叶碗里蒸制的宫廷料理。",
+        "fact": "自高棉帝国时代流传至今的柔和香浓代表美食。"
+      },
+      "es": {
+        "prompt": "Amok de pescado",
+        "hint": "Es una cocina cortesana de pescado y mousse de curry de coco al vapor, servida en un cuenco de hoja de plátano.",
+        "fact": "Es un plato representativo, suave y aromático, que viene de la época del Imperio jemer."
+      },
+      "fr": {
+        "prompt": "Amok de poisson",
+        "hint": "C'est un plat de cour : du poisson et une mousse de curry à la noix de coco, cuits à la vapeur dans une feuille de bananier.",
+        "fact": "C'est le plat emblématique, doux et parfumé, hérité de l'époque de l'empire khmer."
+      }
+    }
+  },
+  {
+    "id": "food_lao",
+    "category": "foods",
+    "emoji": "🥗",
+    "prompt": "랍 (Larb) & 찹쌀밥",
+    "promptEn": "Larb & Sticky Rice",
+    "countryId": "LAO",
+    "lat": 18.4381,
+    "lng": 103.8014,
+    "continent": "아시아",
+    "hint": "다진 고기에 라임·허브·볶은 쌀가루를 버무려 대나무 통 찹쌀밥과 먹어요.",
+    "fact": "라오스는 세계에서 1인당 찹쌀 소비량이 가장 높은 나라입니다.",
+    "imageAsset": "assets/images/foods/food_lao.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "Minced meat tossed with lime, herbs, and roasted rice powder, eaten with sticky rice in a bamboo tube.",
+        "fact": "Laos has the highest per capita sticky rice consumption in the world."
+      },
+      "ja": {
+        "prompt": "ラープ＆もち米",
+        "hint": "ひき肉にライム・ハーブ・炒った米粉を和え、竹筒の餅米とともに食べます。",
+        "fact": "ラオスは世界で1人当たりの餅米の消費量が最も多い国です。"
+      },
+      "zh": {
+        "prompt": "肉末沙拉与糯米饭",
+        "hint": "把碎肉拌入青柠、香草、炒米粉，配竹筒糯米饭吃。",
+        "fact": "老挝是世界上人均糯米消费量最高的国家。"
+      },
+      "es": {
+        "prompt": "Larb y arroz glutinoso",
+        "hint": "Es carne picada con lima, hierbas y arroz tostado molido, acompañada de arroz glutinoso en un cestillo de bambú.",
+        "fact": "Laos es el país con mayor consumo de arroz glutinoso por persona del mundo."
+      },
+      "fr": {
+        "prompt": "Larb et riz gluant",
+        "hint": "On mélange de la viande hachée avec du citron vert, des herbes et de la poudre de riz grillé, servi avec du riz gluant en tube de bambou.",
+        "fact": "Le Laos est le pays où l'on consomme le plus de riz gluant par habitant au monde."
+      }
+    }
+  },
+  {
+    "id": "food_mmr",
+    "category": "foods",
+    "emoji": "🍜",
+    "prompt": "모힝가 (Mohinga)",
+    "promptEn": "Mohinga",
+    "countryId": "MMR",
+    "lat": 19.9726,
+    "lng": 96.9377,
+    "continent": "아시아",
+    "hint": "생선 육수와 레몬그라스 향이 어우러진 국민 아침 쌀국수예요.",
+    "fact": "바삭한 콩 튀김과 삶은 달걀을 올려 아침마다 즐겨 먹습니다.",
+    "imageAsset": "assets/images/foods/food_mmr.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A national breakfast rice noodle soup with fish broth and lemongrass aroma.",
+        "fact": "It is enjoyed every morning, topped with crispy bean fritters and a boiled egg."
+      },
+      "ja": {
+        "prompt": "モヒンガ",
+        "hint": "魚の出汁とレモングラスの香りが調和した国民的な朝の米麺です。",
+        "fact": "サクサクの豆の揚げ物とゆで卵をのせて、毎朝楽しみます。"
+      },
+      "zh": {
+        "prompt": "莫亨加鱼汤面",
+        "hint": "鱼汤与柠檬草香味交融的国民早餐米粉。",
+        "fact": "放上酥脆的炸豆饼和煮鸡蛋，每天早上享用。"
+      },
+      "es": {
+        "prompt": "Mohinga",
+        "hint": "Es la sopa nacional de fideos de arroz para el desayuno, con caldo de pescado y aroma de hierba limón.",
+        "fact": "Se disfruta cada mañana con crujientes buñuelos de garbanzo y huevo cocido."
+      },
+      "fr": {
+        "prompt": "Mohinga",
+        "hint": "C'est la soupe de nouilles nationale du matin, au bouillon de poisson et à la citronnelle.",
+        "fact": "On la déguste chaque matin avec des beignets de pois chiches croustillants et un œuf dur."
+      }
+    }
+  },
+  {
+    "id": "food_mng",
+    "category": "foods",
+    "emoji": "🥟",
+    "prompt": "호쇼르 & 허르헉",
+    "promptEn": "Khuushuur & Khorkhog",
+    "countryId": "MNG",
+    "lat": 47.7754,
+    "lng": 102.8995,
+    "continent": "아시아",
+    "hint": "뜨겁게 달군 돌과 양고기를 솥에 함께 넣어 찌는 유목민 전통 바비큐예요.",
+    "fact": "나담 축제 기간에는 양고기 튀김만두 호쇼르를 꼭 먹습니다.",
+    "imageAsset": "assets/images/foods/food_mng.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A traditional nomadic barbecue of mutton steamed in a pot with hot stones.",
+        "fact": "During the Naadam festival, fried lamb dumplings (khuushuur) are a must-eat."
+      },
+      "ja": {
+        "prompt": "ホーショール＆ホルホグ",
+        "hint": "熱くした石と羊肉を釜に一緒に入れて蒸す遊牧民の伝統バーベキューです。",
+        "fact": "ナーダム祭りの期間には、羊肉の揚げ餃子ホーショールを必ず食べます。"
+      },
+      "zh": {
+        "prompt": "炸肉饼与石头烤肉",
+        "hint": "把烧热的石头和羊肉一起放入锅中蒸烤的游牧民传统烧烤。",
+        "fact": "那达慕节期间必吃羊肉炸饺。"
+      },
+      "es": {
+        "prompt": "Khuushuur y khorkhog",
+        "hint": "Es la barbacoa tradicional de los nómadas: cordero cocido en una olla con piedras muy calientes.",
+        "fact": "Durante el festival Naadam no puede faltar el khuushuur, empanadilla frita de cordero."
+      },
+      "fr": {
+        "prompt": "Khuushuur et khorkhog",
+        "hint": "C'est un barbecue traditionnel des nomades : des pierres chauffées et de l'agneau cuits ensemble dans une marmite.",
+        "fact": "Pendant le festival Naadam, on mange toujours le khushuur, beignet à l'agneau."
+      }
+    }
+  },
+  {
+    "id": "food_kaz",
+    "category": "foods",
+    "emoji": "🍖",
+    "prompt": "베슈바르마크 (Beshbarmak)",
+    "promptEn": "Beshbarmak",
+    "countryId": "KAZ",
+    "lat": 47.9608,
+    "lng": 66.1849,
+    "continent": "아시아",
+    "hint": "넓적한 면 위에 삶은 말고기나 양고기를 듬뿍 올려 먹는 유목민 요리예요.",
+    "fact": "이름은 '다섯 손가락'이라는 뜻으로 전통적으로 손으로 먹던 데서 유래했습니다.",
+    "imageAsset": "assets/images/foods/food_kaz.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A nomadic dish of boiled horse or lamb meat piled generously over wide noodles.",
+        "fact": "The name means 'five fingers', from the tradition of eating it by hand."
+      },
+      "ja": {
+        "prompt": "ベシュバルマク",
+        "hint": "幅広の麺の上に茹でた馬肉や羊肉をたっぷりのせて食べる遊牧民の料理です。",
+        "fact": "名前は「5本の指」という意味で、伝統的に手で食べたことに由来します。"
+      },
+      "zh": {
+        "prompt": "别什巴尔马克",
+        "hint": "宽面上放满煮熟的马肉或羊肉的游牧民料理。",
+        "fact": "名字意为“五个手指”，源于传统上用手吃的习惯。"
+      },
+      "es": {
+        "prompt": "Beshbarmak",
+        "hint": "Es una cocina nómada de pasta ancha con abundante carne de caballo o cordero hervida.",
+        "fact": "Su nombre significa 'cinco dedos', porque tradicionalmente se comía con la mano."
+      },
+      "fr": {
+        "prompt": "Beshbarmak",
+        "hint": "C'est un plat nomade : beaucoup de viande de cheval ou d'agneau bouillie sur de larges nouilles.",
+        "fact": "Son nom signifie « cinq doigts », car on le mangeait traditionnellement avec les mains."
+      }
+    }
+  },
+  {
+    "id": "food_arm",
+    "category": "foods",
+    "emoji": "🫓",
+    "prompt": "라바시 & 코로바츠",
+    "promptEn": "Lavash & Khorovats",
+    "countryId": "ARM",
+    "lat": 40.1244,
+    "lng": 45.2186,
+    "continent": "아시아/유럽",
+    "hint": "화덕 벽에 붙여 얇게 구워내는 전통 납작빵이 유네스코 유산이에요.",
+    "fact": "라바시는 말려두었다가 물을 살짝 뿌리면 다시 부드러워집니다.",
+    "imageAsset": "assets/images/foods/food_arm.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A traditional flatbread baked stuck to the wall of a clay oven, and a UNESCO heritage.",
+        "fact": "Lavash can be dried and stored, then softened again with a light sprinkle of water."
+      },
+      "ja": {
+        "prompt": "ラバシュ＆ホロヴァツ",
+        "hint": "かまどの壁に貼り付けて薄く焼く伝統の平たいパンがユネスコ遺産です。",
+        "fact": "ラバシュは乾燥させて保存し、水を軽くふりかけると再び柔らかくなります。"
+      },
+      "zh": {
+        "prompt": "拉瓦什薄饼与烤肉串",
+        "hint": "贴在烤炉壁上薄薄烤制的传统扁面包是联合国教科文组织遗产。",
+        "fact": "拉瓦什晾干后，稍微洒点水就会重新变软。"
+      },
+      "es": {
+        "prompt": "Lavash y khorovats",
+        "hint": "Es un pan plano tradicional cocido pegado a la pared del horno, Patrimonio de la UNESCO.",
+        "fact": "El lavash se puede secar y guardar, y vuelve a ablandarse con un poco de agua."
+      },
+      "fr": {
+        "prompt": "Lavash et khorovats",
+        "hint": "C'est un pain plat traditionnel, cuit contre la paroi du four, inscrit au patrimoine de l'UNESCO.",
+        "fact": "Le lavash, séché, redevient moelleux avec un peu d'eau."
+      }
+    }
+  },
+  {
+    "id": "food_aze",
+    "category": "foods",
+    "emoji": "🍲",
+    "prompt": "피티 & 사흐 플로프",
+    "promptEn": "Piti & Shah Plov",
+    "countryId": "AZE",
+    "lat": 40.2825,
+    "lng": 47.2851,
+    "continent": "아시아/유럽",
+    "hint": "바삭한 빵 껍질 속에 사프란 쌀밥과 양고기·건과일을 감싸 구운 왕관 필라프예요.",
+    "fact": "카스피해 연안의 풍부한 허브와 석류 소스가 요리마다 어우러집니다.",
+    "imageAsset": "assets/images/foods/food_aze.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A crown pilaf of saffron rice with lamb and dried fruit wrapped in a crispy bread crust.",
+        "fact": "The Caspian coast's rich herbs and pomegranate sauces blend into every dish."
+      },
+      "ja": {
+        "prompt": "ピティ＆シャー・プロフ",
+        "hint": "サクサクのパンの皮の中にサフランライスと羊肉・ドライフルーツを包んで焼いた王冠ピラフです。",
+        "fact": "カスピ海沿岸の豊かなハーブとザクロソースが料理ごとに調和します。"
+      },
+      "zh": {
+        "prompt": "皮蒂炖肉与皇冠抓饭",
+        "hint": "在酥脆面包皮里包入藏红花米饭、羊肉和干果烤制的皇冠抓饭。",
+        "fact": "里海沿岸丰富的香草和石榴酱融入每道料理。"
+      },
+      "es": {
+        "prompt": "Piti y shah plov",
+        "hint": "Es un pilaf real de arroz con azafrán, cordero y frutos secos, envuelto en una costra de pan crujiente.",
+        "fact": "Las abundantes hierbas y la salsa de granada de la costa del Caspio acompañan cada plato."
+      },
+      "fr": {
+        "prompt": "Piti et shah plov",
+        "hint": "C'est un pilaf royal : du riz au safran, de l'agneau et des fruits secs, enveloppés dans une croûte de pain croustillante.",
+        "fact": "Les herbes abondantes de la côte caspienne et la sauce à la grenade accompagnent chaque plat."
+      }
+    }
+  },
+  {
+    "id": "food_ken",
+    "category": "foods",
+    "emoji": "🍖",
+    "prompt": "냐마 초마 & 우갈리",
+    "promptEn": "Nyama Choma & Ugali",
+    "countryId": "KEN",
+    "lat": 0.6669,
+    "lng": 37.5323,
+    "continent": "아프리카",
+    "hint": "숯불에 천천히 구운 염소·소고기 바비큐와 옥수수가루 주식을 함께 먹어요.",
+    "fact": "냐마 초마는 스와힐리어로 '구운 고기'라는 뜻입니다.",
+    "imageAsset": "assets/images/foods/food_ken.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "Slow-grilled goat and beef barbecue eaten with a cornmeal staple.",
+        "fact": "Nyama choma means 'roasted meat' in Swahili."
+      },
+      "ja": {
+        "prompt": "ニャマ・チョマ＆ウガリ",
+        "hint": "炭火でゆっくり焼いたヤギ肉・牛肉のバーベキューと、トウモロコシ粉の主食を一緒に食べます。",
+        "fact": "ニャマ・チョマはスワヒリ語で「焼いた肉」という意味です。"
+      },
+      "zh": {
+        "prompt": "烤肉与乌加利",
+        "hint": "把炭火慢烤的山羊肉、牛肉烧烤与玉米粉主食一起吃。",
+        "fact": "尼亚玛乔马在斯瓦希里语中意为“烤肉”。"
+      },
+      "es": {
+        "prompt": "Nyama choma y ugali",
+        "hint": "Se come barbacoa de cabra y ternera asada lentamente al carbón con el alimento básico de harina de maíz.",
+        "fact": "Nyama choma significa 'carne asada' en suajili."
+      },
+      "fr": {
+        "prompt": "Nyama choma et ugali",
+        "hint": "On y mange un barbecue d'agneau ou de bœuf grillé lentement au charbon de bois, avec un plat à base de farine de maïs.",
+        "fact": "Le nyama choma signifie « viande grillée » en swahili."
+      }
+    }
+  },
+  {
+    "id": "food_tza",
+    "category": "foods",
+    "emoji": "🍛",
+    "prompt": "잔지바르 필라우 & 미시카키",
+    "promptEn": "Zanzibar Pilau",
+    "countryId": "TZA",
+    "lat": -6.6061,
+    "lng": 34.4066,
+    "continent": "아프리카",
+    "hint": "향신료 섬 잔지바르의 정향·계피·카다멈이 듬뿍 들어간 향긋한 밥요리예요.",
+    "fact": "인도양 해상 무역의 영향으로 아랍·인도·아프리카 맛이 조화를 이룹니다.",
+    "imageAsset": "assets/images/foods/food_tza.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A fragrant rice dish full of cloves, cinnamon, and cardamom from the Spice Island of Zanzibar.",
+        "fact": "Under the influence of Indian Ocean sea trade, Arab, Indian, and African flavors harmonize."
+      },
+      "ja": {
+        "prompt": "ザンジバル・ピラウ",
+        "hint": "香辛料の島ザンジバルのクローブ・シナモン・カルダモンがたっぷり入った香り高いご飯料理です。",
+        "fact": "インド洋の海上貿易の影響で、アラブ・インド・アフリカの味が調和しています。"
+      },
+      "zh": {
+        "prompt": "桑给巴尔香料饭与烤肉串",
+        "hint": "加入大量香料岛桑给巴尔的丁香、肉桂、豆蔻的香饭。",
+        "fact": "受印度洋海上贸易影响，阿拉伯、印度、非洲风味和谐交融。"
+      },
+      "es": {
+        "prompt": "Pilau de Zanzíbar",
+        "hint": "Es un aromático plato de arroz con abundante clavo, canela y cardamomo de Zanzíbar, la isla de las especias.",
+        "fact": "Por la influencia del comercio marítimo del Índico, combina los sabores árabe, indio y africano."
+      },
+      "fr": {
+        "prompt": "Pilau de Zanzibar",
+        "hint": "C'est un plat de riz parfumé, riche en clous de girofle, cannelle et cardamome de Zanzibar, l'île aux épices.",
+        "fact": "Sous l'influence du commerce maritime de l'océan Indien, les saveurs arabes, indiennes et africaines s'y harmonisent."
+      }
+    }
+  },
+  {
+    "id": "food_sen",
+    "category": "foods",
+    "emoji": "🍚",
+    "prompt": "티에부디엔 (Thieboudienne)",
+    "promptEn": "Thieboudienne",
+    "countryId": "SEN",
+    "lat": 14.0334,
+    "lng": -14.3803,
+    "continent": "아프리카",
+    "hint": "토마토 육수에 생선과 채소, 쌀을 함께 지어내는 서아프리카 국민 요리예요.",
+    "fact": "유네스코 인류무형문화유산에 등재되었으며 졸로프 라이스의 기원으로 꼽힙니다.",
+    "imageAsset": "assets/images/foods/food_sen.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A national West African dish of fish, vegetables, and rice cooked together in a tomato broth.",
+        "fact": "It is listed as a UNESCO Intangible Cultural Heritage and is considered the origin of jollof rice."
+      },
+      "ja": {
+        "prompt": "チェブジェン",
+        "hint": "トマトの出汁に魚と野菜、米を一緒に炊く西アフリカの国民料理です。",
+        "fact": "ユネスコの無形文化遺産に登録され、ジョロフ・ライスの起源とされています。"
+      },
+      "zh": {
+        "prompt": "鱼饭",
+        "hint": "用番茄汤底把鱼、蔬菜和米饭一起煮制的西非国民料理。",
+        "fact": "已列入联合国教科文组织人类非物质文化遗产，被视为乔洛夫饭的起源。"
+      },
+      "es": {
+        "prompt": "Thieboudienne",
+        "hint": "Es el plato nacional de África Occidental: pescado, verduras y arroz cocidos juntos en caldo de tomate.",
+        "fact": "Está inscrito en el Patrimonio Cultural Inmaterial de la UNESCO y se lo considera el origen del arroz jollof."
+      },
+      "fr": {
+        "prompt": "Thieboudienne",
+        "hint": "C'est un plat national d'Afrique de l'Ouest : du poisson, des légumes et du riz cuits ensemble dans un bouillon de tomate.",
+        "fact": "Inscrit au patrimoine culturel immatériel de l'UNESCO, il est considéré comme l'origine du riz jollof."
+      }
+    }
+  },
+  {
+    "id": "food_gha",
+    "category": "foods",
+    "emoji": "🍲",
+    "prompt": "푸푸 & 뱅크",
+    "promptEn": "Fufu & Banku",
+    "countryId": "GHA",
+    "lat": 8.2913,
+    "lng": -1.0853,
+    "continent": "아프리카",
+    "hint": "카사바와 플랜틴을 쫀득하게 찧어 매콤한 땅콩 수프에 찍어 먹어요.",
+    "fact": "서아프리카 가정식과 축제의 중심이 되는 든든한 전통 식사입니다.",
+    "imageAsset": "assets/images/foods/food_gha.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "Cassava and plantain pounded until chewy, dipped in a spicy peanut soup.",
+        "fact": "It is a hearty traditional meal at the center of West African home cooking and festivals."
+      },
+      "ja": {
+        "prompt": "フフ＆バンク",
+        "hint": "キャッサバとプランテンをもちもちに潰し、辛いピーナッツスープにつけて食べます。",
+        "fact": "西アフリカの家庭料理と祭りの中心となる、しっかりした伝統食です。"
+      },
+      "zh": {
+        "prompt": "富富与班库",
+        "hint": "把木薯和大蕉捣得黏糯，蘸着香辣花生汤吃。",
+        "fact": "是西非家常菜和节日的中心、饱腹的传统餐食。"
+      },
+      "es": {
+        "prompt": "Fufu y banku",
+        "hint": "Es yuca y plátano machacados hasta quedar elásticos, para mojar en una sopa picante de cacahuete.",
+        "fact": "Es la comida tradicional y contundente que preside las comidas familiares y las fiestas de África Occidental."
+      },
+      "fr": {
+        "prompt": "Fufu et banku",
+        "hint": "On pile le manioc et le plantain pour en faire une pâte moelleuse, à tremper dans une soupe épicée à la cacahuète.",
+        "fact": "C'est le repas traditionnel nourrissant, au cœur des repas de famille et des fêtes d'Afrique de l'Ouest."
+      }
+    }
+  },
+  {
+    "id": "food_tun",
+    "category": "foods",
+    "emoji": "🥟",
+    "prompt": "브릭 & 하리사 쿠스쿠스",
+    "promptEn": "Brik & Harissa",
+    "countryId": "TUN",
+    "lat": 34.2404,
+    "lng": 9.7664,
+    "continent": "아프리카",
+    "hint": "얇은 만두피에 참치와 반숙 달걀을 넣어 바삭하게 튀긴 간식과 매운 고추 페이스트예요.",
+    "fact": "하리사 소스는 유네스코 무형문화유산에 등재된 북아프리카 대표 양념입니다.",
+    "imageAsset": "assets/images/foods/food_tun.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A snack of thin pastry filled with tuna and a half-boiled egg, fried until crispy, with a spicy chili paste.",
+        "fact": "Harissa sauce is a signature North African condiment listed as a UNESCO Intangible Cultural Heritage."
+      },
+      "ja": {
+        "prompt": "ブリック＆ハリサ",
+        "hint": "薄い餃子の皮にマグロと半熟卵を入れてカリカリに揚げたおやつと、辛い唐辛子ペーストです。",
+        "fact": "ハリッサソースはユネスコの無形文化遺産に登録された北アフリカを代表する調味料です。"
+      },
+      "zh": {
+        "prompt": "布里克炸饺与哈里萨辣酱库斯库斯",
+        "hint": "薄饺皮里包入金枪鱼和半熟鸡蛋炸得酥脆的小吃与辣辣椒酱。",
+        "fact": "哈里萨酱是列入联合国教科文组织非物质文化遗产的北非代表调料。"
+      },
+      "es": {
+        "prompt": "Brik y harissa",
+        "hint": "Son un aperitivo de hojaldre fino relleno de atún y huevo semicocido, frito y crujiente, y una pasta de chile picante.",
+        "fact": "La salsa harissa es el condimento representativo del norte de África, inscrito en el Patrimonio Cultural Inmaterial de la UNESCO."
+      },
+      "fr": {
+        "prompt": "Brik et harissa",
+        "hint": "C'est un en-cas croustillant : une fine pâte farcie au thon et à l'œuf mollet, avec une pâte de piment épicée.",
+        "fact": "La harissa est le condiment emblématique d'Afrique du Nord, inscrit au patrimoine immatériel de l'UNESCO."
+      }
+    }
+  },
+  {
+    "id": "food_dza",
+    "category": "foods",
+    "emoji": "🍲",
+    "prompt": "알제리 쿠스쿠스 & 샥슈카",
+    "promptEn": "Algerian Couscous",
+    "countryId": "DZA",
+    "lat": 29.2552,
+    "lng": 1.7861,
+    "continent": "아프리카",
+    "hint": "곱게 찐 세몰리나 알갱이에 양고기·병아리콩·호박 스튜를 얹어 먹어요.",
+    "fact": "마그레브 지역 전역에서 금요일 가족 모임의 상징 요리입니다.",
+    "imageAsset": "assets/images/foods/food_dza.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "Finely steamed semolina grains topped with lamb, chickpea, and pumpkin stew.",
+        "fact": "It is the symbolic dish of Friday family gatherings throughout the Maghreb region."
+      },
+      "ja": {
+        "prompt": "アルジェリアのクスクス＆シャクシュカ",
+        "hint": "細かく蒸したセモリナに羊肉・ひよこ豆・カボチャのシチューをのせて食べます。",
+        "fact": "マグレブ地域全域で、金曜日の家族の集まりの象徴的な料理です。"
+      },
+      "zh": {
+        "prompt": "阿尔及利亚库斯库斯与沙克舒卡",
+        "hint": "把细细蒸制的粗麦粒配上羊肉、鹰嘴豆、南瓜炖菜吃。",
+        "fact": "在整个马格里布地区，是周五家庭聚会的象征料理。"
+      },
+      "es": {
+        "prompt": "Cuscús argelino",
+        "hint": "Son granos de sémola fina al vapor con estofado de cordero, garbanzos y calabaza.",
+        "fact": "En todo el Magreb es el plato símbolo de las reuniones familiares de los viernes."
+      },
+      "fr": {
+        "prompt": "Couscous algérien",
+        "hint": "On y mange des grains de semoule fins, cuits à la vapeur, nappés d'un ragoût d'agneau, de pois chiches et de potiron.",
+        "fact": "Dans tout le Maghreb, c'est le plat symbole des réunions de famille du vendredi."
+      }
+    }
+  },
+  {
+    "id": "food_chl",
+    "category": "foods",
+    "emoji": "🥧",
+    "prompt": "파스텔 데 초클로 & 쿠란토",
+    "promptEn": "Pastel de Choclo",
+    "countryId": "CHL",
+    "lat": -40.6351,
+    "lng": -71.9284,
+    "continent": "남아메리카",
+    "hint": "달콤한 옥수수 퓨레 아래 다진 고기와 올리브를 넣어 노릇하게 구운 파이예요.",
+    "fact": "태평양의 긴 해안선 덕분에 신선한 해산물과 와인도 세계적입니다.",
+    "imageAsset": "assets/images/foods/food_chl.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A pie of sweet corn puree with minced meat and olives, baked until golden.",
+        "fact": "Thanks to the long Pacific coastline, fresh seafood and wine are world-class here."
+      },
+      "ja": {
+        "prompt": "パステル・デ・チョクロ",
+        "hint": "甘いトウモロコシのピューレの下にひき肉とオリーブを入れてこんがり焼いたパイです。",
+        "fact": "太平洋の長い海岸線のおかげで、新鮮なシーフードとワインも世界級です。"
+      },
+      "zh": {
+        "prompt": "玉米派与库兰托",
+        "hint": "在香甜玉米泥下放入碎肉和橄榄烤得金黄的派。",
+        "fact": "得益于太平洋漫长的海岸线，新鲜海鲜和葡萄酒也享誉世界。"
+      },
+      "es": {
+        "prompt": "Pastel de choclo",
+        "hint": "Es un pastel gratinado de puré de maíz dulce relleno de carne picada y aceitunas.",
+        "fact": "Gracias a su larga costa del Pacífico, su marisco fresco y su vino son de fama mundial."
+      },
+      "fr": {
+        "prompt": "Pastel de choclo et curanto",
+        "hint": "C'est une tarte dorée : de la purée de maïs sucrée sur de la viande hachée et des olives.",
+        "fact": "Grâce à son long littoral du Pacifique, ses fruits de mer frais et ses vins sont de classe mondiale."
+      }
+    }
+  },
+  {
+    "id": "food_ven",
+    "category": "foods",
+    "emoji": "🫓",
+    "prompt": "아레파 & 파베욘 크리오요",
+    "promptEn": "Pabellón Criollo",
+    "countryId": "VEN",
+    "lat": 7.1295,
+    "lng": -66.0909,
+    "continent": "남아메리카",
+    "hint": "결대로 찢은 소고기·검은콩·쌀·튀긴 바나나를 한 접시에 담아 먹어요.",
+    "fact": "아침마다 따끈한 옥수수 빵 아레파에 치즈와 아보카도를 채워 먹습니다.",
+    "imageAsset": "assets/images/foods/food_ven.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "Shredded beef, black beans, rice, and fried banana served on one plate.",
+        "fact": "Every morning, warm corn bread (arepa) is filled with cheese and avocado."
+      },
+      "ja": {
+        "prompt": "アレパ＆パベジョン・クリオージョ",
+        "hint": "ほぐした牛肉・黒豆・ご飯・揚げバナナを一皿に盛って食べます。",
+        "fact": "毎朝、温かいトウモロコシのパン、アレパにチーズとアボカドをはさんで食べます。"
+      },
+      "zh": {
+        "prompt": "阿雷帕与克里奥尔拼盘",
+        "hint": "把撕成丝的牛肉、黑豆、米饭、炸香蕉放在一盘里吃。",
+        "fact": "每天早上吃夹着芝士和牛油果的热乎玉米面包阿雷帕。"
+      },
+      "es": {
+        "prompt": "Arepa y pabellón criollo",
+        "hint": "Es un plato de carne deshebrada, judías negras, arroz y plátano frito en un solo plato.",
+        "fact": "Cada mañana se come la arepa caliente de maíz rellena de queso y aguacate."
+      },
+      "fr": {
+        "prompt": "Arepa et pabellón criollo",
+        "hint": "On y sert dans une assiette du bœuf effiloché, des haricots noirs, du riz et de la banane frite.",
+        "fact": "Chaque matin, on mange l'arepa, pain de maïs chaud, garni de fromage et d'avocat."
+      }
+    }
+  },
+  {
+    "id": "food_ecu",
+    "category": "foods",
+    "emoji": "🍲",
+    "prompt": "엔세보야도 & 로크로 데 파파",
+    "promptEn": "Encebollado & Locro",
+    "countryId": "ECU",
+    "lat": -2.0159,
+    "lng": -78.578,
+    "continent": "남아메리카",
+    "hint": "참치와 유카, 절인 적양파를 넣어 시원하게 끓인 해산물 수프가 인기예요.",
+    "fact": "안데스 고산 지대의 진한 감자 치즈 수프 로크로도 대표 별미입니다.",
+    "imageAsset": "assets/images/foods/food_ecu.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A popular seafood soup of tuna and yuca with pickled red onion, served cool.",
+        "fact": "The rich potato and cheese soup of the Andean highlands, locro, is another signature delicacy."
+      },
+      "ja": {
+        "prompt": "エンセボジャード＆ロクロ・デ・パパ",
+        "hint": "マグロとユカ、酢漬けの赤玉ねぎを入れてさっぱりと煮込んだシーフードスープが人気です。",
+        "fact": "アンデスの高地の濃厚なジャガイモチーズスープ、ロクロも代表的なごちそうです。"
+      },
+      "zh": {
+        "prompt": "洋葱金枪鱼汤与土豆奶酪汤",
+        "hint": "加入金枪鱼、木薯和腌红洋葱、清爽煮制的海鲜汤很受欢迎。",
+        "fact": "安第斯高山的浓郁土豆芝士汤也是代表美味。"
+      },
+      "es": {
+        "prompt": "Encebollado y locro de papa",
+        "hint": "Es popular la sopa de marisco con atún, yuca y cebolla morada encurtida, servida fresca.",
+        "fact": "El locro, una espesa sopa andina de patata y queso, también es una delicia representativa."
+      },
+      "fr": {
+        "prompt": "Encebollado et locro de papa",
+        "hint": "Sa soupe de fruits de mer populaire est cuite avec du thon, du yucca et des oignons rouges marinés.",
+        "fact": "La locro, soupe épaisse de pommes de terre au fromage des hauts plateaux andins, est aussi une spécialité emblématique."
+      }
+    }
+  },
+  {
+    "id": "food_bol",
+    "category": "foods",
+    "emoji": "🥟",
+    "prompt": "살테냐 (Salteña)",
+    "promptEn": "Salteña",
+    "countryId": "BOL",
+    "lat": -16.5352,
+    "lng": -65.1471,
+    "continent": "남아메리카",
+    "hint": "한 입 베어 물면 달콤매콤한 육즙이 가득 터져 나오는 볼리비아식 구운 만두예요.",
+    "fact": "주로 오전 시간에만 구워 파는 인기 간식입니다.",
+    "imageAsset": "assets/images/foods/food_bol.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A Bolivian baked dumpling that bursts with sweet and spicy juices when you bite into it.",
+        "fact": "It is a popular snack baked and sold mostly in the morning hours."
+      },
+      "ja": {
+        "prompt": "サルテーニャ",
+        "hint": "ひと口かじると甘辛い肉汁がたっぷりあふれ出すボリビア式の焼き餃子です。",
+        "fact": "主に午前中にだけ焼いて売られる人気のおやつです。"
+      },
+      "zh": {
+        "prompt": "萨尔特尼亚烤饺",
+        "hint": "一口咬下去，香甜微辣的肉汁满溢的玻利维亚式烤饺。",
+        "fact": "主要是上午才烤制出售的人气小吃。"
+      },
+      "es": {
+        "prompt": "Salteña",
+        "hint": "Es una empanadilla boliviana al horno que al morderla estalla en un jugo dulce y picante.",
+        "fact": "Es un aperitivo popular que solo se vende por la mañana."
+      },
+      "fr": {
+        "prompt": "Salteña",
+        "hint": "C'est un ravioli bolivien rôti : à la première bouchée, un jus sucré-épicé éclate en bouche.",
+        "fact": "C'est un en-cas populaire, vendu surtout le matin."
+      }
+    }
+  },
+  {
+    "id": "food_ury",
+    "category": "foods",
+    "emoji": "🥪",
+    "prompt": "치비토 (Chivito) & 마테차",
+    "promptEn": "Chivito & Mate",
+    "countryId": "URY",
+    "lat": -32.2969,
+    "lng": -56.019,
+    "continent": "남아메리카",
+    "hint": "부드러운 소고기 스테이크·햄·치즈·달걀을 듬뿍 넣은 국민 샌드위치예요.",
+    "fact": "길거리에서 보온병과 마테차 컵을 들고 다니는 풍경이 일상입니다.",
+    "imageAsset": "assets/images/foods/food_ury.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A national sandwich packed with tender beef steak, ham, cheese, and egg.",
+        "fact": "The sight of people carrying a thermos and a mate cup in the street is part of everyday life."
+      },
+      "ja": {
+        "prompt": "チビート＆マテ茶",
+        "hint": "柔らかい牛肉のステーキ・ハム・チーズ・卵をたっぷり入れた国民的サンドイッチです。",
+        "fact": "街では保温ボトルとマテ茶のカップを持ち歩く光景が日常です。"
+      },
+      "zh": {
+        "prompt": "奇维托三明治与马黛茶",
+        "hint": "放入大量嫩牛肉排、火腿、芝士、鸡蛋的国民三明治。",
+        "fact": "街头随处可见人们拿着保温瓶和马黛茶杯的日常景象。"
+      },
+      "es": {
+        "prompt": "Chivito y mate",
+        "hint": "Es el sándwich nacional con abundante filete de ternera, jamón, queso y huevo.",
+        "fact": "Es habitual ver a la gente por la calle con el termo y el mate en la mano."
+      },
+      "fr": {
+        "prompt": "Chivito et maté",
+        "hint": "C'est le sandwich national, généreusement garni de steak tendre, de jambon, de fromage et d'œufs.",
+        "fact": "Il est courant de voir des gens se promener avec un thermos et une tasse de maté."
+      }
+    }
+  },
+  {
+    "id": "food_pry",
+    "category": "foods",
+    "emoji": "🧀",
+    "prompt": "치파 & 소파 파라과야",
+    "promptEn": "Chipa & Sopa Paraguaya",
+    "countryId": "PRY",
+    "lat": -23.7377,
+    "lng": -57.583,
+    "continent": "남아메리카",
+    "hint": "카사바 전분과 치즈로 구운 쫄깃한 빵과 이름과 달리 고체인 옥수수빵이 유명해요.",
+    "fact": "소파 파라과야는 '수프'라는 이름이지만 실제로는 촉촉한 옥수수 케이크입니다.",
+    "imageAsset": "assets/images/foods/food_pry.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "Chewy bread baked with cassava starch and cheese, plus a 'cornbread' that is solid despite its name.",
+        "fact": "Sopa paraguaya is called a 'soup', but it is actually a moist corn cake."
+      },
+      "ja": {
+        "prompt": "チパ＆ソパ・パラグアヤ",
+        "hint": "キャッサバデンプンとチーズで焼いたもちもちのパンと、名前とは違い固形のトウモロコシパンが有名です。",
+        "fact": "ソパ・パラグアヤは「スープ」という名前ですが、実際はしっとりしたトウモロコシのケーキです。"
+      },
+      "zh": {
+        "prompt": "芝士木薯面包与巴拉圭玉米糕",
+        "hint": "用木薯淀粉和芝士烤制的嚼劲面包，以及名不副实的固体玉米面包闻名。",
+        "fact": "巴拉圭玉米糕虽叫“汤”，实际上是湿润的玉米蛋糕。"
+      },
+      "es": {
+        "prompt": "Chipa y sopa paraguaya",
+        "hint": "Son famosos el pan elástico de almidón de yuca con queso y el pan de maíz que, pese a su nombre, es sólido.",
+        "fact": "La sopa paraguaya, pese a llamarse 'sopa', es en realidad un pastel de maíz húmedo."
+      },
+      "fr": {
+        "prompt": "Chipa et sopa paraguaya",
+        "hint": "Il est célèbre pour son pain moelleux au fromage, à base de farine de manioc, et son pain de maïs solide malgré son nom.",
+        "fact": "La sopa paraguaya, malgré son nom de « soupe », est en réalité un gâteau de maïs moelleux."
+      }
+    }
+  },
+  {
+    "id": "food_cri",
+    "category": "foods",
+    "emoji": "🍚",
+    "prompt": "가요 핀토 (Gallo Pinto)",
+    "promptEn": "Gallo Pinto",
+    "countryId": "CRI",
+    "lat": 9.7459,
+    "lng": -84.0311,
+    "continent": "북아메리카",
+    "hint": "검은콩과 쌀을 고수·향신료와 함께 볶아 계란·튀긴 바나나와 먹는 아침 식사예요.",
+    "fact": "이름은 '얼룩 수탉'이라는 뜻으로 쌀과 검은콩이 섞인 모양에서 유래했습니다.",
+    "imageAsset": "assets/images/foods/food_cri.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A breakfast of black beans and rice fried with coriander and spices, served with egg and fried banana.",
+        "fact": "The name means 'spotted rooster', from the way the rice and black beans mix together."
+      },
+      "ja": {
+        "prompt": "ガジョ・ピント",
+        "hint": "黒豆とご飯をコリアンダーや香辛料とともに炒め、卵・揚げバナナと食べる朝食です。",
+        "fact": "名前は「まだら模様の雄鶏」という意味で、米と黒豆が混ざった様子に由来します。"
+      },
+      "zh": {
+        "prompt": "加洛平托",
+        "hint": "把黑豆和米饭与香菜、香料一起炒，配鸡蛋、炸香蕉吃的早餐。",
+        "fact": "名字意为“斑点公鸡”，源于米饭与黑豆混合的样子。"
+      },
+      "es": {
+        "prompt": "Gallo pinto",
+        "hint": "Es un desayuno de arroz con judías negras salteados con cilantro y especias, con huevo y plátano frito.",
+        "fact": "Su nombre significa 'gallo pinto' y viene del aspecto moteado del arroz mezclado con las judías negras."
+      },
+      "fr": {
+        "prompt": "Gallo pinto",
+        "hint": "Son petit-déjeuner est un mélange de haricots noirs et de riz, sautés avec de la coriandre et des épices, servi avec un œuf et de la banane frite.",
+        "fact": "Son nom signifie « coq tacheté », d'après le mélange du riz et des haricots noirs."
+      }
+    }
+  },
+  {
+    "id": "food_gtm",
+    "category": "foods",
+    "emoji": "🍲",
+    "prompt": "페피안 (Pepián)",
+    "promptEn": "Pepián",
+    "countryId": "GTM",
+    "lat": 15.5576,
+    "lng": -90.2277,
+    "continent": "북아메리카",
+    "hint": "구운 호박씨·참깨·고추를 갈아 진하게 끓여내는 마야 전통 스튜예요.",
+    "fact": "과테말라의 국가 문화유산으로 지정된 대표 요리입니다.",
+    "imageAsset": "assets/images/foods/food_gtm.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A traditional Maya stew of roasted pumpkin seeds, sesame, and chili ground and simmered thick.",
+        "fact": "It is a signature dish designated as a national cultural heritage of Guatemala."
+      },
+      "ja": {
+        "prompt": "ペピアン",
+        "hint": "焼いたカボチャの種・ゴマ・唐辛子をすりつぶして濃厚に煮込むマヤの伝統シチューです。",
+        "fact": "グアテマラの国家文化遺産に指定された代表料理です。"
+      },
+      "zh": {
+        "prompt": "佩皮安炖肉",
+        "hint": "把烤南瓜籽、芝麻、辣椒磨碎浓浓炖制的玛雅传统炖菜。",
+        "fact": "是被指定为危地马拉国家文化遗产的代表料理。"
+      },
+      "es": {
+        "prompt": "Pepián",
+        "hint": "Es un estofado tradicional maya, espeso, de semillas de calabaza y sésamo tostados y chiles molidos.",
+        "fact": "Es el plato representativo declarado Patrimonio Cultural de Guatemala."
+      },
+      "fr": {
+        "prompt": "Pepián",
+        "hint": "C'est un ragoût traditionnel maya, mijoté avec des graines de courge grillées, du sésame et du piment moulus.",
+        "fact": "C'est le plat emblématique du Guatemala, classé au patrimoine culturel national."
+      }
+    }
+  },
+  {
+    "id": "food_dom",
+    "category": "foods",
+    "emoji": "🍌",
+    "prompt": "망구 & 라 반데라",
+    "promptEn": "Mangú & La Bandera",
+    "countryId": "DOM",
+    "lat": 18.8259,
+    "lng": -70.505,
+    "continent": "북아메리카",
+    "hint": "으깬 플랜틴(요리용 바나나)에 볶은 적양파·치즈·살라미를 곁들여 먹어요.",
+    "fact": "라 반데라는 '국기'라는 뜻으로 쌀·콩·고기 세 가지 색이 어우러진 가정식입니다.",
+    "imageAsset": "assets/images/foods/food_dom.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "Mashed plantain (cooking banana) with fried red onion, cheese, and salami.",
+        "fact": "La bandera means 'the flag': a home dish of rice, beans, and meat in three colors."
+      },
+      "ja": {
+        "prompt": "マングー＆ラ・バンデラ",
+        "hint": "潰したプランテン（料理用バナナ）に炒めた赤玉ねぎ・チーズ・サラミを添えて食べます。",
+        "fact": "ラ・バンデラは「国旗」という意味で、米・豆・肉の3色が調和した家庭料理です。"
+      },
+      "zh": {
+        "prompt": "芒古与国旗饭",
+        "hint": "把捣碎的大蕉配上炒红洋葱、芝士、萨拉米一起吃。",
+        "fact": "国旗饭意为“国旗”，是米饭、豆子、肉三种颜色交融的家常菜。"
+      },
+      "es": {
+        "prompt": "Mangú y la bandera",
+        "hint": "Es plátano machacado con cebolla morada salteada, queso y salami.",
+        "fact": "La bandera significa 'la bandera': un plato casero de arroz, judías y carne, con tres colores."
+      },
+      "fr": {
+        "prompt": "Mangú et la bandera",
+        "hint": "On y mange du plantain écrasé, accompagné d'oignons rouges sautés, de fromage et de salami.",
+        "fact": "La bandera, qui signifie « drapeau », est un plat familial aux trois couleurs du riz, des haricots et de la viande."
+      }
+    }
+  },
+  {
+    "id": "food_bhs",
+    "category": "foods",
+    "emoji": "🐚",
+    "prompt": "콩크 샐러드 & 콩크 프리터",
+    "promptEn": "Conch Salad & Fritters",
+    "countryId": "BHS",
+    "lat": 26.4839,
+    "lng": -77.3561,
+    "continent": "북아메리카",
+    "hint": "신선한 소라(콩크)를 라임즙·토마토·고추와 버무려 먹는 카리브해 별미예요.",
+    "fact": "바하마의 해변 노점 어디서나 즉석에서 손질해 줍니다.",
+    "imageAsset": "assets/images/foods/food_bhs.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A Caribbean delicacy of fresh conch (sea snail) tossed with lime juice, tomato, and chili.",
+        "fact": "It is prepared on the spot at beach stalls all over the Bahamas."
+      },
+      "ja": {
+        "prompt": "コンクサラダ＆コンクフリッター",
+        "hint": "新鮮なコンク貝（ソラ貝）をライム汁・トマト・唐辛子と和えて食べるカリブ海の絶品です。",
+        "fact": "バハマのビーチの屋台ではどこでもその場でさばいてくれます。"
+      },
+      "zh": {
+        "prompt": "海螺沙拉与海螺炸丸",
+        "hint": "把新鲜海螺（海螺肉）与青柠汁、番茄、辣椒拌着吃的加勒比美味。",
+        "fact": "在巴哈马的海滩摊位上随处可见现做现卖。"
+      },
+      "es": {
+        "prompt": "Ensalada de caracola y buñuelos de caracola",
+        "hint": "Es una delicia caribeña de caracola fresca (conch) mezclada con zumo de lima, tomate y chile.",
+        "fact": "En los puestos de playa de las Bahamas la preparan al momento."
+      },
+      "fr": {
+        "prompt": "Salade de conque et beignets de conque",
+        "hint": "C'est une spécialité des Caraïbes : du lambi frais mélangé avec du jus de citron vert, de la tomate et du piment.",
+        "fact": "Sur les plages des Bahamas, les vendeurs le préparent sur place."
+      }
+    }
+  },
+  {
+    "id": "food_fji",
+    "category": "foods",
+    "emoji": "🐟",
+    "prompt": "코코다 (Kokoda)",
+    "promptEn": "Kokoda",
+    "countryId": "FJI",
+    "lat": -17.8096,
+    "lng": 177.967,
+    "continent": "오세아니아",
+    "hint": "신선한 생선을 라임즙에 절인 뒤 진한 코코넛 크림에 버무려 먹는 남태평양 요리예요.",
+    "fact": "코코넛 껍질 그릇에 담아 시원하게 즐기는 피지의 대표 음식입니다.",
+    "imageAsset": "assets/images/foods/food_fji.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A South Pacific dish of fresh fish cured in lime juice and tossed in rich coconut cream.",
+        "fact": "It is Fiji's signature dish, served cool in a coconut shell bowl."
+      },
+      "ja": {
+        "prompt": "ココダ",
+        "hint": "新鮮な魚をライム汁でしめた後、濃厚なココナッツクリームで和えて食べる南太平洋の料理です。",
+        "fact": "ココナッツの殻の器に盛って冷たく楽しむ、フィジーの代表料理です。"
+      },
+      "zh": {
+        "prompt": "科科达生鱼",
+        "hint": "把新鲜生鱼用青柠汁腌制后拌入浓郁椰奶的南太平洋料理。",
+        "fact": "装在椰子壳碗里凉着吃，是斐济的代表美食。"
+      },
+      "es": {
+        "prompt": "Kokoda",
+        "hint": "Es una cocina del Pacífico Sur de pescado fresco marinado en zumo de lima y mezclado con crema de coco espesa.",
+        "fact": "Es el plato representativo de Fiyi, que se sirve frío en un cuenco de cáscara de coco."
+      },
+      "fr": {
+        "prompt": "Kokoda",
+        "hint": "C'est un plat du Pacifique Sud : du poisson frais mariné au jus de citron vert, mélangé à une crème de coco épaisse.",
+        "fact": "Servi frais dans une coque de noix de coco, c'est le plat emblématique des Fidji."
+      }
+    }
+  },
+  {
+    "id": "food_swe_2",
+    "category": "foods",
+    "emoji": "🦐",
+    "prompt": "스뫼르고스보르드 (Smörgåsbord)",
+    "promptEn": "Smörgåsbord",
+    "countryId": "SWE",
+    "lat": 62.5455,
+    "lng": 17.4724,
+    "continent": "유럽",
+    "hint": "청어·훈제연어·미트볼·빵을 풍성하게 차려 먹는 북유럽 전통 뷔페예요.",
+    "fact": "전 세계 뷔페 식사 문화의 어원이 된 스웨덴 전통 상차림입니다.",
+    "imageAsset": "assets/images/foods/food_swe_2.webp",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A traditional Nordic buffet of herring, smoked salmon, meatballs, and bread.",
+        "fact": "It is the origin of the word 'buffet' worldwide, a traditional Swedish spread."
+      },
+      "ja": {
+        "prompt": "スモーガスボード",
+        "hint": "ニシン・燻製サーモン・ミートボール・パンを豊富に並べる北欧の伝統ビュッフェです。",
+        "fact": "世界のビュッフェ食文化の語源となったスウェーデンの伝統的なおもてなしです。"
+      },
+      "zh": {
+        "prompt": "瑞典自助餐",
+        "hint": "把鲱鱼、熏三文鱼、肉丸、面包丰盛摆上的北欧传统自助餐。",
+        "fact": "是全世界自助餐饮食文化的词源、瑞典传统摆席。"
+      },
+      "es": {
+        "prompt": "Smörgåsbord",
+        "hint": "Es un bufé tradicional nórdico con arenque, salmón ahumado, albóndigas y pan.",
+        "fact": "Es el origen de la cultura del bufé en todo el mundo, un tradicional smörgåsbord sueco."
+      },
+      "fr": {
+        "prompt": "Smörgåsbord",
+        "hint": "C'est un buffet traditionnel nordique, généreusement garni de hareng, de saumon fumé, de boulettes de viande et de pain.",
+        "fact": "C'est l'origine du mot « buffet » dans le monde entier, un art de la table suédois."
+      }
+    }
+  },
+  {
+    "id": "food_ukr_2",
+    "category": "foods",
+    "emoji": "🍗",
+    "prompt": "치킨 키이우 (Chicken Kyiv)",
+    "promptEn": "Chicken Kyiv",
+    "countryId": "UKR",
+    "lat": 48.7613,
+    "lng": 31.0072,
+    "continent": "유럽",
+    "hint": "닭가슴살 속에 허브 버터를 채워 바삭하게 튀겨낸 대표 요리예요.",
+    "fact": "칼로 자르면 따뜻한 마늘 허브 버터가 흘러나오는 것이 매력입니다.",
+    "imageAsset": "assets/images/foods/food_ukr_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A signature dish of chicken breast stuffed with herb butter and fried until crispy.",
+        "fact": "The charm is the warm garlic herb butter that flows out when you cut into it."
+      },
+      "ja": {
+        "prompt": "チキン・キーウ",
+        "hint": "鶏むね肉の中にハーブバターを詰めてカリカリに揚げた代表料理です。",
+        "fact": "ナイフを入れると温かいガーリックハーブバターが流れ出すのが魅力です。"
+      },
+      "zh": {
+        "prompt": "基辅鸡",
+        "hint": "鸡胸肉里填入香草黄油、炸得酥脆的代表料理。",
+        "fact": "用刀切开，温热的蒜香香草黄油流出来是其魅力所在。"
+      },
+      "es": {
+        "prompt": "Pollo a la kiev",
+        "hint": "Es un plato representativo: pechuga de pollo rellena de mantequilla de hierbas, frita y crujiente.",
+        "fact": "Al cortarlo con el cuchillo, sale la mantequilla caliente de ajo y hierbas, que es su encanto."
+      },
+      "fr": {
+        "prompt": "Poulet Kyiv",
+        "hint": "Son plat emblématique est une escalope de poulet farcie au beurre aux herbes, puis frite croustillante.",
+        "fact": "Quand on le coupe, le beurre chaud à l'ail et aux herbes s'écoule : c'est tout son charme."
+      }
+    }
+  },
+  {
+    "id": "food_grc_2",
+    "category": "foods",
+    "emoji": "🍰",
+    "prompt": "루쿠마데스 & 기로스",
+    "promptEn": "Loukoumades & Gyros",
+    "countryId": "GRC",
+    "lat": 39.4318,
+    "lng": 22.9946,
+    "continent": "유럽",
+    "hint": "바삭하게 튀긴 한입 도넛에 꿀과 계피·호두를 듬뿍 뿌려 먹는 고대 디저트예요.",
+    "fact": "고대 올림픽 우승자에게 수여되던 '꿀 토큰'에서 유래했다는 이야기가 있습니다.",
+    "imageAsset": "assets/images/foods/food_grc_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "An ancient dessert of bite-sized donuts fried crisp and topped with honey, cinnamon, and walnuts.",
+        "fact": "Legend says it comes from the 'honey tokens' awarded to ancient Olympic winners."
+      },
+      "ja": {
+        "prompt": "ルクマデス＆ギロス",
+        "hint": "カリカリに揚げた一口ドーナツに蜂蜜とシナモン・クルミをたっぷりかけて食べる古代のデザートです。",
+        "fact": "古代オリンピックの優勝者に贈られた「蜂蜜トークン」に由来するという話があります。"
+      },
+      "zh": {
+        "prompt": "蜜汁甜甜圈与希腊烤肉卷",
+        "hint": "酥脆炸制的一口甜甜圈，浇满蜂蜜、肉桂和核桃的古代甜点。",
+        "fact": "据说源自授予古代奥运会冠军的“蜂蜜代币”。"
+      },
+      "es": {
+        "prompt": "Loukoumades y gyros",
+        "hint": "Es un postre antiguo de bocaditos de masa frita con abundante miel, canela y nueces.",
+        "fact": "Se cuenta que procede de las 'fichas de miel' que se entregaban a los vencedores de los Juegos Olímpicos antiguos."
+      },
+      "fr": {
+        "prompt": "Loukoumades et gyros",
+        "hint": "C'est un dessert antique : des petits beignets frits croustillants, nappés de miel, de cannelle et de noix.",
+        "fact": "On raconte qu'il vient des « jetons de miel » remis aux vainqueurs des Jeux olympiques antiques."
+      }
+    }
+  },
+  {
+    "id": "food_ita_2",
+    "category": "foods",
+    "emoji": "🍨",
+    "prompt": "젤라토 & 티라미수",
+    "promptEn": "Gelato & Tiramisu",
+    "countryId": "ITA",
+    "lat": 43.8587,
+    "lng": 11.9016,
+    "continent": "유럽",
+    "hint": "공기 함량이 적어 쫀득하고 진한 아이스크림과 에스프레소 크림 디저트예요.",
+    "fact": "티라미수는 이탈리아어로 '나를 끌어올려 줘(기운 나게 해 줘)'라는 뜻입니다.",
+    "imageAsset": "assets/images/foods/food_ita_2.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A dense, rich ice cream with little air, and an espresso cream dessert.",
+        "fact": "Tiramisu means 'pick me up' (give me energy) in Italian."
+      },
+      "ja": {
+        "prompt": "ジェラート＆ティラミス",
+        "hint": "空気の含有量が少なく、もっちりと濃厚なアイスクリームとエスプレッソのクリームデザートです。",
+        "fact": "ティラミスはイタリア語で「私を元気づけて」という意味です。"
+      },
+      "zh": {
+        "prompt": "意式冰淇淋与提拉米苏",
+        "hint": "空气含量少、口感绵密浓郁的冰淇淋和意式浓缩咖啡奶油甜点。",
+        "fact": "提拉米苏在意大利语中意为“让我振作起来”。"
+      },
+      "es": {
+        "prompt": "Gelato y tiramisú",
+        "hint": "Son un helado denso y cremoso, con poco aire, y un postre de crema con café expreso.",
+        "fact": "Tiramisú significa en italiano 'levántame' (anímame)."
+      },
+      "fr": {
+        "prompt": "Gelato et tiramisu",
+        "hint": "C'est une glace dense et crémeuse, pauvre en air, et un dessert au café et à l'espresso.",
+        "fact": "Tiramisu signifie en italien « tire-moi vers le haut », c'est-à-dire « redonne-moi des forces »."
+      }
+    }
+  },
+  {
+    "id": "food_jpn_2",
+    "category": "foods",
+    "emoji": "🍡",
+    "prompt": "오코노미야키 & 말차 디저트",
+    "promptEn": "Okonomiyaki & Matcha",
+    "countryId": "JPN",
+    "lat": 36.7208,
+    "lng": 137.8266,
+    "continent": "아시아",
+    "hint": "철판 위에서 양배추와 해산물을 부쳐 소스와 가쓰오부시를 뿌려 먹는 요리예요.",
+    "fact": "오사카식과 히로시마식 두 가지 스타일이 각기 큰 사랑을 받습니다.",
+    "imageAsset": "assets/images/foods/food_jpn_2.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A dish of cabbage and seafood grilled on a hot griddle, topped with sauce and bonito flakes.",
+        "fact": "The Osaka style and Hiroshima style are each deeply loved."
+      },
+      "ja": {
+        "prompt": "お好み焼き＆抹茶デザート",
+        "hint": "鉄板の上でキャベツとシーフードを焼き、ソースと鰹節をかけて食べる料理です。",
+        "fact": "大阪式と広島式の2つのスタイルがそれぞれ大きな愛を受けています。"
+      },
+      "zh": {
+        "prompt": "大阪烧与抹茶甜点",
+        "hint": "在铁板上把卷心菜和海鲜煎成饼、撒上酱汁和柴鱼片的料理。",
+        "fact": "大阪式和广岛式两种风格各受喜爱。"
+      },
+      "es": {
+        "prompt": "Okonomiyaki y matcha",
+        "hint": "Es un plato de repollo y marisco a la plancha con salsa y copos de bonito.",
+        "fact": "Los estilos de Osaka y de Hiroshima son muy queridos, cada uno a su manera."
+      },
+      "fr": {
+        "prompt": "Okonomiyaki et dessert au matcha",
+        "hint": "C'est un plat cuit sur une plaque : du chou et des fruits de mer, nappés de sauce et de bonite séchée.",
+        "fact": "Les deux styles, celui d'Osaka et celui d'Hiroshima, sont chacun très aimés."
+      }
+    }
+  },
+  {
+    "id": "food_kor_2",
+    "category": "foods",
+    "emoji": "🍗",
+    "prompt": "떡볶이 & 양념치킨",
+    "promptEn": "Tteokbokki & Yangnyeom Chicken",
+    "countryId": "KOR",
+    "lat": 36.0915,
+    "lng": 127.3718,
+    "continent": "아시아",
+    "hint": "매콤달콤한 고추장 소스에 쫄깃한 쌀떡을 졸인 국민 길거리 음식이에요.",
+    "fact": "K-푸드 열풍과 함께 전 세계인이 사랑하는 대표 간식이 되었습니다.",
+    "imageAsset": "assets/images/foods/food_kor_2.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A national street food of chewy rice cakes simmered in a sweet and spicy gochujang sauce.",
+        "fact": "With the K-food boom, it has become a beloved snack around the world."
+      },
+      "ja": {
+        "prompt": "トッポッキ＆ヤンニョムチキン",
+        "hint": "甘辛いコチュジャンソースで、もちもちの米餅を煮込んだ国民的屋台グルメです。",
+        "fact": "Kフードブームとともに世界中の人々に愛される代表的なおやつになりました。"
+      },
+      "zh": {
+        "prompt": "辣炒年糕与调味炸鸡",
+        "hint": "用香辣甜辣酱把有嚼劲的米糕炖煮的国民街头美食。",
+        "fact": "随着韩流美食热潮，成为全世界人喜爱的代表小吃。"
+      },
+      "es": {
+        "prompt": "Tteokbokki y pollo yangnyeom",
+        "hint": "Es la comida callejera nacional: pasteles de arroz elásticos en una salsa dulce y picante de gochujang.",
+        "fact": "Con la fiebre de la comida coreana, se ha convertido en un aperitivo querido en todo el mundo."
+      },
+      "fr": {
+        "prompt": "Tteokbokki et poulet yangnyeom",
+        "hint": "C'est le plat de rue national : des gâteaux de riz moelleux mijotés dans une sauce piquante et sucrée au gochujang.",
+        "fact": "Avec la vague de la K-food, c'est devenu l'en-cas emblématique aimé dans le monde entier."
+      }
+    }
+  },
+  {
+    "id": "food_fra_2",
+    "category": "foods",
+    "emoji": "🍲",
+    "prompt": "부야베스 & 크렘 브륄레",
+    "promptEn": "Bouillabaisse & Crème Brûlée",
+    "countryId": "FRA",
+    "lat": 46.6136,
+    "lng": 2.6344,
+    "continent": "유럽",
+    "hint": "마르세유 어부들이 끓이던 진한 해산물 스튜와 설탕 껍질을 깨 먹는 커스터드예요.",
+    "fact": "부야베스는 사프란과 마늘 소스(루이유)를 곁들여 먹는 남부 대표 요리입니다.",
+    "imageAsset": "assets/images/foods/food_fra_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A rich seafood stew once cooked by Marseille fishermen, and a custard whose sugar crust you crack open.",
+        "fact": "Bouillabaisse is the signature dish of the south, served with saffron and a garlic sauce (rouille)."
+      },
+      "ja": {
+        "prompt": "ブイヤベース＆クレームブリュレ",
+        "hint": "マルセイユの漁師たちが煮込んだ濃厚なシーフードシチューと、砂糖の殻を割って食べるカスタードです。",
+        "fact": "ブイヤベースはサフランとニンニクのソース（ルイユ）を添えて食べる南部の代表料理です。"
+      },
+      "zh": {
+        "prompt": "马赛鱼汤与焦糖布丁",
+        "hint": "马赛渔民煮制的浓郁海鲜炖汤和敲开糖壳吃的奶油布丁。",
+        "fact": "马赛鱼汤配藏红花和蒜香酱（蒜泥蛋黄酱）吃，是南部代表料理。"
+      },
+      "es": {
+        "prompt": "Bullabesa y crème brûlée",
+        "hint": "Son un contundente estofado de marisco de los pescadores de Marsella y una crema cuya capa de azúcar se rompe.",
+        "fact": "La bullabesa se come con azafrán y salsa de ajo (rouille), un plato representativo del sur."
+      },
+      "fr": {
+        "prompt": "Bouillabaisse et crème brûlée",
+        "hint": "C'est une soupe de fruits de mer épaisse des pêcheurs de Marseille, et une crème dont on casse la croûte de sucre.",
+        "fact": "La bouillabaisse se déguste avec du safran et de la rouille, sauce à l'ail, plat emblématique du Sud."
+      }
+    }
+  },
+  {
+    "id": "food_esp_2",
+    "category": "foods",
+    "emoji": "🍩",
+    "prompt": "추로스 & 하몽 이베리코",
+    "promptEn": "Churros & Jamón Ibérico",
+    "countryId": "ESP",
+    "lat": 40.9107,
+    "lng": -3.9786,
+    "continent": "유럽",
+    "hint": "바삭한 튀김 막대를 진한 핫초콜릿에 찍어 먹는 아침 간식이 유명해요.",
+    "fact": "도토리를 먹고 자란 흑돼지 숙성 햄 하몽은 최고의 미식으로 꼽힙니다.",
+    "imageAsset": "assets/images/foods/food_esp_2.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A breakfast snack of crispy fried dough sticks dipped in thick hot chocolate.",
+        "fact": "Jamón, cured ham from acorn-fed black pigs, is considered the finest delicacy."
+      },
+      "ja": {
+        "prompt": "チュロス＆ハモン・イベリコ",
+        "hint": "サクサクの揚げパンを濃厚なホットチョコレートにつけて食べる朝のおやつが有名です。",
+        "fact": "ドングリを食べて育った黒豚の熟成ハム、ハモンは最高の美食とされています。"
+      },
+      "zh": {
+        "prompt": "吉事果与伊比利亚火腿",
+        "hint": "把酥脆油条蘸进浓稠热巧克力吃的早餐小吃闻名。",
+        "fact": "吃橡子长大的黑猪制成的熟成火腿伊比利亚火腿被誉为顶级美食。"
+      },
+      "es": {
+        "prompt": "Churros y jamón ibérico",
+        "hint": "Son famosas las barritas fritas y crujientes para mojar en chocolate caliente espeso.",
+        "fact": "El jamón curado de cerdo ibérico alimentado con bellotas es una de las mayores delicias."
+      },
+      "fr": {
+        "prompt": "Churros et jambon ibérique",
+        "hint": "Son en-cas du matin célèbre est une tige de pâte frite croustillante, à tremper dans un chocolat chaud épais.",
+        "fact": "Le jambon ibérique, issu de porcs noirs nourris aux glands, est considéré comme un mets d'exception."
+      }
+    }
+  },
+  {
+    "id": "food_mex_2",
+    "category": "foods",
+    "emoji": "🍫",
+    "prompt": "몰레 소스 & 추로스",
+    "promptEn": "Mole Poblano",
+    "countryId": "MEX",
+    "lat": 24.0426,
+    "lng": -102.9225,
+    "continent": "북아메리카",
+    "hint": "고추·견과류·다크 초콜릿 등 20여 가지 재료를 갈아 만든 깊은 맛의 전통 소스예요.",
+    "fact": "푸에블라 지역에서 유래한 축제용 명품 요리입니다.",
+    "imageAsset": "assets/images/foods/food_mex_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A deep-flavored traditional sauce ground from more than 20 ingredients, including chili, nuts, and dark chocolate.",
+        "fact": "A festive masterpiece dish originating from the Puebla region."
+      },
+      "ja": {
+        "prompt": "モーレソース＆チュロス",
+        "hint": "唐辛子・ナッツ類・ダークチョコレートなど20種類以上の材料をすりつぶして作る、深い味わいの伝統ソースです。",
+        "fact": "プエブラ地方に由来する祭り用の名品料理です。"
+      },
+      "zh": {
+        "prompt": "莫莱酱与吉事果",
+        "hint": "用辣椒、坚果、黑巧克力等20多种材料磨制的味道深厚的传统酱汁。",
+        "fact": "源于普埃布拉地区的节日名菜。"
+      },
+      "es": {
+        "prompt": "Mole poblano",
+        "hint": "Es una salsa tradicional de sabor profundo, hecha con más de 20 ingredientes molidos: chiles, nueces y chocolate negro.",
+        "fact": "Es un plato festivo de lujo originario de la región de Puebla."
+      },
+      "fr": {
+        "prompt": "Sauce mole et churros",
+        "hint": "C'est une sauce traditionnelle au goût profond, faite de plus de 20 ingrédients moulus, dont du piment, des noix et du chocolat noir.",
+        "fact": "C'est un plat de fête d'exception, originaire de la région de Puebla."
+      }
+    }
+  },
+  {
+    "id": "food_usa_2",
+    "category": "foods",
+    "emoji": "🦞",
+    "prompt": "클램 차우더 & 랍스터 롤",
+    "promptEn": "Clam Chowder & Lobster Roll",
+    "countryId": "USA",
+    "lat": 37.9735,
+    "lng": -90.2382,
+    "continent": "북아메리카",
+    "hint": "조개와 감자를 크림에 푹 끓여 사워도우 빵 그릇에 담아 먹는 해안 별미예요.",
+    "fact": "뉴잉글랜드와 샌프란시스코 해안가의 상징적인 요리입니다.",
+    "imageAsset": "assets/images/foods/food_usa_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A coastal delicacy of clams and potatoes simmered in cream and served in a sourdough bread bowl.",
+        "fact": "It is the iconic dish of the New England and San Francisco coasts."
+      },
+      "ja": {
+        "prompt": "クラムチャウダー＆ロブスターロール",
+        "hint": "貝とジャガイモをクリームでじっくり煮込み、サワードウのパンの器に盛って食べる沿岸のごちそうです。",
+        "fact": "ニューイングランドとサンフランシスコ沿岸の象徴的な料理です。"
+      },
+      "zh": {
+        "prompt": "蛤蜊浓汤与龙虾卷",
+        "hint": "把蛤蜊和土豆用奶油炖烂、装在酸面包碗里的海岸美味。",
+        "fact": "是新英格兰和旧金山海岸的象征性料理。"
+      },
+      "es": {
+        "prompt": "Sopa de almejas y rollo de langosta",
+        "hint": "Es una delicia costera: almejas y patatas bien cocidas en crema, servidas en un cuenco de pan de masa madre.",
+        "fact": "Es un plato emblemático de las costas de Nueva Inglaterra y San Francisco."
+      },
+      "fr": {
+        "prompt": "Chaudrée de palourdes et sandwich au homard",
+        "hint": "C'est une spécialité de la côte : des palourdes et des pommes de terre mijotées dans de la crème, servies dans un bol en pain au levain.",
+        "fact": "C'est le plat emblématique des côtes de la Nouvelle-Angleterre et de San Francisco."
+      }
+    }
+  },
+  {
+    "id": "food_ind_2",
+    "category": "foods",
+    "emoji": "🥟",
+    "prompt": "사모사 & 망고 라씨",
+    "promptEn": "Samosa & Mango Lassi",
+    "countryId": "IND",
+    "lat": 24.9132,
+    "lng": 82.6937,
+    "continent": "아시아",
+    "hint": "향신료 감자와 완두콩을 삼각형 만두피에 채워 바삭하게 튀긴 국민 간식이에요.",
+    "fact": "시원하고 달콤한 요거트 음료 망고 라씨와 환상의 궁합을 이룹니다.",
+    "imageAsset": "assets/images/foods/food_ind_2.webp",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A national snack of spiced potatoes and peas stuffed in a triangular pastry and fried crisp.",
+        "fact": "It pairs perfectly with mango lassi, a cool, sweet yogurt drink."
+      },
+      "ja": {
+        "prompt": "サモサ＆マンゴーラッシー",
+        "hint": "香辛料入りのジャガイモとグリーンピースを三角形の餃子の皮に詰めてカリカリに揚げた国民的おやつです。",
+        "fact": "冷たくて甘いヨーグルトドリンク、マンゴーラッシーとの相性は抜群です。"
+      },
+      "zh": {
+        "prompt": "萨莫萨三角饺与芒果拉西",
+        "hint": "把香料土豆和豌豆包进三角形饺皮炸得酥脆的国民小吃。",
+        "fact": "与清凉香甜的酸奶饮料芒果拉西是绝配。"
+      },
+      "es": {
+        "prompt": "Samosa y mango lassi",
+        "hint": "Es un aperitivo nacional: patata especiada y guisantes en una masa triangular, frita y crujiente.",
+        "fact": "Combina de maravilla con el mango lassi, una refrescante bebida de yogur con mango."
+      },
+      "fr": {
+        "prompt": "Samosa et lassi à la mangue",
+        "hint": "C'est l'en-cas national : des pommes de terre épicées et des petits pois dans une pâte triangulaire, frits croustillants.",
+        "fact": "Il se marie à merveille avec le lassi à la mangue, boisson fraîche et sucrée au yaourt."
+      }
+    }
+  },
+  {
+    "id": "food_tur_2",
+    "category": "foods",
+    "emoji": "☕",
+    "prompt": "튀르키예 커피 & 로쿰",
+    "promptEn": "Turkish Coffee & Lokum",
+    "countryId": "TUR",
+    "lat": 38.6374,
+    "lng": 35.7617,
+    "continent": "아시아/유럽",
+    "hint": "구리 주전자(제즈베)에 곱게 간 원두를 끓여 쫀득한 젤리 디저트와 마셔요.",
+    "fact": "튀르키예 커피 문화는 유네스코 인류무형문화유산에 등재됐습니다.",
+    "imageAsset": "assets/images/foods/food_tur_2.webp",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "Finely ground coffee beans boiled in a copper pot (cezve), drunk with a chewy jelly dessert.",
+        "fact": "Turkish coffee culture is listed as a UNESCO Intangible Cultural Heritage."
+      },
+      "ja": {
+        "prompt": "トルココーヒー＆ロクム",
+        "hint": "銅の小鍋（ジェズヴェ）で細かく挽いた豆を煮出し、もちもちのゼリー菓子とともに飲みます。",
+        "fact": "トルココーヒー文化はユネスコの無形文化遺産に登録されています。"
+      },
+      "zh": {
+        "prompt": "土耳其咖啡与软糖",
+        "hint": "用铜壶把细磨咖啡豆煮好，配着嚼劲十足的果冻甜点喝。",
+        "fact": "土耳其咖啡文化已列入联合国教科文组织人类非物质文化遗产。"
+      },
+      "es": {
+        "prompt": "Café turco y lokum",
+        "hint": "Se prepara en una cafetera de cobre (cezve) con café molido muy fino, y se toma con un dulce de gelatina.",
+        "fact": "La cultura del café turco está inscrita en el Patrimonio Cultural Inmaterial de la UNESCO."
+      },
+      "fr": {
+        "prompt": "Café turc et lokoum",
+        "hint": "On y boit du café finement moulu, bouilli dans une cezve en cuivre, avec un dessert gélifié moelleux.",
+        "fact": "La culture du café turc est inscrite au patrimoine culturel immatériel de l'UNESCO."
+      }
+    }
+  }
+]
